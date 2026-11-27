@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://d0mo48uue5w6f"]
+[gd_scene format=3 uid="uid://d0mo48uue5w6f"]
 
 [ext_resource type="Script" uid="uid://bs1p81g1vvh7i" path="res://scripts/bench.gd" id="1_t5qg5"]
 [ext_resource type="Texture2D" uid="uid://sitwqa2cobox" path="res://assets/Images/mooring-bench.png" id="2_antos"]
@@ -15,7 +15,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("3_3jgkk")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 12.0
 }, {
@@ -32,7 +32,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("7_bi4cu")
 }],
-"loop": false,
+"loop": 0,
 "name": &"getup",
 "speed": 12.0
 }, {
@@ -40,7 +40,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("4_8cqae")
 }],
-"loop": true,
+"loop": 1,
 "name": &"slump",
 "speed": 5.0
 }, {
@@ -51,28 +51,28 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("4_8cqae")
 }],
-"loop": true,
+"loop": 1,
 "name": &"slump-alternating",
 "speed": 5.0
 }]
 
-[node name="mooringbench" type="Area2D"]
+[node name="mooringbench" type="Area2D" unique_id=384458493]
 script = ExtResource("1_t5qg5")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1704031412]
 position = Vector2(-11, 68)
 texture = ExtResource("2_antos")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=677041199]
 sprite_frames = SubResource("SpriteFrames_t2haj")
 animation = &"getup"
 frame = 3
 frame_progress = 1.0
 
-[node name="Label" type="Node2D" parent="."]
+[node name="Label" type="Node2D" parent="." unique_id=1146895256]
 visible = false
 
-[node name="Label" type="Label" parent="Label"]
+[node name="Label" type="Label" parent="Label" unique_id=578584911]
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5

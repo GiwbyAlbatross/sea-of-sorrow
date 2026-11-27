@@ -1,4 +1,4 @@
-[gd_scene load_steps=71 format=3 uid="uid://b4can8llo3i05"]
+[gd_scene format=3 uid="uid://b4can8llo3i05"]
 
 [ext_resource type="Script" uid="uid://dob0xxstp8xrv" path="res://scripts/hornet_underwater.gd" id="1_us5vp"]
 [ext_resource type="Texture2D" uid="uid://doyiwoficn6mi" path="res://assets/Animations/Player/SwimDown/hornet_last_dive_kick0000.png" id="216_0t0h4"]
@@ -58,7 +58,7 @@
 [sub_resource type="SpriteFrames" id="SpriteFrames_0tktd"]
 animations = [{
 "frames": [],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }, {
@@ -75,7 +75,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("219_q4eoq")
 }],
-"loop": true,
+"loop": 1,
 "name": &"swim_down",
 "speed": 15.0
 }]
@@ -111,10 +111,10 @@ fractal_lacunarity = 2.145
 [sub_resource type="NoiseTexture2D" id="NoiseTexture2D_ncgny"]
 width = 2048
 height = 1024
+noise = SubResource("FastNoiseLite_us5vp")
 seamless = true
 as_normal_map = true
 bump_strength = 32.0
-noise = SubResource("FastNoiseLite_us5vp")
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ncgny"]
 shader = ExtResource("269_us5vp")
@@ -182,7 +182,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("299_kydvh")
 }],
-"loop": true,
+"loop": 1,
 "name": &"ThreadstormEffect",
 "speed": 15.0
 }, {
@@ -190,12 +190,12 @@ animations = [{
 "duration": 1.0,
 "texture": null
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
 
-[node name="hornet" type="CharacterBody2D"]
+[node name="hornet" type="CharacterBody2D" unique_id=2022605372]
 scale = Vector2(0.5, 0.5)
 collision_layer = 2
 motion_mode = 1
@@ -203,34 +203,34 @@ wall_min_slide_angle = 0.71733
 floor_max_angle = 1.35612
 script = ExtResource("1_us5vp")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2133436298]
 visible = false
 offset_left = -776.0
 offset_top = -474.0
 offset_right = 794.0
 offset_bottom = 434.0
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1435635722]
 light_mask = 3
 sprite_frames = SubResource("SpriteFrames_0tktd")
 animation = &"swim_down"
 autoplay = "swim_down"
 
-[node name="CollisionShape2D" type="CollisionPolygon2D" parent="."]
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="." unique_id=1587341857]
 position = Vector2(0, 36)
 polygon = PackedVector2Array(-32, -22, -4, 54, 14, 44, 44, -14, 36, -58, -14, -54)
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=317446874]
 position = Vector2(0, -34)
 zoom = Vector2(2.5, 2.5)
 script = ExtResource("259_etvmd")
 smoothing = 50.5
 
-[node name="vignette" type="Node2D" parent="Camera2D"]
+[node name="vignette" type="Node2D" parent="Camera2D" unique_id=459098546]
 visible = false
 z_index = 4000
 
-[node name="ColorRect" type="ColorRect" parent="Camera2D/vignette"]
+[node name="ColorRect" type="ColorRect" parent="Camera2D/vignette" unique_id=167135808]
 material = SubResource("CanvasItemMaterial_0hhvv")
 offset_left = -766.0
 offset_top = -432.0
@@ -238,14 +238,14 @@ offset_right = 770.0
 offset_bottom = 432.0
 color = Color(1, 1, 1, 0.011)
 
-[node name="Sprite2D" type="Sprite2D" parent="Camera2D/vignette"]
+[node name="Sprite2D" type="Sprite2D" parent="Camera2D/vignette" unique_id=1862511462]
 use_parent_material = true
 position = Vector2(-780, -432)
 scale = Vector2(0.85, 0.85)
 texture = ExtResource("260_t6a11")
 centered = false
 
-[node name="Sprite2D4" type="Sprite2D" parent="Camera2D/vignette"]
+[node name="Sprite2D4" type="Sprite2D" parent="Camera2D/vignette" unique_id=120344098]
 use_parent_material = true
 position = Vector2(-780, 9.15527e-05)
 scale = Vector2(0.85, 0.85)
@@ -253,7 +253,7 @@ texture = ExtResource("260_t6a11")
 centered = false
 flip_v = true
 
-[node name="Sprite2D2" type="Sprite2D" parent="Camera2D/vignette"]
+[node name="Sprite2D2" type="Sprite2D" parent="Camera2D/vignette" unique_id=649831590]
 use_parent_material = true
 position = Vector2(0.000183105, -432)
 scale = Vector2(0.85, 0.85)
@@ -261,7 +261,7 @@ texture = ExtResource("260_t6a11")
 centered = false
 flip_h = true
 
-[node name="Sprite2D3" type="Sprite2D" parent="Camera2D/vignette"]
+[node name="Sprite2D3" type="Sprite2D" parent="Camera2D/vignette" unique_id=1060254298]
 use_parent_material = true
 position = Vector2(6.93889e-18, -8)
 scale = Vector2(0.85, 0.85)
@@ -270,18 +270,18 @@ centered = false
 flip_h = true
 flip_v = true
 
-[node name="hud" type="Node2D" parent="Camera2D"]
+[node name="hud" type="Node2D" parent="Camera2D" unique_id=723450237]
 z_index = 4004
 material = SubResource("CanvasItemMaterial_3f7oh")
 position = Vector2(-638, -352)
 scale = Vector2(0.9, 0.9)
 
-[node name="crest" type="Sprite2D" parent="Camera2D/hud"]
+[node name="crest" type="Sprite2D" parent="Camera2D/hud" unique_id=1566068408]
 use_parent_material = true
 position = Vector2(110, -2)
 texture = SubResource("AtlasTexture_abcdv")
 
-[node name="health" type="TextureProgressBar" parent="Camera2D/hud"]
+[node name="health" type="TextureProgressBar" parent="Camera2D/hud" unique_id=1931579744]
 texture_repeat = 2
 use_parent_material = true
 offset_left = 50.0
@@ -296,7 +296,7 @@ texture_under = SubResource("AtlasTexture_l6wcb")
 texture_progress = SubResource("AtlasTexture_14ttj")
 script = ExtResource("264_ee1f0")
 
-[node name="silk" type="TextureProgressBar" parent="Camera2D/hud"]
+[node name="silk" type="TextureProgressBar" parent="Camera2D/hud" unique_id=1549222084]
 use_parent_material = true
 offset_left = 28.0
 offset_top = 34.0
@@ -311,7 +311,7 @@ texture_progress = SubResource("AtlasTexture_ofyar")
 texture_progress_offset = Vector2(9.196, 10)
 tint_over = Color(1, 1, 1, 0)
 
-[node name="fpscounter" type="Label" parent="Camera2D/hud"]
+[node name="fpscounter" type="Label" parent="Camera2D/hud" unique_id=2003592505]
 material = ExtResource("266_ymml6")
 offset_left = 160.0
 offset_top = 48.8889
@@ -321,7 +321,7 @@ theme_override_fonts/font = ExtResource("267_axia6")
 text = "FPS: %02.01d"
 script = ExtResource("268_eon7c")
 
-[node name="postproc" type="ColorRect" parent="Camera2D"]
+[node name="postproc" type="ColorRect" parent="Camera2D" unique_id=166551721]
 editor_description = "breaks all my other shaders unfortunately
 TODO: fix tht (duh)"
 visible = false
@@ -334,12 +334,12 @@ offset_bottom = 442.0
 script = ExtResource("273_qixvw")
 ingame_visible = true
 
-[node name="dialogue" type="Node2D" parent="Camera2D"]
+[node name="dialogue" type="Node2D" parent="Camera2D" unique_id=1964754790]
 visible = false
 z_index = 4044
 position = Vector2(0, -168)
 
-[node name="ColorRect" type="ColorRect" parent="Camera2D/dialogue"]
+[node name="ColorRect" type="ColorRect" parent="Camera2D/dialogue" unique_id=1858750912]
 material = SubResource("ShaderMaterial_k7ppa")
 anchors_preset = 5
 anchor_left = 0.5
@@ -351,11 +351,11 @@ offset_bottom = 16.0
 grow_horizontal = 2
 color = Color(0, 0, 0, 0.054902)
 
-[node name="PromptIdle0000" type="Sprite2D" parent="Camera2D/dialogue"]
+[node name="PromptIdle0000" type="Sprite2D" parent="Camera2D/dialogue" unique_id=86865981]
 material = ExtResource("266_ymml6")
 texture = ExtResource("271_b3iel")
 
-[node name="Label" type="Label" parent="Camera2D/dialogue"]
+[node name="Label" type="Label" parent="Camera2D/dialogue" unique_id=180046598]
 material = ExtResource("266_ymml6")
 anchors_preset = 8
 anchor_left = 0.5
@@ -373,10 +373,10 @@ text = "Come no closer, ghost."
 horizontal_alignment = 1
 script = ExtResource("272_sdp3r")
 
-[node name="gui" type="Node2D" parent="Camera2D"]
+[node name="gui" type="Node2D" parent="Camera2D" unique_id=1671103696]
 z_index = 4096
 
-[node name="PointLight2D" type="PointLight2D" parent="."]
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1919456273]
 visible = false
 energy = 0.6
 range_item_cull_mask = 5
@@ -385,7 +385,7 @@ texture_scale = 10.0
 script = ExtResource("273_qixvw")
 ingame_visible = true
 
-[node name="dustlight" type="PointLight2D" parent="."]
+[node name="dustlight" type="PointLight2D" parent="." unique_id=637018612]
 visible = false
 energy = 16.0
 range_item_cull_mask = 4
@@ -394,7 +394,7 @@ texture_scale = 6.0
 script = ExtResource("273_qixvw")
 ingame_visible = true
 
-[node name="voice" type="AudioStreamPlayer2D" parent="."]
+[node name="voice" type="AudioStreamPlayer2D" parent="." unique_id=309334018]
 position = Vector2(0, -14)
 stream = ExtResource("275_iqpif")
 bus = &"voice"
@@ -419,7 +419,7 @@ sounds = Dictionary[StringName, AudioStream]({
 &"un-egale": ExtResource("292_ausua")
 })
 
-[node name="soundfx" type="AudioStreamPlayer2D" parent="."]
+[node name="soundfx" type="AudioStreamPlayer2D" parent="." unique_id=950423059]
 position = Vector2(0, 68)
 max_polyphony = 8
 bus = &"sfx"
@@ -433,70 +433,70 @@ sounds = Dictionary[StringName, AudioStream]({
 &"threadstorm": ExtResource("298_j8cwy")
 })
 
-[node name="attacks" type="Node2D" parent="."]
+[node name="attacks" type="Node2D" parent="." unique_id=1791653235]
 editor_description = "complete eyesore, still works if `visible` is faise though so leave it like that unless you really need to see it"
 
-[node name="main" type="Area2D" parent="attacks"]
+[node name="main" type="Area2D" parent="attacks" unique_id=2011373303]
 visible = false
 position = Vector2(0, 18)
 collision_layer = 2
 collision_mask = 2
 monitorable = false
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="attacks/main"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="attacks/main" unique_id=209174879]
 polygon = PackedVector2Array(-34, -84, -32, 42, 90, 48, 158, 34, 172, 14, 156, -34, 96, -60)
 
-[node name="sprint" type="Area2D" parent="attacks"]
+[node name="sprint" type="Area2D" parent="attacks" unique_id=1344967506]
 visible = false
 position = Vector2(0, 18)
 collision_layer = 2
 collision_mask = 2
 monitorable = false
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="attacks/sprint"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="attacks/sprint" unique_id=1638451571]
 polygon = PackedVector2Array(-158, -18, -142, 18, 22, 30, 142, 38, 174, -2, 150, -30, 100, -40, 40, -36)
 
-[node name="pogo" type="Area2D" parent="attacks"]
+[node name="pogo" type="Area2D" parent="attacks" unique_id=1226284909]
 visible = false
 position = Vector2(0, 18)
 collision_layer = 2
 collision_mask = 2
 monitorable = false
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="attacks/pogo"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="attacks/pogo" unique_id=939036353]
 polygon = PackedVector2Array(-46, -40, 6, 56, 90, 106, -8, -50)
 
-[node name="up" type="Area2D" parent="attacks"]
+[node name="up" type="Area2D" parent="attacks" unique_id=1523259915]
 visible = false
 position = Vector2(0, 18)
 collision_layer = 2
 collision_mask = 2
 monitorable = false
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="attacks/up"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="attacks/up" unique_id=1545127341]
 polygon = PackedVector2Array(-80, 48, -68, -78, -24, -186, 0, -202, 26, -184, 48, -118, 60, 52)
 
-[node name="stepdetector" type="Area2D" parent="attacks"]
+[node name="stepdetector" type="Area2D" parent="attacks" unique_id=1067786870]
 visible = false
 position = Vector2(34, 12)
 collision_layer = 2
 monitorable = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="attacks/stepdetector"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="attacks/stepdetector" unique_id=324925652]
 position = Vector2(-4, 0.75)
 shape = SubResource("RectangleShape2D_3f7oh")
 
-[node name="threadstorm" type="Area2D" parent="attacks"]
+[node name="threadstorm" type="Area2D" parent="attacks" unique_id=2068991223]
 collision_layer = 2
 collision_mask = 2
 monitorable = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="attacks/threadstorm"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="attacks/threadstorm" unique_id=933290864]
 visible = false
 shape = SubResource("CircleShape2D_dvxab")
 debug_color = Color(0.982115, 0, 0.365079, 0.42)
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="attacks/threadstorm"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="attacks/threadstorm" unique_id=217322561]
 scale = Vector2(1.5, 1.5)
 sprite_frames = SubResource("SpriteFrames_rbupm")
 autoplay = "default"

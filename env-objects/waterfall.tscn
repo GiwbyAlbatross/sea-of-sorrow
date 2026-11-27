@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://bdcnr6hjo6ebk"]
+[gd_scene format=3 uid="uid://bdcnr6hjo6ebk"]
 
 [ext_resource type="Texture2D" uid="uid://bwtp0ne0cpjun" path="res://assets/Animations/WaterFalls/0.png" id="1_p1k7o"]
 [ext_resource type="Texture2D" uid="uid://dlkflr5l2m2dc" path="res://assets/Animations/WaterFalls/1.png" id="2_loev6"]
@@ -44,12 +44,12 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("10_e03u0")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 15.0
 }]
 
-[node name="waterfall_000" type="AnimatedSprite2D"]
+[node name="waterfall_000" type="AnimatedSprite2D" unique_id=47502851]
 sprite_frames = SubResource("SpriteFrames_cu15a")
 autoplay = "default"
 frame_progress = 0.986283

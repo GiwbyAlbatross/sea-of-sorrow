@@ -1,4 +1,4 @@
-[gd_scene load_steps=54 format=3 uid="uid://d3pa1sj1mtmpg"]
+[gd_scene format=3 uid="uid://d3pa1sj1mtmpg"]
 
 [ext_resource type="Shader" uid="uid://dvvsjfytalf6u" path="res://scripts/caustic_compositor.gdshader" id="1_bbphl"]
 [ext_resource type="Texture2D" uid="uid://bqwgw34ajftfj" path="res://assets/Animations/caustics/caustic_small_000.png" id="2_nvt5f"]
@@ -60,6 +60,7 @@ gradient = SubResource("Gradient_kfpsi")
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ol8a2"]
 shader = ExtResource("1_bbphl")
 shader_parameter/gradient = SubResource("GradientTexture1D_56pbd")
+shader_parameter/alpha_factor = 1.0
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_qyaqi"]
 animations = [{
@@ -208,12 +209,12 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("49_5sqg2")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 15.0
 }]
 
-[node name="ProjectedWaterCaustics2D" type="AnimatedSprite2D"]
+[node name="ProjectedWaterCaustics2D" type="AnimatedSprite2D" unique_id=1890342693]
 material = SubResource("ShaderMaterial_ol8a2")
 sprite_frames = SubResource("SpriteFrames_qyaqi")
 autoplay = "default"

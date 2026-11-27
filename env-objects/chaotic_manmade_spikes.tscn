@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://opf7g6wd2cew"]
+[gd_scene format=3 uid="uid://opf7g6wd2cew"]
 
 [ext_resource type="Script" uid="uid://d2g4ktnsniua8" path="res://scripts/damaging_area_2d.gd" id="1_y2352"]
 [ext_resource type="Texture2D" uid="uid://oa40vtuowrql" path="res://assets/Animations/chaoticspikes/ward_bottle_spikes0000.png" id="2_uforn"]
@@ -25,7 +25,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("6_uuetl")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 10.0
 }]
@@ -33,17 +33,17 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_re8hn"]
 size = Vector2(300, 58)
 
-[node name="ChaoticManmadeSpikes (DamagingArea2D)" type="Area2D"]
+[node name="ChaoticManmadeSpikes (DamagingArea2D)" type="Area2D" unique_id=1214355192]
 editor_description = "DamagingArea2D"
 collision_layer = 3
 collision_mask = 2
 script = ExtResource("1_y2352")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1208325683]
 sprite_frames = SubResource("SpriteFrames_533fm")
 autoplay = "default"
 frame_progress = 0.96479
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=143331634]
 position = Vector2(8, 8)
 shape = SubResource("RectangleShape2D_re8hn")

@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://clvkwmein1ern"]
+[gd_scene format=3 uid="uid://clvkwmein1ern"]
 
 [ext_resource type="Texture2D" uid="uid://cawu11phdghlu" path="res://assets/Animations/silkfly/shop_lamp_bug0000 #4260522.png" id="1_xdc5o"]
 [ext_resource type="Texture2D" uid="uid://b6rl1wew1svsb" path="res://assets/Animations/silkfly/shop_lamp_bug0001 #4259941.png" id="2_m7bvs"]
@@ -24,12 +24,12 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("5_i7310")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 20.0
 }]
 
-[node name="silkfly" type="AnimatedSprite2D"]
+[node name="silkfly" type="AnimatedSprite2D" unique_id=958804783]
 sprite_frames = SubResource("SpriteFrames_012gv")
 autoplay = "default"
 frame = 2

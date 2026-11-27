@@ -1,4 +1,4 @@
-[gd_scene load_steps=13 format=3 uid="uid://danshj6s4cr86"]
+[gd_scene format=3 uid="uid://danshj6s4cr86"]
 
 [ext_resource type="Texture2D" uid="uid://cihfiyyqytact" path="res://assets/Images/BackGround/MossHole/0.png" id="1_ec14y"]
 [ext_resource type="Texture2D" uid="uid://bw70osxhyki55" path="res://assets/Images/Environment/MossHole/fung_new_0096_Layer-261.png" id="2_g65e0"]
@@ -15,180 +15,180 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_v8f2s"]
 size = Vector2(923, 20)
 
-[node name="Node2D" type="Node2D"]
+[node name="Node2D" type="Node2D" unique_id=932944145]
 
-[node name="Parallax2D" type="Parallax2D" parent="."]
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1395203407]
 scroll_scale = Vector2(0.9, 0.99)
 
-[node name="0" type="Sprite2D" parent="Parallax2D"]
+[node name="0" type="Sprite2D" parent="Parallax2D" unique_id=1028733867]
 show_behind_parent = true
 texture = ExtResource("1_ec14y")
 
-[node name="FungNew0096Layer-261" type="Sprite2D" parent="Parallax2D"]
+[node name="FungNew0096Layer-261" type="Sprite2D" parent="Parallax2D" unique_id=1960219660]
 position = Vector2(-476.25, -33)
 scale = Vector2(1.73404, 1.41732)
 texture = ExtResource("2_g65e0")
 
-[node name="FungNew0096Layer-262" type="Sprite2D" parent="Parallax2D"]
+[node name="FungNew0096Layer-262" type="Sprite2D" parent="Parallax2D" unique_id=1304064276]
 position = Vector2(437.75, -33)
 scale = Vector2(1.73404, 1.41732)
 texture = ExtResource("2_g65e0")
 flip_h = true
 
-[node name="floor" type="Node2D" parent="."]
+[node name="floor" type="Node2D" parent="." unique_id=948764643]
 position = Vector2(-483, 147)
 
-[node name="StaticBody2D" type="StaticBody2D" parent="floor"]
+[node name="StaticBody2D" type="StaticBody2D" parent="floor" unique_id=869898933]
 position = Vector2(368, 0)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="floor/StaticBody2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="floor/StaticBody2D" unique_id=817041371]
 position = Vector2(0, 3)
 shape = SubResource("RectangleShape2D_v8f2s")
 
-[node name="MossholeBoneB" type="Sprite2D" parent="floor/StaticBody2D"]
+[node name="MossholeBoneB" type="Sprite2D" parent="floor/StaticBody2D" unique_id=5975457]
 position = Vector2(-454.1, -19.5)
 rotation = -3.14159
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("6_g65e0")
 
-[node name="MossholeBoneB2" type="Sprite2D" parent="floor/StaticBody2D"]
+[node name="MossholeBoneB2" type="Sprite2D" parent="floor/StaticBody2D" unique_id=1908096173]
 position = Vector2(454.9, -19.5)
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("6_g65e0")
 flip_v = true
 
-[node name="StaticBody2D2" type="StaticBody2D" parent="floor"]
+[node name="StaticBody2D2" type="StaticBody2D" parent="floor" unique_id=708447635]
 position = Vector2(1290, 0)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="floor/StaticBody2D2"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="floor/StaticBody2D2" unique_id=304545789]
 position = Vector2(0, 3)
 shape = SubResource("RectangleShape2D_v8f2s")
 
-[node name="MossholeBoneB" type="Sprite2D" parent="floor/StaticBody2D2"]
+[node name="MossholeBoneB" type="Sprite2D" parent="floor/StaticBody2D2" unique_id=1432997108]
 position = Vector2(-454.1, -19.5)
 rotation = -3.14159
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("6_g65e0")
 
-[node name="MossholeBoneB2" type="Sprite2D" parent="floor/StaticBody2D2"]
+[node name="MossholeBoneB2" type="Sprite2D" parent="floor/StaticBody2D2" unique_id=1809810825]
 position = Vector2(454.9, -19.5)
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("6_g65e0")
 flip_v = true
 
-[node name="StaticBody2D3" type="StaticBody2D" parent="floor"]
+[node name="StaticBody2D3" type="StaticBody2D" parent="floor" unique_id=545628871]
 position = Vector2(-564, 0)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="floor/StaticBody2D3"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="floor/StaticBody2D3" unique_id=441141484]
 position = Vector2(0, 3)
 shape = SubResource("RectangleShape2D_v8f2s")
 
-[node name="MossholeBoneB" type="Sprite2D" parent="floor/StaticBody2D3"]
+[node name="MossholeBoneB" type="Sprite2D" parent="floor/StaticBody2D3" unique_id=1578244394]
 position = Vector2(-454.1, -19.5)
 rotation = -3.14159
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("6_g65e0")
 
-[node name="MossholeBoneB2" type="Sprite2D" parent="floor/StaticBody2D3"]
+[node name="MossholeBoneB2" type="Sprite2D" parent="floor/StaticBody2D3" unique_id=265396788]
 position = Vector2(454.9, -19.5)
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("6_g65e0")
 flip_v = true
 
-[node name="StaticBody2D4" type="StaticBody2D" parent="floor"]
+[node name="StaticBody2D4" type="StaticBody2D" parent="floor" unique_id=1701770342]
 position = Vector2(-1493, 0)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="floor/StaticBody2D4"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="floor/StaticBody2D4" unique_id=789090872]
 position = Vector2(0, 3)
 shape = SubResource("RectangleShape2D_v8f2s")
 
-[node name="MossholeBoneB" type="Sprite2D" parent="floor/StaticBody2D4"]
+[node name="MossholeBoneB" type="Sprite2D" parent="floor/StaticBody2D4" unique_id=1258234020]
 position = Vector2(-454.1, -19.5)
 rotation = -3.14159
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("6_g65e0")
 
-[node name="MossholeBoneB2" type="Sprite2D" parent="floor/StaticBody2D4"]
+[node name="MossholeBoneB2" type="Sprite2D" parent="floor/StaticBody2D4" unique_id=1486790138]
 position = Vector2(454.9, -19.5)
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("6_g65e0")
 flip_v = true
 
-[node name="Parallax2D" type="Parallax2D" parent="floor"]
+[node name="Parallax2D" type="Parallax2D" parent="floor" unique_id=351899230]
 scroll_scale = Vector2(1.1, 1)
 repeat_size = Vector2(275, 0)
 repeat_times = 12
 
-[node name="ColorRect" type="ColorRect" parent="floor/Parallax2D"]
+[node name="ColorRect" type="ColorRect" parent="floor/Parallax2D" unique_id=1406155776]
 offset_left = -95.0
 offset_right = 180.0
 offset_bottom = 1229.0
 color = Color(0, 0, 0, 1)
 
-[node name="MossholeFloor0" type="Sprite2D" parent="floor/Parallax2D"]
+[node name="MossholeFloor0" type="Sprite2D" parent="floor/Parallax2D" unique_id=284291311]
 position = Vector2(-61, 1)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("2_q0hco")
 
-[node name="MossholeFloor1" type="Sprite2D" parent="floor/Parallax2D"]
+[node name="MossholeFloor1" type="Sprite2D" parent="floor/Parallax2D" unique_id=1258672638]
 position = Vector2(3, 0)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("3_g65e0")
 
-[node name="MossholeFloor2" type="Sprite2D" parent="floor/Parallax2D"]
+[node name="MossholeFloor2" type="Sprite2D" parent="floor/Parallax2D" unique_id=1629535148]
 position = Vector2(74, 2)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("4_yjv7m")
 
-[node name="MossholeFloor3" type="Sprite2D" parent="floor/Parallax2D"]
+[node name="MossholeFloor3" type="Sprite2D" parent="floor/Parallax2D" unique_id=94688500]
 position = Vector2(146.25, 1.5)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("2_q0hco")
 
-[node name="hornet" parent="." instance=ExtResource("7_efxa6")]
+[node name="hornet" parent="." unique_id=2066508439 instance=ExtResource("7_efxa6")]
 position = Vector2(-114, -63)
 
-[node name="CanvasModulate" type="CanvasModulate" parent="."]
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1234471763]
 color = Color(0.741385, 0.741385, 0.741385, 1)
 
-[node name="music" type="AudioStreamPlayer" parent="."]
+[node name="music" type="AudioStreamPlayer" parent="." unique_id=1849426329]
 stream = ExtResource("279_4v3l6")
 bus = &"music"
 
-[node name="amb" type="AudioStreamPlayer" parent="."]
+[node name="amb" type="AudioStreamPlayer" parent="." unique_id=1536168073]
 stream = ExtResource("280_xj0gb")
 autoplay = true
 bus = &"ambience"
 
-[node name="entities" type="Node2D" parent="."]
+[node name="entities" type="Node2D" parent="." unique_id=1538456535]
 scale = Vector2(0.3, 0.3)
 
-[node name="lilbug" parent="entities" instance=ExtResource("280_4v3l6")]
+[node name="lilbug" parent="entities" unique_id=485056736 instance=ExtResource("280_4v3l6")]
 position = Vector2(-1403.33, 416.667)
 
-[node name="lilbug2" parent="entities" instance=ExtResource("280_4v3l6")]
+[node name="lilbug2" parent="entities" unique_id=162322075 instance=ExtResource("280_4v3l6")]
 position = Vector2(-1133.33, 420)
 
-[node name="lilbug3" parent="entities" instance=ExtResource("280_4v3l6")]
+[node name="lilbug3" parent="entities" unique_id=1467288251 instance=ExtResource("280_4v3l6")]
 position = Vector2(-810, 416.667)
 
-[node name="world" type="Node2D" parent="."]
+[node name="world" type="Node2D" parent="." unique_id=286727398]
 scale = Vector2(0.3, 0.3)
 
-[node name="mossblob" parent="world" instance=ExtResource("280_22udi")]
+[node name="mossblob" parent="world" unique_id=389732821 instance=ExtResource("280_22udi")]
 position = Vector2(-23.3333, 220)
 
-[node name="mossblob2" parent="world" instance=ExtResource("280_22udi")]
+[node name="mossblob2" parent="world" unique_id=2096560464 instance=ExtResource("280_22udi")]
 position = Vector2(240, -76.6667)
 
-[node name="mossblob3" parent="world" instance=ExtResource("280_22udi")]
+[node name="mossblob3" parent="world" unique_id=165680172 instance=ExtResource("280_22udi")]
 position = Vector2(510, -593.333)
 
-[node name="mossblob4" parent="world" instance=ExtResource("280_22udi")]
+[node name="mossblob4" parent="world" unique_id=604159625 instance=ExtResource("280_22udi")]
 position = Vector2(70, -806.667)
 
-[node name="mossblob5" parent="world" instance=ExtResource("280_22udi")]
+[node name="mossblob5" parent="world" unique_id=982489371 instance=ExtResource("280_22udi")]
 position = Vector2(-400, -640)
 
-[node name="mossblob6" parent="world" instance=ExtResource("280_22udi")]
+[node name="mossblob6" parent="world" unique_id=1851560455 instance=ExtResource("280_22udi")]
 position = Vector2(-646.667, -1056.67)

@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://db6urt6mqv8sf"]
+[gd_scene format=3 uid="uid://db6urt6mqv8sf"]
 
 [ext_resource type="Texture2D" uid="uid://csd4uap4o7m5l" path="res://assets/Animations/WaterSparkle/sprintmaster_water_sparkle0000.png" id="1_82i2w"]
 [ext_resource type="Texture2D" uid="uid://d0duxyranq6e1" path="res://assets/Animations/WaterSparkle/sprintmaster_water_sparkle0001.png" id="2_ryb2l"]
@@ -24,12 +24,12 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("5_bjfor")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 15.0
 }]
 
-[node name="WaterSparkle" type="AnimatedSprite2D"]
+[node name="WaterSparkle" type="AnimatedSprite2D" unique_id=1653763851]
 sprite_frames = SubResource("SpriteFrames_odn8f")
 autoplay = "default"
 frame_progress = 0.000361407

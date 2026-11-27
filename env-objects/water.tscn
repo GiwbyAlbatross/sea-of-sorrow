@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://2ffpty4qe0h5"]
+[gd_scene format=3 uid="uid://2ffpty4qe0h5"]
 
 [ext_resource type="Shader" uid="uid://bvq55rwpgmso7" path="res://scripts/water.gdshader" id="1_hj0ti"]
 
@@ -6,12 +6,12 @@
 fractal_octaves = 2
 
 [sub_resource type="NoiseTexture2D" id="NoiseTexture2D_4hyyq"]
-in_3d_space = true
-seamless = true
-seamless_blend_skirt = 0.155
-as_normal_map = true
-bump_strength = 32.0
 noise = SubResource("FastNoiseLite_tjy8u")
+seamless = true
+in_3d_space = true
+as_normal_map = true
+seamless_blend_skirt = 0.155
+bump_strength = 32.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_4n3up"]
 shader = ExtResource("1_hj0ti")
@@ -25,7 +25,7 @@ shader_parameter/color_affect = 0.0119
 shader_parameter/reflect_refract_ratio = 0.3182
 shader_parameter/surface_colour = Vector3(0.1, 0.2, 0.2)
 
-[node name="water_001" type="ColorRect"]
+[node name="water_001" type="ColorRect" unique_id=652907581]
 material = SubResource("ShaderMaterial_4n3up")
 offset_left = -2004.0
 offset_top = 24.0

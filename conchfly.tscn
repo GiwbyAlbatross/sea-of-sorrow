@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://cwhmpbudnrnp4"]
+[gd_scene format=3 uid="uid://cwhmpbudnrnp4"]
 
 [ext_resource type="Script" uid="uid://bg8e5rtlsgilb" path="res://scripts/conchfly.gd" id="1_6hq2o"]
 [ext_resource type="Texture2D" uid="uid://dyit7nhbm0gfe" path="res://assets/Animations/Enemy/conchfly/pummel/3.res" id="1_ong58"]
@@ -27,7 +27,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_fy2yx")
 }],
-"loop": true,
+"loop": 1,
 "name": &"dead",
 "speed": 12.0
 }, {
@@ -41,7 +41,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("5_xwvdw")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 15.0
 }, {
@@ -55,7 +55,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("7_s83qn")
 }],
-"loop": true,
+"loop": 1,
 "name": &"pummel",
 "speed": 15.0
 }]
@@ -79,28 +79,28 @@ scale_min = 0.4
 scale_max = 0.5
 anim_offset_max = 1.0
 
-[node name="conchfly" type="CharacterBody2D"]
+[node name="conchfly" type="CharacterBody2D" unique_id=1927993243]
 collision_layer = 2
 collision_mask = 3
 motion_mode = 1
 script = ExtResource("1_6hq2o")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=144309070]
 visible = false
 position = Vector2(663, 296)
 texture = ExtResource("1_ong58")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1701616717]
 sprite_frames = SubResource("SpriteFrames_a43on")
 autoplay = "default"
 frame_progress = 0.718487
 
-[node name="CollisionPolygon2D" type="CollisionShape2D" parent="."]
+[node name="CollisionPolygon2D" type="CollisionShape2D" parent="." unique_id=586054132]
 position = Vector2(-8.5, 36)
 shape = SubResource("RectangleShape2D_madrk")
 debug_color = Color(1, 0, 0, 0.419608)
 
-[node name="GPUParticles2D" type="GPUParticles2D" parent="."]
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=1896462384]
 material = SubResource("CanvasItemMaterial_rjcf7")
 position = Vector2(0, 28)
 emitting = false

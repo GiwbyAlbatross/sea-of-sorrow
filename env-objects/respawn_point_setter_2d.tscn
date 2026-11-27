@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b08oo3fghcf40"]
+
+[ext_resource type="PackedScene" uid="uid://d2uaewj0jryeq" path="res://env-objects/generic_respawn_point_setter_2d.tscn" id="1_djhii"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4tjew"]
+size = Vector2(20, 100)
+
+[node name="RespawnPointSetter2D" unique_id=631013577 instance=ExtResource("1_djhii")]
+collision_mask = 2
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." index="0" unique_id=1497539813]
+position = Vector2(0, -120)
+shape = SubResource("RectangleShape2D_4tjew")
+debug_color = Color(0.697061, 0.27976, 1, 0.42)

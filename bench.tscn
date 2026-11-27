@@ -1,4 +1,4 @@
-[gd_scene load_steps=13 format=3 uid="uid://cvd024i53tlof"]
+[gd_scene format=3 uid="uid://cvd024i53tlof"]
 
 [ext_resource type="Script" uid="uid://bs1p81g1vvh7i" path="res://scripts/bench.gd" id="1_a5qnj"]
 [ext_resource type="Texture2D" uid="uid://dlkpusxsyj6qm" path="res://assets/Images/chair.png" id="2_iu8r7"]
@@ -32,7 +32,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_cjidc")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }, {
@@ -52,7 +52,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_lmqu8")
 }],
-"loop": false,
+"loop": 0,
 "name": &"sitting",
 "speed": 12.0
 }]
@@ -60,16 +60,16 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_iu8r7"]
 size = Vector2(300, 231)
 
-[node name="bench" type="Area2D"]
+[node name="bench" type="Area2D" unique_id=940040798]
 collision_layer = 4
 collision_mask = 2
 monitorable = false
 script = ExtResource("1_a5qnj")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=357589690]
 texture = ExtResource("2_iu8r7")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=231043403]
 position = Vector2(1, -52)
 sprite_frames = SubResource("SpriteFrames_jplkf")
 animation = &"sitting"
@@ -77,14 +77,14 @@ autoplay = "default"
 frame = 4
 frame_progress = 1.0
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1153958354]
 position = Vector2(0, -60.5)
 shape = SubResource("RectangleShape2D_iu8r7")
 
-[node name="Label" type="Node2D" parent="."]
+[node name="Label" type="Node2D" parent="." unique_id=1662861890]
 visible = false
 
-[node name="Label" type="Label" parent="Label"]
+[node name="Label" type="Label" parent="Label" unique_id=1731040144]
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5

@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://dc318a5utbwdo"]
+[gd_scene format=3 uid="uid://dc318a5utbwdo"]
 
 [ext_resource type="Texture2D" uid="uid://cobjc83a30x0r" path="res://assets/Animations/WaterTop/0.png" id="1_ax77t"]
 [ext_resource type="Texture2D" uid="uid://dfey6fufgh6ow" path="res://assets/Animations/WaterTop/1.png" id="2_bcvc6"]
@@ -40,12 +40,12 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("9_ifqxe")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 15.0
 }]
 
-[node name="rainywatertop" type="AnimatedSprite2D"]
+[node name="rainywatertop" type="AnimatedSprite2D" unique_id=1313937159]
 sprite_frames = SubResource("SpriteFrames_x4fxd")
 autoplay = "default"
 frame_progress = 0.762163

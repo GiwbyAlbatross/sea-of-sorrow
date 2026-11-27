@@ -1,4 +1,4 @@
-[gd_scene load_steps=26 format=3 uid="uid://dqmp0bqbag6xa"]
+[gd_scene format=3 uid="uid://dqmp0bqbag6xa"]
 
 [ext_resource type="Script" uid="uid://dewuatecl30eb" path="res://scripts/lilbug.gd" id="1_f8bot"]
 [ext_resource type="Texture2D" uid="uid://d0mtwe5lnipqs" path="res://assets/Animations/Enemy/Bug/Appear/0.png" id="2_u4jvm"]
@@ -34,7 +34,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("3_4trkp")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }, {
@@ -54,7 +54,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("3_4trkp")
 }],
-"loop": false,
+"loop": 0,
 "name": &"despawn",
 "speed": 10.0
 }, {
@@ -77,7 +77,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("13_7owqk")
 }],
-"loop": false,
+"loop": 0,
 "name": &"die",
 "speed": 12.0
 }, {
@@ -97,7 +97,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("17_53wrm")
 }],
-"loop": false,
+"loop": 0,
 "name": &"spawn",
 "speed": 10.0
 }, {
@@ -111,7 +111,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("20_m5cut")
 }],
-"loop": false,
+"loop": 0,
 "name": &"turn",
 "speed": 10.0
 }, {
@@ -128,26 +128,26 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("24_frpre")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk",
 "speed": 12.0
 }]
 
-[node name="lilbug" type="CharacterBody2D"]
+[node name="lilbug" type="CharacterBody2D" unique_id=1638015012]
 modulate = Color(100, 100, 100, 1)
 collision_layer = 2
 script = ExtResource("1_f8bot")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1471044903]
 sprite_frames = SubResource("SpriteFrames_qfe2u")
 animation = &"walk"
 autoplay = "default"
 frame_progress = 0.576854
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=674939903]
 polygon = PackedVector2Array(-41, -25, -48, 6, -35, 35, 9, 43, 38, 35, 49, 12, 39, -21, 10, -46, -21, -40)
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=511606957]
 process_callback = 0
 one_shot = true
 autostart = true

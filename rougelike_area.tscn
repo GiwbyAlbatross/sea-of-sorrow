@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://jl51tu8ox1kq"]
+[gd_scene format=3 uid="uid://jl51tu8ox1kq"]
 
 [ext_resource type="Script" uid="uid://cir3iy24pynga" path="res://scripts/rougelike_generator.gd" id="1_s3f76"]
 [ext_resource type="PackedScene" uid="uid://bu3hm6uuhdx48" path="res://env-objects/0106_bell_tunnel_01_small.tscn" id="2_g11kg"]
@@ -16,16 +16,16 @@
 [ext_resource type="PackedScene" uid="uid://b204bq0sekjei" path="res://env-objects/tablething_collision.tscn" id="13_wrfpx"]
 [ext_resource type="PackedScene" uid="uid://ctpbskd618dwi" path="res://env-objects/triplefloor.tscn" id="14_p6idb"]
 
-[node name="rougelike-area" type="Node2D"]
+[node name="rougelike-area" type="Node2D" unique_id=1774036043]
 
-[node name="world-bg" type="Node2D" parent="."]
+[node name="world-bg" type="Node2D" parent="." unique_id=1416601740]
 script = ExtResource("1_s3f76")
 PLACE_CHANCE = 0.05
 objects = Array[PackedScene]([ExtResource("2_g11kg"), ExtResource("3_yibk5"), ExtResource("4_cnf7t"), ExtResource("5_jmkfp"), ExtResource("6_ibd6l"), ExtResource("7_jaxgs"), ExtResource("8_g58dn"), ExtResource("9_g2bui"), ExtResource("10_jmffc"), ExtResource("11_dwyvm"), ExtResource("12_ac0pk"), ExtResource("13_wrfpx"), ExtResource("14_p6idb")])
 
-[node name="hornet" parent="." instance=ExtResource("3_g11kg")]
+[node name="hornet" parent="." unique_id=1265122415 instance=ExtResource("3_g11kg")]
 
-[node name="world-fg" type="Node2D" parent="."]
+[node name="world-fg" type="Node2D" parent="." unique_id=1560075301]
 script = ExtResource("1_s3f76")
 PLACE_CHANCE = 0.045
 seed = 42

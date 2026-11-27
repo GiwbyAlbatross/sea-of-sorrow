@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://blji8bkl0gmrr"]
+[gd_scene format=3 uid="uid://blji8bkl0gmrr"]
 
 [ext_resource type="Script" uid="uid://buh0qiirinhyw" path="res://scripts/interact_scenechanger.gd" id="1_i4ihl"]
 [ext_resource type="Texture2D" uid="uid://cfl8x0h471wk" path="res://assets/Images/Environment/SeaOfSorrow-civilised/hanging_garden__0015_grate_wall_short_glass_side.png" id="2_jgsae"]
@@ -28,7 +28,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("7_ojbtp")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 12.0
 }]
@@ -36,60 +36,60 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_i6k0q"]
 size = Vector2(300, 493)
 
-[node name="IntractSceneChanger" type="Area2D"]
+[node name="IntractSceneChanger" type="Area2D" unique_id=112761504]
 collision_layer = 4
 collision_mask = 2
 monitorable = false
 script = ExtResource("1_i4ihl")
 
-[node name="rain" type="AnimatedSprite2D" parent="."]
+[node name="rain" type="AnimatedSprite2D" parent="." unique_id=1685832432]
 material = ExtResource("2_l64nv")
 position = Vector2(-11, -152)
 sprite_frames = SubResource("SpriteFrames_1kcov")
 autoplay = "default"
 
-[node name="rain_001" type="AnimatedSprite2D" parent="rain"]
+[node name="rain_001" type="AnimatedSprite2D" parent="rain" unique_id=1502299868]
 material = ExtResource("2_l64nv")
 position = Vector2(-37, 298)
 sprite_frames = SubResource("SpriteFrames_1kcov")
 autoplay = "default"
 
-[node name="rain_002" type="AnimatedSprite2D" parent="rain"]
+[node name="rain_002" type="AnimatedSprite2D" parent="rain" unique_id=1965614148]
 material = ExtResource("2_l64nv")
 position = Vector2(59, 98)
 sprite_frames = SubResource("SpriteFrames_1kcov")
 autoplay = "default"
 
-[node name="rain_003" type="AnimatedSprite2D" parent="rain"]
+[node name="rain_003" type="AnimatedSprite2D" parent="rain" unique_id=317560925]
 material = ExtResource("2_l64nv")
 position = Vector2(-35, 98)
 sprite_frames = SubResource("SpriteFrames_1kcov")
 autoplay = "default"
 flip_h = true
 
-[node name="rain_004" type="AnimatedSprite2D" parent="rain"]
+[node name="rain_004" type="AnimatedSprite2D" parent="rain" unique_id=72992332]
 material = ExtResource("2_l64nv")
 position = Vector2(-37, 204)
 sprite_frames = SubResource("SpriteFrames_1kcov")
 autoplay = "default"
 
-[node name="rain_005" type="AnimatedSprite2D" parent="rain"]
+[node name="rain_005" type="AnimatedSprite2D" parent="rain" unique_id=2093318780]
 material = ExtResource("2_l64nv")
 position = Vector2(44, 250)
 sprite_frames = SubResource("SpriteFrames_1kcov")
 autoplay = "default"
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=931652799]
 texture = ExtResource("2_jgsae")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1299686889]
 position = Vector2(0, -14.5)
 shape = SubResource("RectangleShape2D_i6k0q")
 
-[node name="Label" type="Node2D" parent="."]
+[node name="Label" type="Node2D" parent="." unique_id=12354199]
 visible = false
 
-[node name="Label" type="Label" parent="Label"]
+[node name="Label" type="Label" parent="Label" unique_id=853517575]
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5

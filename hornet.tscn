@@ -1,4 +1,4 @@
-[gd_scene load_steps=348 format=3 uid="uid://bipmbkbcp4tif"]
+[gd_scene format=3 uid="uid://bipmbkbcp4tif"]
 
 [ext_resource type="Script" uid="uid://b1uueib43j2w0" path="res://scripts/hornet.gd" id="1_fffpd"]
 [ext_resource type="Texture2D" uid="uid://6i1qlf2m7wtm" path="res://assets/Animations/Player/Cure/0.png" id="2_gcbpj"]
@@ -441,7 +441,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("15_wevud")
 }],
-"loop": false,
+"loop": 0,
 "name": &"CREN",
 "speed": 14.0
 }, {
@@ -479,7 +479,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("26_enx4o")
 }],
-"loop": true,
+"loop": 1,
 "name": &"_lookdown",
 "speed": 12.0
 }, {
@@ -508,7 +508,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("34_uh6ny")
 }],
-"loop": false,
+"loop": 0,
 "name": &"airdash",
 "speed": 12.0
 }, {
@@ -531,7 +531,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("40_5wu0a")
 }],
-"loop": false,
+"loop": 0,
 "name": &"attack0",
 "speed": 15.0
 }, {
@@ -554,7 +554,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("46_oiuvp")
 }],
-"loop": false,
+"loop": 0,
 "name": &"attack1",
 "speed": 15.0
 }, {
@@ -592,7 +592,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("57_rbupm")
 }],
-"loop": false,
+"loop": 0,
 "name": &"attackbounce",
 "speed": 15.0
 }, {
@@ -612,7 +612,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("62_cg3qe")
 }],
-"loop": false,
+"loop": 0,
 "name": &"attackdown",
 "speed": 15.0
 }, {
@@ -632,7 +632,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("67_028nx")
 }],
-"loop": true,
+"loop": 1,
 "name": &"attackup",
 "speed": 15.0
 }, {
@@ -697,7 +697,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("87_k5yqg")
 }],
-"loop": false,
+"loop": 0,
 "name": &"clawline-attack",
 "speed": 15.0
 }, {
@@ -729,7 +729,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("96_b0t3p")
 }],
-"loop": false,
+"loop": 0,
 "name": &"dash",
 "speed": 15.0
 }, {
@@ -752,7 +752,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("102_886eh")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 12.0
 }, {
@@ -769,7 +769,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("106_2v3oi")
 }],
-"loop": true,
+"loop": 1,
 "name": &"defend",
 "speed": 10.0
 }, {
@@ -783,7 +783,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("109_nrsax")
 }],
-"loop": false,
+"loop": 0,
 "name": &"defendbegin",
 "speed": 12.0
 }, {
@@ -794,7 +794,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("111_cayo1")
 }],
-"loop": false,
+"loop": 0,
 "name": &"defendend",
 "speed": 12.0
 }, {
@@ -811,7 +811,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("115_bjs05")
 }],
-"loop": true,
+"loop": 1,
 "name": &"die",
 "speed": 10.0
 }, {
@@ -837,7 +837,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("122_kfomw")
 }],
-"loop": false,
+"loop": 0,
 "name": &"evade",
 "speed": 15.0
 }, {
@@ -857,7 +857,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("127_j826x")
 }],
-"loop": true,
+"loop": 1,
 "name": &"fall",
 "speed": 12.0
 }, {
@@ -889,7 +889,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("136_hslsy")
 }],
-"loop": true,
+"loop": 1,
 "name": &"grab",
 "speed": 12.0
 }, {
@@ -912,7 +912,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("142_8lwhl")
 }],
-"loop": false,
+"loop": 0,
 "name": &"hurt",
 "speed": 12.0
 }, {
@@ -935,7 +935,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("148_kch2c")
 }],
-"loop": false,
+"loop": 0,
 "name": &"jump",
 "speed": 15.0
 }, {
@@ -952,7 +952,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("152_ng3tl")
 }],
-"loop": false,
+"loop": 0,
 "name": &"land-hard",
 "speed": 12.0
 }, {
@@ -972,7 +972,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("157_sipwa")
 }],
-"loop": false,
+"loop": 0,
 "name": &"land-soft",
 "speed": 12.0
 }, {
@@ -992,7 +992,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("162_5uaj5")
 }],
-"loop": false,
+"loop": 0,
 "name": &"leave",
 "speed": 12.0
 }, {
@@ -1006,7 +1006,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("165_8l7dm")
 }],
-"loop": false,
+"loop": 0,
 "name": &"leavebegin",
 "speed": 12.0
 }, {
@@ -1017,7 +1017,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("166_648df")
 }],
-"loop": false,
+"loop": 0,
 "name": &"leaveend",
 "speed": 12.0
 }, {
@@ -1025,7 +1025,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("167_3anhs")
 }],
-"loop": true,
+"loop": 1,
 "name": &"lookdown",
 "speed": 5.0
 }, {
@@ -1039,7 +1039,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ec1ou")
 }],
-"loop": true,
+"loop": 1,
 "name": &"lookup",
 "speed": 12.0
 }, {
@@ -1062,7 +1062,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("174_grj6l")
 }],
-"loop": true,
+"loop": 1,
 "name": &"lowhp",
 "speed": 12.0
 }, {
@@ -1103,7 +1103,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_drnk6")
 }],
-"loop": true,
+"loop": 1,
 "name": &"needolin",
 "speed": 12.0
 }, {
@@ -1126,7 +1126,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ya5nd")
 }],
-"loop": true,
+"loop": 1,
 "name": &"needolin-upright",
 "speed": 12.0
 }, {
@@ -1152,7 +1152,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("181_w6037")
 }],
-"loop": false,
+"loop": 0,
 "name": &"parry",
 "speed": 15.0
 }, {
@@ -1160,7 +1160,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("182_f1ijj")
 }],
-"loop": true,
+"loop": 1,
 "name": &"sit",
 "speed": 5.0
 }, {
@@ -1192,7 +1192,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("191_lj4yg")
 }],
-"loop": true,
+"loop": 1,
 "name": &"sprint",
 "speed": 15.0
 }, {
@@ -1224,7 +1224,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("200_x1t7d")
 }],
-"loop": false,
+"loop": 0,
 "name": &"sprint-attack",
 "speed": 15.0
 }, {
@@ -1268,7 +1268,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("213_84tj4")
 }],
-"loop": false,
+"loop": 0,
 "name": &"sprint-jump",
 "speed": 15.0
 }, {
@@ -1285,7 +1285,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("219_exa40")
 }],
-"loop": true,
+"loop": 1,
 "name": &"swim_down",
 "speed": 15.0
 }, {
@@ -1329,7 +1329,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("226_7nvv2")
 }],
-"loop": true,
+"loop": 1,
 "name": &"threadstorm",
 "speed": 12.0
 }, {
@@ -1355,7 +1355,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("233_bvv46")
 }],
-"loop": false,
+"loop": 0,
 "name": &"threadstorm_begin",
 "speed": 12.0
 }, {
@@ -1366,7 +1366,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("235_g58ku")
 }],
-"loop": false,
+"loop": 0,
 "name": &"threadstorm_end",
 "speed": 15.0
 }, {
@@ -1380,7 +1380,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("238_q8s23")
 }],
-"loop": false,
+"loop": 0,
 "name": &"turn",
 "speed": 12.0
 }, {
@@ -1409,7 +1409,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("246_oqv3w")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk",
 "speed": 12.0
 }, {
@@ -1432,7 +1432,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("252_q56sl")
 }],
-"loop": false,
+"loop": 0,
 "name": &"walkbegin",
 "speed": 12.0
 }, {
@@ -1446,7 +1446,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("255_xxn3g")
 }],
-"loop": false,
+"loop": 0,
 "name": &"walkend",
 "speed": 12.0
 }, {
@@ -1454,7 +1454,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("256_mqfs5")
 }],
-"loop": true,
+"loop": 1,
 "name": &"wall",
 "speed": 5.0
 }]
@@ -1547,7 +1547,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("294_xh2v3")
 }],
-"loop": true,
+"loop": 1,
 "name": &"ThreadstormEffect",
 "speed": 15.0
 }, {
@@ -1555,45 +1555,45 @@ animations = [{
 "duration": 1.0,
 "texture": null
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
 
-[node name="hornet" type="CharacterBody2D"]
+[node name="hornet" type="CharacterBody2D" unique_id=1920080805]
 scale = Vector2(0.5, 0.5)
 collision_layer = 2
 floor_max_angle = 1.35612
 script = ExtResource("1_fffpd")
 JUMP_BOOST_VELOCITY = -1505.1
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=887037911]
 visible = false
 offset_left = -776.0
 offset_top = -474.0
 offset_right = 794.0
 offset_bottom = 434.0
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1240560421]
 light_mask = 3
 sprite_frames = SubResource("SpriteFrames_vtalx")
 autoplay = "default"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=469566366]
 position = Vector2(0, 36)
 shape = SubResource("RectangleShape2D_fw5au")
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=257424252]
 position = Vector2(0, -34)
 zoom = Vector2(2.5, 2.5)
 script = ExtResource("256_6yv5i")
 smoothing = 50.5
 
-[node name="vignette" type="Node2D" parent="Camera2D"]
+[node name="vignette" type="Node2D" parent="Camera2D" unique_id=964929852]
 visible = false
 z_index = 4000
 
-[node name="ColorRect" type="ColorRect" parent="Camera2D/vignette"]
+[node name="ColorRect" type="ColorRect" parent="Camera2D/vignette" unique_id=1165732699]
 material = SubResource("CanvasItemMaterial_0hhvv")
 offset_left = -766.0
 offset_top = -432.0
@@ -1601,14 +1601,14 @@ offset_right = 770.0
 offset_bottom = 432.0
 color = Color(1, 1, 1, 0.011)
 
-[node name="Sprite2D" type="Sprite2D" parent="Camera2D/vignette"]
+[node name="Sprite2D" type="Sprite2D" parent="Camera2D/vignette" unique_id=1422231705]
 use_parent_material = true
 position = Vector2(-780, -432)
 scale = Vector2(0.85, 0.85)
 texture = ExtResource("260_0hhvv")
 centered = false
 
-[node name="Sprite2D4" type="Sprite2D" parent="Camera2D/vignette"]
+[node name="Sprite2D4" type="Sprite2D" parent="Camera2D/vignette" unique_id=1835180823]
 use_parent_material = true
 position = Vector2(-780, 9.15527e-05)
 scale = Vector2(0.85, 0.85)
@@ -1616,7 +1616,7 @@ texture = ExtResource("260_0hhvv")
 centered = false
 flip_v = true
 
-[node name="Sprite2D2" type="Sprite2D" parent="Camera2D/vignette"]
+[node name="Sprite2D2" type="Sprite2D" parent="Camera2D/vignette" unique_id=1275431600]
 use_parent_material = true
 position = Vector2(0.000183105, -432)
 scale = Vector2(0.85, 0.85)
@@ -1624,7 +1624,7 @@ texture = ExtResource("260_0hhvv")
 centered = false
 flip_h = true
 
-[node name="Sprite2D3" type="Sprite2D" parent="Camera2D/vignette"]
+[node name="Sprite2D3" type="Sprite2D" parent="Camera2D/vignette" unique_id=572935027]
 use_parent_material = true
 position = Vector2(6.93889e-18, -8)
 scale = Vector2(0.85, 0.85)
@@ -1633,18 +1633,18 @@ centered = false
 flip_h = true
 flip_v = true
 
-[node name="hud" type="Node2D" parent="Camera2D"]
+[node name="hud" type="Node2D" parent="Camera2D" unique_id=177006060]
 z_index = 4004
 material = SubResource("CanvasItemMaterial_3f7oh")
 position = Vector2(-638, -352)
 scale = Vector2(0.9, 0.9)
 
-[node name="crest" type="Sprite2D" parent="Camera2D/hud"]
+[node name="crest" type="Sprite2D" parent="Camera2D/hud" unique_id=1080113746]
 use_parent_material = true
 position = Vector2(110, -2)
 texture = SubResource("AtlasTexture_abcdv")
 
-[node name="health" type="TextureProgressBar" parent="Camera2D/hud"]
+[node name="health" type="TextureProgressBar" parent="Camera2D/hud" unique_id=724789994]
 texture_repeat = 2
 use_parent_material = true
 offset_left = 50.0
@@ -1659,7 +1659,7 @@ texture_under = SubResource("AtlasTexture_l6wcb")
 texture_progress = SubResource("AtlasTexture_14ttj")
 script = ExtResource("261_ebaw4")
 
-[node name="silk" type="TextureProgressBar" parent="Camera2D/hud"]
+[node name="silk" type="TextureProgressBar" parent="Camera2D/hud" unique_id=1323790522]
 use_parent_material = true
 offset_left = 28.0
 offset_top = 34.0
@@ -1674,7 +1674,7 @@ texture_progress = SubResource("AtlasTexture_ofyar")
 texture_progress_offset = Vector2(9.196, 10)
 tint_over = Color(1, 1, 1, 0)
 
-[node name="fpscounter" type="Label" parent="Camera2D/hud"]
+[node name="fpscounter" type="Label" parent="Camera2D/hud" unique_id=352551064]
 material = ExtResource("265_drnk6")
 offset_left = 160.0
 offset_top = 48.8889
@@ -1684,7 +1684,7 @@ theme_override_fonts/font = ExtResource("265_ycudh")
 text = "FPS: %02.01d"
 script = ExtResource("266_drnk6")
 
-[node name="postproc" type="ColorRect" parent="Camera2D"]
+[node name="postproc" type="ColorRect" parent="Camera2D" unique_id=435925926]
 editor_description = "breaks all my other shaders unfortunately
 TODO: fix tht (duh)"
 visible = false
@@ -1695,11 +1695,11 @@ offset_top = -438.0
 offset_right = 776.0
 offset_bottom = 442.0
 
-[node name="dialogue" type="Node2D" parent="Camera2D"]
+[node name="dialogue" type="Node2D" parent="Camera2D" unique_id=243423154]
 z_index = 4044
 position = Vector2(0, -168)
 
-[node name="ColorRect" type="ColorRect" parent="Camera2D/dialogue"]
+[node name="ColorRect" type="ColorRect" parent="Camera2D/dialogue" unique_id=1637060235]
 material = SubResource("ShaderMaterial_k7ppa")
 anchors_preset = 5
 anchor_left = 0.5
@@ -1711,11 +1711,11 @@ offset_bottom = 16.0
 grow_horizontal = 2
 color = Color(0, 0, 0, 0.054902)
 
-[node name="PromptIdle0000" type="Sprite2D" parent="Camera2D/dialogue"]
+[node name="PromptIdle0000" type="Sprite2D" parent="Camera2D/dialogue" unique_id=2055728797]
 material = ExtResource("265_drnk6")
 texture = ExtResource("270_ya5nd")
 
-[node name="Label" type="Label" parent="Camera2D/dialogue"]
+[node name="Label" type="Label" parent="Camera2D/dialogue" unique_id=1707069620]
 material = ExtResource("265_drnk6")
 anchors_preset = 8
 anchor_left = 0.5
@@ -1733,10 +1733,10 @@ text = "Come no closer, ghost."
 horizontal_alignment = 1
 script = ExtResource("271_avwwb")
 
-[node name="gui" type="Node2D" parent="Camera2D"]
+[node name="gui" type="Node2D" parent="Camera2D" unique_id=1003216483]
 z_index = 4096
 
-[node name="PointLight2D" type="PointLight2D" parent="."]
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=308689779]
 visible = false
 energy = 0.6
 range_item_cull_mask = 5
@@ -1745,7 +1745,7 @@ texture_scale = 10.0
 script = ExtResource("269_t4i80")
 ingame_visible = true
 
-[node name="dustlight" type="PointLight2D" parent="."]
+[node name="dustlight" type="PointLight2D" parent="." unique_id=1147494540]
 visible = false
 energy = 16.0
 range_item_cull_mask = 4
@@ -1754,7 +1754,7 @@ texture_scale = 6.0
 script = ExtResource("269_t4i80")
 ingame_visible = true
 
-[node name="voice" type="AudioStreamPlayer2D" parent="."]
+[node name="voice" type="AudioStreamPlayer2D" parent="." unique_id=1297723647]
 position = Vector2(0, -14)
 stream = ExtResource("256_qoe16")
 bus = &"voice"
@@ -1779,7 +1779,7 @@ sounds = Dictionary[StringName, AudioStream]({
 &"un-egale": ExtResource("272_7emqb")
 })
 
-[node name="soundfx" type="AudioStreamPlayer2D" parent="."]
+[node name="soundfx" type="AudioStreamPlayer2D" parent="." unique_id=247586379]
 position = Vector2(0, 68)
 max_polyphony = 8
 bus = &"sfx"
@@ -1793,70 +1793,70 @@ sounds = Dictionary[StringName, AudioStream]({
 &"threadstorm": ExtResource("278_lxmeu")
 })
 
-[node name="attacks" type="Node2D" parent="."]
+[node name="attacks" type="Node2D" parent="." unique_id=1315881076]
 editor_description = "complete eyesore, still works if `visible` is faise though so leave it like that unless you really need to see it"
 
-[node name="main" type="Area2D" parent="attacks"]
+[node name="main" type="Area2D" parent="attacks" unique_id=1996165417]
 visible = false
 position = Vector2(0, 18)
 collision_layer = 2
 collision_mask = 2
 monitorable = false
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="attacks/main"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="attacks/main" unique_id=466452107]
 polygon = PackedVector2Array(-34, -84, -32, 42, 90, 48, 158, 34, 172, 14, 156, -34, 96, -60)
 
-[node name="sprint" type="Area2D" parent="attacks"]
+[node name="sprint" type="Area2D" parent="attacks" unique_id=768559469]
 visible = false
 position = Vector2(0, 18)
 collision_layer = 2
 collision_mask = 2
 monitorable = false
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="attacks/sprint"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="attacks/sprint" unique_id=1978858249]
 polygon = PackedVector2Array(-158, -18, -142, 18, 22, 30, 142, 38, 174, -2, 150, -30, 100, -40, 40, -36)
 
-[node name="pogo" type="Area2D" parent="attacks"]
+[node name="pogo" type="Area2D" parent="attacks" unique_id=1538937506]
 visible = false
 position = Vector2(0, 18)
 collision_layer = 2
 collision_mask = 2
 monitorable = false
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="attacks/pogo"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="attacks/pogo" unique_id=1767095496]
 polygon = PackedVector2Array(-46, -40, 6, 56, 90, 106, -8, -50)
 
-[node name="up" type="Area2D" parent="attacks"]
+[node name="up" type="Area2D" parent="attacks" unique_id=1361048921]
 visible = false
 position = Vector2(0, 18)
 collision_layer = 2
 collision_mask = 2
 monitorable = false
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="attacks/up"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="attacks/up" unique_id=357672299]
 polygon = PackedVector2Array(-80, 48, -68, -78, -24, -186, 0, -202, 26, -184, 48, -118, 60, 52)
 
-[node name="stepdetector" type="Area2D" parent="attacks"]
+[node name="stepdetector" type="Area2D" parent="attacks" unique_id=1906772272]
 visible = false
 position = Vector2(34, 12)
 collision_layer = 2
 monitorable = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="attacks/stepdetector"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="attacks/stepdetector" unique_id=276361754]
 position = Vector2(-4, 0.75)
 shape = SubResource("RectangleShape2D_3f7oh")
 
-[node name="threadstorm" type="Area2D" parent="attacks"]
+[node name="threadstorm" type="Area2D" parent="attacks" unique_id=1863168454]
 collision_layer = 2
 collision_mask = 2
 monitorable = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="attacks/threadstorm"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="attacks/threadstorm" unique_id=2144946460]
 visible = false
 shape = SubResource("CircleShape2D_dvxab")
 debug_color = Color(0.982115, 0, 0.365079, 0.42)
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="attacks/threadstorm"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="attacks/threadstorm" unique_id=779600262]
 scale = Vector2(1.5, 1.5)
 sprite_frames = SubResource("SpriteFrames_rbupm")
 autoplay = "default"

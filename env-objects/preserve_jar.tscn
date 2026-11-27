@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://cfdg2jref2uki"]
+[gd_scene format=3 uid="uid://cfdg2jref2uki"]
 
 [ext_resource type="Texture2D" uid="uid://bkjimr1clcewp" path="res://assets/Images/Environment/SeaOfSorrow-civilised/preserve_jars_0002_1.png" id="1_dabbl"]
 [ext_resource type="Script" uid="uid://df6de5jecbdyi" path="res://scripts/breakablething.gd" id="1_l2why"]
@@ -32,33 +32,33 @@ scale_min = 0.23
 scale_max = 0.27
 anim_offset_max = 1.0
 
-[node name="Area2D" type="Area2D"]
+[node name="Area2D" type="Area2D" unique_id=1176799370]
 collision_layer = 2
 collision_mask = 2
 monitoring = false
 script = ExtResource("1_l2why")
 
-[node name="BreakableThingTexture" type="Sprite2D" parent="."]
+[node name="BreakableThingTexture" type="Sprite2D" parent="." unique_id=240012871]
 self_modulate = Color(1, 1, 1, 0.917)
 show_behind_parent = true
 position = Vector2(0, -39)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("3_v3yc2")
 
-[node name="Sprite2D2" type="Sprite2D" parent="BreakableThingTexture"]
+[node name="Sprite2D2" type="Sprite2D" parent="BreakableThingTexture" unique_id=54647261]
 show_behind_parent = true
 position = Vector2(0, -136)
 texture = ExtResource("1_dabbl")
 
-[node name="RemainingTexture" type="Sprite2D" parent="."]
+[node name="RemainingTexture" type="Sprite2D" parent="." unique_id=1867159750]
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("1_dabbl")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1479823308]
 position = Vector2(0, -36.5)
 shape = SubResource("RectangleShape2D_wegcm")
 
-[node name="BreakableThingParticles" type="GPUParticles2D" parent="."]
+[node name="BreakableThingParticles" type="GPUParticles2D" parent="." unique_id=1442062332]
 self_modulate = Color(1, 0.908114, 0.875506, 1)
 material = SubResource("CanvasItemMaterial_nqha8")
 position = Vector2(0, -38)

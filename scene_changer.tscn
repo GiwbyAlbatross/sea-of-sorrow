@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://chywu1psj7shh"]
+[gd_scene format=3 uid="uid://chywu1psj7shh"]
 
 [ext_resource type="Script" uid="uid://cfy1glx4o1lfw" path="res://scripts/scenechanger.gd" id="1_7s0lh"]
 
-[node name="SceneChanger" type="Area2D"]
+[node name="SceneChanger" type="Area2D" unique_id=1213911612]
 collision_layer = 2
 collision_mask = 2
 monitorable = false

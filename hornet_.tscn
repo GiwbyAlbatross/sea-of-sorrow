@@ -1,4 +1,4 @@
-[gd_scene load_steps=264 format=3 uid="uid://i1c3bt7uw2pl"]
+[gd_scene format=3 uid="uid://i1c3bt7uw2pl"]
 
 [ext_resource type="Script" uid="uid://b1uueib43j2w0" path="res://scripts/hornet.gd" id="1_fffpd"]
 [ext_resource type="Texture2D" uid="uid://cihfiyyqytact" path="res://assets/Images/BackGround/MossHole/0.png" id="1_gcbpj"]
@@ -309,7 +309,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("15_wevud")
 }],
-"loop": false,
+"loop": 0,
 "name": &"CREN",
 "speed": 15.0
 }, {
@@ -347,7 +347,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("26_enx4o")
 }],
-"loop": true,
+"loop": 1,
 "name": &"_lookdown",
 "speed": 12.0
 }, {
@@ -376,7 +376,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("34_uh6ny")
 }],
-"loop": false,
+"loop": 0,
 "name": &"airdash",
 "speed": 12.0
 }, {
@@ -399,7 +399,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("40_5wu0a")
 }],
-"loop": false,
+"loop": 0,
 "name": &"attack0",
 "speed": 15.0
 }, {
@@ -422,7 +422,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("46_oiuvp")
 }],
-"loop": false,
+"loop": 0,
 "name": &"attack1",
 "speed": 15.0
 }, {
@@ -460,7 +460,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("57_rbupm")
 }],
-"loop": false,
+"loop": 0,
 "name": &"attackbounce",
 "speed": 15.0
 }, {
@@ -480,7 +480,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("62_cg3qe")
 }],
-"loop": false,
+"loop": 0,
 "name": &"attackdown",
 "speed": 15.0
 }, {
@@ -500,7 +500,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("67_028nx")
 }],
-"loop": true,
+"loop": 1,
 "name": &"attackup",
 "speed": 15.0
 }, {
@@ -565,7 +565,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("87_k5yqg")
 }],
-"loop": false,
+"loop": 0,
 "name": &"clawline-attack",
 "speed": 15.0
 }, {
@@ -597,7 +597,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("96_b0t3p")
 }],
-"loop": false,
+"loop": 0,
 "name": &"dash",
 "speed": 15.0
 }, {
@@ -620,7 +620,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("102_886eh")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 12.0
 }, {
@@ -637,7 +637,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("106_2v3oi")
 }],
-"loop": true,
+"loop": 1,
 "name": &"defend",
 "speed": 10.0
 }, {
@@ -651,7 +651,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("109_nrsax")
 }],
-"loop": false,
+"loop": 0,
 "name": &"defendbegin",
 "speed": 12.0
 }, {
@@ -662,7 +662,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("111_cayo1")
 }],
-"loop": false,
+"loop": 0,
 "name": &"defendend",
 "speed": 12.0
 }, {
@@ -679,7 +679,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("115_bjs05")
 }],
-"loop": true,
+"loop": 1,
 "name": &"die",
 "speed": 10.0
 }, {
@@ -705,7 +705,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("122_kfomw")
 }],
-"loop": false,
+"loop": 0,
 "name": &"evade",
 "speed": 15.0
 }, {
@@ -725,7 +725,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("127_j826x")
 }],
-"loop": true,
+"loop": 1,
 "name": &"fall",
 "speed": 12.0
 }, {
@@ -757,7 +757,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("136_hslsy")
 }],
-"loop": true,
+"loop": 1,
 "name": &"grab",
 "speed": 12.0
 }, {
@@ -780,7 +780,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("142_8lwhl")
 }],
-"loop": false,
+"loop": 0,
 "name": &"hurt",
 "speed": 12.0
 }, {
@@ -803,7 +803,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("148_kch2c")
 }],
-"loop": false,
+"loop": 0,
 "name": &"jump",
 "speed": 15.0
 }, {
@@ -820,7 +820,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("152_ng3tl")
 }],
-"loop": false,
+"loop": 0,
 "name": &"land-hard",
 "speed": 12.0
 }, {
@@ -840,7 +840,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("157_sipwa")
 }],
-"loop": false,
+"loop": 0,
 "name": &"land-soft",
 "speed": 12.0
 }, {
@@ -860,7 +860,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("162_5uaj5")
 }],
-"loop": false,
+"loop": 0,
 "name": &"leave",
 "speed": 12.0
 }, {
@@ -874,7 +874,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("165_8l7dm")
 }],
-"loop": false,
+"loop": 0,
 "name": &"leavebegin",
 "speed": 12.0
 }, {
@@ -885,7 +885,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("166_648df")
 }],
-"loop": false,
+"loop": 0,
 "name": &"leaveend",
 "speed": 12.0
 }, {
@@ -893,7 +893,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("167_3anhs")
 }],
-"loop": true,
+"loop": 1,
 "name": &"lookdown",
 "speed": 5.0
 }, {
@@ -901,7 +901,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("168_fjkew")
 }],
-"loop": true,
+"loop": 1,
 "name": &"lookup",
 "speed": 5.0
 }, {
@@ -924,7 +924,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("174_grj6l")
 }],
-"loop": true,
+"loop": 1,
 "name": &"lowhp",
 "speed": 12.0
 }, {
@@ -950,7 +950,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("181_w6037")
 }],
-"loop": false,
+"loop": 0,
 "name": &"parry",
 "speed": 15.0
 }, {
@@ -958,7 +958,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("182_f1ijj")
 }],
-"loop": true,
+"loop": 1,
 "name": &"sit",
 "speed": 5.0
 }, {
@@ -990,7 +990,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("191_lj4yg")
 }],
-"loop": true,
+"loop": 1,
 "name": &"sprint",
 "speed": 15.0
 }, {
@@ -1022,7 +1022,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("200_x1t7d")
 }],
-"loop": false,
+"loop": 0,
 "name": &"sprint-attack",
 "speed": 15.0
 }, {
@@ -1066,7 +1066,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("213_84tj4")
 }],
-"loop": false,
+"loop": 0,
 "name": &"sprint-jump",
 "speed": 15.0
 }, {
@@ -1110,7 +1110,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("226_7nvv2")
 }],
-"loop": true,
+"loop": 1,
 "name": &"threadstorm",
 "speed": 12.0
 }, {
@@ -1136,7 +1136,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("233_bvv46")
 }],
-"loop": false,
+"loop": 0,
 "name": &"threadstorm_begin",
 "speed": 12.0
 }, {
@@ -1147,7 +1147,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("235_g58ku")
 }],
-"loop": false,
+"loop": 0,
 "name": &"threadstorm_end",
 "speed": 15.0
 }, {
@@ -1161,7 +1161,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("238_q8s23")
 }],
-"loop": false,
+"loop": 0,
 "name": &"turn",
 "speed": 5.0
 }, {
@@ -1190,7 +1190,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("246_oqv3w")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk",
 "speed": 12.0
 }, {
@@ -1213,7 +1213,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("252_q56sl")
 }],
-"loop": false,
+"loop": 0,
 "name": &"walkbegin",
 "speed": 12.0
 }, {
@@ -1227,7 +1227,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("255_xxn3g")
 }],
-"loop": false,
+"loop": 0,
 "name": &"walkend",
 "speed": 12.0
 }, {
@@ -1235,7 +1235,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("256_mqfs5")
 }],
-"loop": true,
+"loop": 1,
 "name": &"wall",
 "speed": 5.0
 }]
@@ -1243,72 +1243,72 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_fw5au"]
 size = Vector2(47, 97)
 
-[node name="Node2D" type="Node2D"]
+[node name="Node2D" type="Node2D" unique_id=1876415898]
 
-[node name="Parallax2D" type="Parallax2D" parent="."]
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=633632196]
 scroll_scale = Vector2(0.9, 0.9)
 
-[node name="0" type="Sprite2D" parent="Parallax2D"]
+[node name="0" type="Sprite2D" parent="Parallax2D" unique_id=665794657]
 show_behind_parent = true
 texture = ExtResource("1_gcbpj")
 
-[node name="floor" type="Node2D" parent="."]
+[node name="floor" type="Node2D" parent="." unique_id=798942614]
 position = Vector2(-483, 147)
 
-[node name="Parallax2D" type="Parallax2D" parent="floor"]
+[node name="Parallax2D" type="Parallax2D" parent="floor" unique_id=1824532436]
 scroll_scale = Vector2(1.1, 1)
 repeat_size = Vector2(275, 0)
 repeat_times = 12
 
-[node name="ColorRect" type="ColorRect" parent="floor/Parallax2D"]
+[node name="ColorRect" type="ColorRect" parent="floor/Parallax2D" unique_id=2035280787]
 offset_left = -95.0
 offset_right = 180.0
 offset_bottom = 307.0
 color = Color(0, 0, 0, 1)
 
-[node name="MossholeFloor0" type="Sprite2D" parent="floor/Parallax2D"]
+[node name="MossholeFloor0" type="Sprite2D" parent="floor/Parallax2D" unique_id=583317970]
 position = Vector2(-61, 1)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("258_h3ku4")
 
-[node name="MossholeFloor1" type="Sprite2D" parent="floor/Parallax2D"]
+[node name="MossholeFloor1" type="Sprite2D" parent="floor/Parallax2D" unique_id=180133091]
 position = Vector2(3, 0)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("259_2h4cs")
 
-[node name="MossholeFloor2" type="Sprite2D" parent="floor/Parallax2D"]
+[node name="MossholeFloor2" type="Sprite2D" parent="floor/Parallax2D" unique_id=922459284]
 position = Vector2(74, 2)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("260_dapks")
 
-[node name="MossholeFloor3" type="Sprite2D" parent="floor/Parallax2D"]
+[node name="MossholeFloor3" type="Sprite2D" parent="floor/Parallax2D" unique_id=1298234893]
 position = Vector2(146.25, 1.5)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("258_h3ku4")
 
-[node name="StaticBody2D" type="StaticBody2D" parent="floor"]
+[node name="StaticBody2D" type="StaticBody2D" parent="floor" unique_id=1201174034]
 position = Vector2(369, -210)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="floor/StaticBody2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="floor/StaticBody2D" unique_id=1314480868]
 position = Vector2(-1, 213)
 shape = SubResource("RectangleShape2D_v8f2s")
 
-[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=2045377404]
 position = Vector2(-114, -63)
 scale = Vector2(0.5, 0.5)
 script = ExtResource("1_fffpd")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=983403393]
 sprite_frames = SubResource("SpriteFrames_vtalx")
 animation = &"turn"
 autoplay = "default"
 frame = 2
 frame_progress = 1.0
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1119157337]
 position = Vector2(0, 27)
 shape = SubResource("RectangleShape2D_fw5au")
 
-[node name="Camera2D" type="Camera2D" parent="CharacterBody2D"]
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1110222207]
 zoom = Vector2(2, 2)
 position_smoothing_enabled = true

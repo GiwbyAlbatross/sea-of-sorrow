@@ -1,4 +1,4 @@
-[gd_scene load_steps=27 format=3 uid="uid://pjycgg1jhqnf"]
+[gd_scene format=3 uid="uid://pjycgg1jhqnf"]
 
 [ext_resource type="Script" uid="uid://opmr36g0nmnn" path="res://scripts/fuzzy_stalker.gd" id="1_66kyh"]
 [ext_resource type="Texture2D" uid="uid://pshos0hb6x62" path="res://assets/Animations/Enemy/FuzzyStalker/dive/SM_stalk_dive0006.png" id="2_dgswh"]
@@ -46,7 +46,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("7_spc5l")
 }],
-"loop": false,
+"loop": 0,
 "name": &"appear",
 "speed": 15.0
 }, {
@@ -75,7 +75,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("15_fnpi4")
 }],
-"loop": false,
+"loop": 0,
 "name": &"call",
 "speed": 15.0
 }, {
@@ -83,7 +83,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("16_mrjna")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }, {
@@ -109,7 +109,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("2_dgswh")
 }],
-"loop": false,
+"loop": 0,
 "name": &"dive",
 "speed": 15.0
 }, {
@@ -126,7 +126,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("20_w2j6y")
 }],
-"loop": false,
+"loop": 0,
 "name": &"hop",
 "speed": 12.0
 }, {
@@ -143,7 +143,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("20_w2j6y")
 }],
-"loop": true,
+"loop": 1,
 "name": &"hoprun",
 "speed": 15.0
 }, {
@@ -154,7 +154,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("6_ccrev")
 }],
-"loop": false,
+"loop": 0,
 "name": &"jump_begin",
 "speed": 6.0
 }, {
@@ -174,7 +174,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("16_mrjna")
 }],
-"loop": false,
+"loop": 0,
 "name": &"jump_end",
 "speed": 12.0
 }, {
@@ -182,7 +182,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("6_ccrev")
 }],
-"loop": true,
+"loop": 1,
 "name": &"jump_loop",
 "speed": 5.0
 }, {
@@ -199,7 +199,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("24_0fhbk")
 }],
-"loop": true,
+"loop": 1,
 "name": &"leap (broken)",
 "speed": 5.0
 }]
@@ -207,22 +207,22 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_17juy"]
 size = Vector2(134, 140)
 
-[node name="FuzzyStalker" type="CharacterBody2D"]
+[node name="FuzzyStalker" type="CharacterBody2D" unique_id=1141939334]
 collision_layer = 2
 collision_mask = 3
 script = ExtResource("1_66kyh")
 
-[node name="dontshowthisinproduction" type="ColorRect" parent="."]
+[node name="dontshowthisinproduction" type="ColorRect" parent="." unique_id=1582307090]
 visible = false
 offset_left = -124.0
 offset_top = -156.0
 offset_right = 159.0
 offset_bottom = 131.0
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=285848839]
 sprite_frames = SubResource("SpriteFrames_7xv5n")
 autoplay = "default"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=331311787]
 position = Vector2(0, 5)
 shape = SubResource("RectangleShape2D_17juy")

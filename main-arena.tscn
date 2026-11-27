@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://bo01aevmqp7wc"]
+[gd_scene format=3 uid="uid://bo01aevmqp7wc"]
 
 [ext_resource type="Texture2D" uid="uid://cg1nk7njt3q0r" path="res://assets/Images/hornet-arena.png" id="1_kgr2g"]
 [ext_resource type="Texture2D" uid="uid://4i6my2b1iuak" path="res://assets/Particles/spatter_white.png" id="2_ehdms"]
@@ -17,26 +17,26 @@ scale_min = 0.21
 scale_max = 0.21
 turbulence_enabled = true
 
-[node name="Node2D" type="Node2D"]
+[node name="Node2D" type="Node2D" unique_id=1929029639]
 
-[node name="arena" type="StaticBody2D" parent="."]
+[node name="arena" type="StaticBody2D" parent="." unique_id=380261236]
 
-[node name="bg" type="Sprite2D" parent="arena"]
+[node name="bg" type="Sprite2D" parent="arena" unique_id=1571694873]
 position = Vector2(143, 159)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("1_kgr2g")
 
-[node name="GPUParticles2D" type="GPUParticles2D" parent="arena/bg"]
+[node name="GPUParticles2D" type="GPUParticles2D" parent="arena/bg" unique_id=2025093509]
 position = Vector2(-422.015, 817.33)
 amount = 64
 texture = ExtResource("2_ehdms")
 lifetime = 2.0
 process_material = SubResource("ParticleProcessMaterial_0h0n8")
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="arena"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="arena" unique_id=1053633729]
 polygon = PackedVector2Array(-237, -111, -236, 371, 527, 371, 529, 135, 534, 135, 538, 2, 543, -111, -231, -114, -231, -131, 602, -146, 567, 431, -264, 418, -262, -115)
 
-[node name="Label" type="Label" parent="arena"]
+[node name="Label" type="Label" parent="arena" unique_id=60444215]
 offset_left = -218.0
 offset_top = -49.0
 offset_right = 70.0
@@ -44,13 +44,13 @@ offset_bottom = -26.0
 scale = Vector2(0.4, 0.4)
 text = "It's a screenshot okay leave me alone"
 
-[node name="hornet" parent="." instance=ExtResource("2_xhc18")]
+[node name="hornet" parent="." unique_id=1147853744 instance=ExtResource("2_xhc18")]
 unique_name_in_owner = true
 position = Vector2(-197, 332)
 
-[node name="OGHornetTheme" type="AudioStreamPlayer" parent="."]
+[node name="OGHornetTheme" type="AudioStreamPlayer" parent="." unique_id=1399812160]
 stream = ExtResource("3_xhc18")
 
-[node name="FuzzyStalker" parent="." instance=ExtResource("6_6qpxq")]
+[node name="FuzzyStalker" parent="." unique_id=1751924995 instance=ExtResource("6_6qpxq")]
 position = Vector2(207, 351)
 scale = Vector2(0.25, 0.25)

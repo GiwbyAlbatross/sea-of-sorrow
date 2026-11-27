@@ -1,4 +1,4 @@
-[gd_scene load_steps=65 format=3 uid="uid://chwv8uj0rntum"]
+[gd_scene format=3 uid="uid://chwv8uj0rntum"]
 
 [ext_resource type="Script" uid="uid://ceg7bc17fbjj0" path="res://scripts/visible_setter_onload.gd" id="1_a01c4"]
 [ext_resource type="Texture2D" uid="uid://q1vy6un47wja" path="res://assets/Images/Environment/SeaOfSorrow-civilised/Understore_bg_big_pipes_0002_1.png" id="1_fmtgl"]
@@ -71,7 +71,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("9_kg6kc")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 12.0
 }]
@@ -157,36 +157,36 @@ shader_parameter/soft_edge_size = 0.5
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nneug"]
 size = Vector2(20, 100)
 
-[node name="Node2D" type="Node2D"]
+[node name="Node2D" type="Node2D" unique_id=2035069964]
 
-[node name="world-bg" type="Node2D" parent="."]
+[node name="world-bg" type="Node2D" parent="." unique_id=829510833]
 
-[node name="world" type="Node2D" parent="world-bg"]
+[node name="world" type="Node2D" parent="world-bg" unique_id=1826526629]
 
-[node name="CanvasGroup_003 (pipes area bg)" type="CanvasGroup" parent="world-bg/world"]
+[node name="CanvasGroup_003 (pipes area bg)" type="CanvasGroup" parent="world-bg/world" unique_id=2033584518]
 
-[node name="SongCityPipes0024Fan1" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)"]
+[node name="SongCityPipes0024Fan1" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)" unique_id=895898174]
 position = Vector2(800, 333)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("1_w642h")
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(0.95, 0.96)
 
-[node name="SongCityPipes0024Fan2" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)"]
+[node name="SongCityPipes0024Fan2" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)" unique_id=1281739138]
 position = Vector2(928, 339)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("1_w642h")
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(0.95, 0.96)
 
-[node name="UnderstoreBgBigPipesFar00001" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)"]
+[node name="UnderstoreBgBigPipesFar00001" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)" unique_id=1097500341]
 position = Vector2(654, 295)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_1b6gb")
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(0.95, 1)
 
-[node name="UnderstoreBgBigPipes00021" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)"]
+[node name="UnderstoreBgBigPipes00021" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)" unique_id=1738535094]
 position = Vector2(1020, 176)
 scale = Vector2(0.6, 0.6)
 texture = ExtResource("1_fmtgl")
@@ -194,124 +194,124 @@ flip_v = true
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(0.95, 0.95)
 
-[node name="Node2D" type="Node2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)"]
+[node name="Node2D" type="Node2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)" unique_id=2101431974]
 position = Vector2(823, 227)
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(0.96, 0.97)
 
-[node name="UnderstorePipesWallBack1" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D"]
+[node name="UnderstorePipesWallBack1" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D" unique_id=576717595]
 position = Vector2(-39, 7)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("3_avkat")
 
-[node name="UnderstorePipesWallBack2" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D"]
+[node name="UnderstorePipesWallBack2" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D" unique_id=1290923007]
 position = Vector2(74, 6)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("3_avkat")
 
-[node name="UnderstorePipesWallBack3" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D"]
+[node name="UnderstorePipesWallBack3" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D" unique_id=1529958812]
 position = Vector2(99, 6)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("3_avkat")
 flip_h = true
 
-[node name="Node2D2" type="Node2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)"]
+[node name="Node2D2" type="Node2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)" unique_id=1700300]
 position = Vector2(837, 287)
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(0.97, 0.98)
 
-[node name="UnderstorePipesWallBack0" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D2"]
+[node name="UnderstorePipesWallBack0" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D2" unique_id=165110001]
 position = Vector2(111, -1)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("3_avkat")
 
-[node name="UnderstorePipesWallBack5" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D2"]
+[node name="UnderstorePipesWallBack5" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D2" unique_id=636951805]
 show_behind_parent = true
 position = Vector2(-96, -14)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("3_avkat")
 
-[node name="UnderstorePipesWallBack4" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D2"]
+[node name="UnderstorePipesWallBack4" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D2" unique_id=793445443]
 show_behind_parent = true
 position = Vector2(-64, 49)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("3_avkat")
 
-[node name="UnderstorePipesWallBack3" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D2"]
+[node name="UnderstorePipesWallBack3" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D2" unique_id=681473118]
 show_behind_parent = true
 position = Vector2(-19, -10)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("3_avkat")
 
-[node name="UnderstorePipesWallBack1" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D2"]
+[node name="UnderstorePipesWallBack1" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D2" unique_id=323181164]
 show_behind_parent = true
 position = Vector2(25, -15)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("3_avkat")
 flip_h = true
 
-[node name="Node2D3" type="Node2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)"]
+[node name="Node2D3" type="Node2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)" unique_id=292700400]
 position = Vector2(849, 346)
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(0.98, 0.99)
 
-[node name="UnderstorePipesWallBack2" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D3"]
+[node name="UnderstorePipesWallBack2" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D3" unique_id=1672192203]
 show_behind_parent = true
 position = Vector2(59, -63)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("3_avkat")
 
-[node name="UnderstorePipesWallBack3" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D3"]
+[node name="UnderstorePipesWallBack3" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D3" unique_id=330547973]
 position = Vector2(38, -2)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("3_avkat")
 
-[node name="UnderstorePipesWallBack4" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D3"]
+[node name="UnderstorePipesWallBack4" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area bg)/Node2D3" unique_id=1611375691]
 position = Vector2(-5, 9)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("3_avkat")
 
-[node name="CanvasGroup_002 (bg)" type="CanvasGroup" parent="world-bg/world"]
+[node name="CanvasGroup_002 (bg)" type="CanvasGroup" parent="world-bg/world" unique_id=930761760]
 editor_description = "despite having transparent textures it doesn't need to be not a CanvasGroup because they don't overlap"
 
-[node name="bg-pillars" type="Node2D" parent="world-bg/world/CanvasGroup_002 (bg)"]
+[node name="bg-pillars" type="Node2D" parent="world-bg/world/CanvasGroup_002 (bg)" unique_id=1252068210]
 
-[node name="bg-pillar0" type="Sprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/bg-pillars"]
+[node name="bg-pillar0" type="Sprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/bg-pillars" unique_id=882992209]
 position = Vector2(6, -80)
 scale = Vector2(1.5, 1.5)
 texture = ExtResource("4_i40t7")
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(0.85, 1)
 
-[node name="bg-pillar1" type="Sprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/bg-pillars"]
+[node name="bg-pillar1" type="Sprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/bg-pillars" unique_id=1674241547]
 position = Vector2(289, -80)
 scale = Vector2(1.5, 1.5)
 texture = ExtResource("4_i40t7")
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(0.85, 1)
 
-[node name="bg-pillar2" type="Sprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/bg-pillars"]
+[node name="bg-pillar2" type="Sprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/bg-pillars" unique_id=1544399288]
 position = Vector2(588, -80)
 scale = Vector2(1.5, 1.5)
 texture = ExtResource("4_i40t7")
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(0.85, 1)
 
-[node name="bg-pillar3" type="Sprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/bg-pillars"]
+[node name="bg-pillar3" type="Sprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/bg-pillars" unique_id=2030628190]
 position = Vector2(879, -80)
 scale = Vector2(1.5, 1.5)
 texture = ExtResource("4_i40t7")
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(0.85, 1)
 
-[node name="HangingGardenFarWindows00001" type="Sprite2D" parent="world-bg/world/CanvasGroup_002 (bg)"]
+[node name="HangingGardenFarWindows00001" type="Sprite2D" parent="world-bg/world/CanvasGroup_002 (bg)" unique_id=42922966]
 position = Vector2(422, -89)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("2_wucsx")
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(0.9, 0.98)
 
-[node name="rain_000" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001"]
+[node name="rain_000" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001" unique_id=317489678]
 show_behind_parent = true
 material = ExtResource("4_obqu0")
 position = Vector2(-212, -168)
@@ -319,103 +319,103 @@ sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.768205
 
-[node name="rain_001" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000"]
+[node name="rain_001" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000" unique_id=960307010]
 material = ExtResource("4_obqu0")
 position = Vector2(124, 0)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_002" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000"]
+[node name="rain_002" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000" unique_id=1169762502]
 material = ExtResource("4_obqu0")
 position = Vector2(260, 0)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_003" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000"]
+[node name="rain_003" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000" unique_id=2054548397]
 material = ExtResource("4_obqu0")
 position = Vector2(424, 0)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_004" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000"]
+[node name="rain_004" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000" unique_id=1257700846]
 material = ExtResource("4_obqu0")
 position = Vector2(400, 152)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_005" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000"]
+[node name="rain_005" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000" unique_id=2068061523]
 material = ExtResource("4_obqu0")
 position = Vector2(216, 152)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_006" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000"]
+[node name="rain_006" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000" unique_id=456545300]
 material = ExtResource("4_obqu0")
 position = Vector2(40, 152)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_007" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000"]
+[node name="rain_007" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000" unique_id=387658710]
 material = ExtResource("4_obqu0")
 position = Vector2(12, 300)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_008" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000"]
+[node name="rain_008" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000" unique_id=210185290]
 material = ExtResource("4_obqu0")
 position = Vector2(172, 300)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_009" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000"]
+[node name="rain_009" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000" unique_id=295882478]
 material = ExtResource("4_obqu0")
 position = Vector2(328, 300)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_010" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000"]
+[node name="rain_010" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000" unique_id=1673657463]
 material = ExtResource("4_obqu0")
 position = Vector2(432, 300)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_011" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000"]
+[node name="rain_011" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000" unique_id=1079674761]
 material = ExtResource("4_obqu0")
 position = Vector2(360, 432)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_012" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000"]
+[node name="rain_012" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001/rain_000" unique_id=723155609]
 material = ExtResource("4_obqu0")
 position = Vector2(100, 432)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="PointLight2D" type="PointLight2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001"]
+[node name="PointLight2D" type="PointLight2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00001" unique_id=847635412]
 range_item_cull_mask = 5
 texture = ExtResource("4_cunt0")
 texture_scale = 1.3
 
-[node name="HangingGardenFarWindows00002" type="Sprite2D" parent="world-bg/world/CanvasGroup_002 (bg)"]
+[node name="HangingGardenFarWindows00002" type="Sprite2D" parent="world-bg/world/CanvasGroup_002 (bg)" unique_id=581754236]
 position = Vector2(753, -89)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("2_wucsx")
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(0.9, 0.98)
 
-[node name="rain_000" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002"]
+[node name="rain_000" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002" unique_id=1314430760]
 show_behind_parent = true
 material = ExtResource("4_obqu0")
 position = Vector2(212, -168)
@@ -424,189 +424,189 @@ sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.387124
 
-[node name="rain_001" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000"]
+[node name="rain_001" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000" unique_id=937653669]
 material = ExtResource("4_obqu0")
 position = Vector2(124, 0)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_002" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000"]
+[node name="rain_002" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000" unique_id=1238520585]
 material = ExtResource("4_obqu0")
 position = Vector2(260, 0)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_003" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000"]
+[node name="rain_003" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000" unique_id=556357075]
 material = ExtResource("4_obqu0")
 position = Vector2(424, 0)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_004" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000"]
+[node name="rain_004" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000" unique_id=1672546186]
 material = ExtResource("4_obqu0")
 position = Vector2(400, 152)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_005" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000"]
+[node name="rain_005" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000" unique_id=1043345965]
 material = ExtResource("4_obqu0")
 position = Vector2(216, 152)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_006" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000"]
+[node name="rain_006" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000" unique_id=247080266]
 material = ExtResource("4_obqu0")
 position = Vector2(40, 152)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_007" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000"]
+[node name="rain_007" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000" unique_id=1138245838]
 material = ExtResource("4_obqu0")
 position = Vector2(12, 300)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_008" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000"]
+[node name="rain_008" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000" unique_id=332074340]
 material = ExtResource("4_obqu0")
 position = Vector2(172, 300)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_009" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000"]
+[node name="rain_009" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000" unique_id=1083816045]
 material = ExtResource("4_obqu0")
 position = Vector2(328, 300)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_010" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000"]
+[node name="rain_010" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000" unique_id=1818941488]
 material = ExtResource("4_obqu0")
 position = Vector2(432, 300)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_011" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000"]
+[node name="rain_011" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000" unique_id=1636448384]
 material = ExtResource("4_obqu0")
 position = Vector2(360, 432)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="rain_012" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000"]
+[node name="rain_012" type="AnimatedSprite2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002/rain_000" unique_id=1854943677]
 material = ExtResource("4_obqu0")
 position = Vector2(100, 432)
 sprite_frames = SubResource("SpriteFrames_3vokg")
 autoplay = "default"
 frame_progress = 0.973201
 
-[node name="PointLight2D" type="PointLight2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002"]
+[node name="PointLight2D" type="PointLight2D" parent="world-bg/world/CanvasGroup_002 (bg)/HangingGardenFarWindows00002" unique_id=1188554990]
 range_item_cull_mask = 5
 texture = ExtResource("4_cunt0")
 texture_scale = 1.3
 
-[node name="CanvasGroup_000" type="CanvasGroup" parent="world-bg/world"]
+[node name="CanvasGroup_000" type="CanvasGroup" parent="world-bg/world" unique_id=2069877954]
 
-[node name="CanvasGroup_001" type="CanvasGroup" parent="world-bg/world"]
+[node name="CanvasGroup_001" type="CanvasGroup" parent="world-bg/world" unique_id=1637597333]
 
-[node name="JunkPilesUnderstore00231" type="Sprite2D" parent="world-bg/world/CanvasGroup_001"]
+[node name="JunkPilesUnderstore00231" type="Sprite2D" parent="world-bg/world/CanvasGroup_001" unique_id=138541930]
 position = Vector2(267, 50)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("6_rfujb")
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(0.98, 1)
 
-[node name="0106_bell_tunnel_01_small" parent="world-bg/world/CanvasGroup_001" instance=ExtResource("2_uxx65")]
+[node name="0106_bell_tunnel_01_small" parent="world-bg/world/CanvasGroup_001" unique_id=2192140 instance=ExtResource("2_uxx65")]
 position = Vector2(879, 69)
 scale = Vector2(0.5, 0.5)
 
-[node name="CanvasGroup_003 (pipes area)" type="CanvasGroup" parent="world-bg/world"]
+[node name="CanvasGroup_003 (pipes area)" type="CanvasGroup" parent="world-bg/world" unique_id=1165764916]
 
-[node name="UnderstoreWallFloorPipes0001Layer-17" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)"]
+[node name="UnderstoreWallFloorPipes0001Layer-17" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)" unique_id=1090847386]
 position = Vector2(1078, 366)
 rotation = -1.5708
 scale = Vector2(0.18, 0.18)
 texture = ExtResource("37_jm214")
 
-[node name="ColorRect" type="ColorRect" parent="world-bg/world/CanvasGroup_003 (pipes area)/UnderstoreWallFloorPipes0001Layer-17"]
+[node name="ColorRect" type="ColorRect" parent="world-bg/world/CanvasGroup_003 (pipes area)/UnderstoreWallFloorPipes0001Layer-17" unique_id=1024844685]
 offset_left = -188.0
 offset_top = -36.0
 offset_right = -66.0
 offset_bottom = 28.0
 color = Color(0, 0, 0, 1)
 
-[node name="LeftTunnelSide" type="StaticBody2D" parent="world-bg/world/CanvasGroup_003 (pipes area)"]
+[node name="LeftTunnelSide" type="StaticBody2D" parent="world-bg/world/CanvasGroup_003 (pipes area)" unique_id=1382736790]
 position = Vector2(958, 74)
 
-[node name="HornetCore0106BellTunnel01SmallBreakBridge_01" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/LeftTunnelSide"]
+[node name="HornetCore0106BellTunnel01SmallBreakBridge_01" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/LeftTunnelSide" unique_id=605876381]
 position = Vector2(4, -4)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("32_j07po")
 
-[node name="0026CogGiantLampPole_01" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/LeftTunnelSide/HornetCore0106BellTunnel01SmallBreakBridge_01"]
+[node name="0026CogGiantLampPole_01" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/LeftTunnelSide/HornetCore0106BellTunnel01SmallBreakBridge_01" unique_id=579126816]
 show_behind_parent = true
 position = Vector2(-20, 188)
 scale = Vector2(0.6, 0.6)
 texture = ExtResource("33_kg6kc")
 
-[node name="0026CogGiantLampPole_02" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/LeftTunnelSide/HornetCore0106BellTunnel01SmallBreakBridge_01/0026CogGiantLampPole_01"]
+[node name="0026CogGiantLampPole_02" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/LeftTunnelSide/HornetCore0106BellTunnel01SmallBreakBridge_01/0026CogGiantLampPole_01" unique_id=943278273]
 show_behind_parent = true
 position = Vector2(0, 473.333)
 texture = ExtResource("33_kg6kc")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/LeftTunnelSide"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/LeftTunnelSide" unique_id=1708292227]
 position = Vector2(0, 68)
 shape = SubResource("RectangleShape2D_3vokg")
 
-[node name="RightTunnelSide" type="StaticBody2D" parent="world-bg/world/CanvasGroup_003 (pipes area)"]
+[node name="RightTunnelSide" type="StaticBody2D" parent="world-bg/world/CanvasGroup_003 (pipes area)" unique_id=1923400449]
 position = Vector2(1077, 74)
 
-[node name="HornetCore0106BellTunnel01SmallBreakBridge_02" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/RightTunnelSide"]
+[node name="HornetCore0106BellTunnel01SmallBreakBridge_02" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/RightTunnelSide" unique_id=1122107493]
 position = Vector2(-4, -4)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("32_j07po")
 flip_h = true
 
-[node name="0026CogGiantLampPole_01" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/RightTunnelSide/HornetCore0106BellTunnel01SmallBreakBridge_02"]
+[node name="0026CogGiantLampPole_01" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/RightTunnelSide/HornetCore0106BellTunnel01SmallBreakBridge_02" unique_id=940957609]
 show_behind_parent = true
 position = Vector2(20, 188)
 scale = Vector2(0.6, 0.6)
 texture = ExtResource("33_kg6kc")
 
-[node name="0026CogGiantLampPole_02" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/RightTunnelSide/HornetCore0106BellTunnel01SmallBreakBridge_02"]
+[node name="0026CogGiantLampPole_02" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/RightTunnelSide/HornetCore0106BellTunnel01SmallBreakBridge_02" unique_id=1033928814]
 show_behind_parent = true
 position = Vector2(20, 472)
 scale = Vector2(0.6, 0.6)
 texture = ExtResource("33_kg6kc")
 
-[node name="0026CogGiantLampPole_03" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/RightTunnelSide/HornetCore0106BellTunnel01SmallBreakBridge_02"]
+[node name="0026CogGiantLampPole_03" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/RightTunnelSide/HornetCore0106BellTunnel01SmallBreakBridge_02" unique_id=1155119129]
 show_behind_parent = true
 position = Vector2(20, 756)
 scale = Vector2(0.6, 0.6)
 texture = ExtResource("33_kg6kc")
 
-[node name="0026CogGiantLampPole_04" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/RightTunnelSide/HornetCore0106BellTunnel01SmallBreakBridge_02"]
+[node name="0026CogGiantLampPole_04" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/RightTunnelSide/HornetCore0106BellTunnel01SmallBreakBridge_02" unique_id=1162076112]
 show_behind_parent = true
 position = Vector2(20, 1040)
 scale = Vector2(0.6, 0.6)
 texture = ExtResource("33_kg6kc")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/RightTunnelSide"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/RightTunnelSide" unique_id=1929647479]
 position = Vector2(0, 138)
 shape = SubResource("RectangleShape2D_kg6kc")
 
-[node name="pipefloorleft" type="StaticBody2D" parent="world-bg/world/CanvasGroup_003 (pipes area)"]
+[node name="pipefloorleft" type="StaticBody2D" parent="world-bg/world/CanvasGroup_003 (pipes area)" unique_id=948160731]
 position = Vector2(749, 361)
 
-[node name="ColorRect" type="ColorRect" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft"]
+[node name="ColorRect" type="ColorRect" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft" unique_id=2279799]
 show_behind_parent = true
 offset_left = -4.0
 offset_top = -2.0
@@ -614,112 +614,112 @@ offset_right = 300.0
 offset_bottom = 186.0
 color = Color(0, 0, 0, 1)
 
-[node name="SongPressurePlateSmall00003" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft"]
+[node name="SongPressurePlateSmall00003" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft" unique_id=2046492459]
 position = Vector2(-19, 9)
 scale = Vector2(0.35, 0.35)
 texture = ExtResource("18_h6tyq")
 
-[node name="SongPressurePlateSmall00002" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft"]
+[node name="SongPressurePlateSmall00002" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft" unique_id=813284445]
 position = Vector2(22.0001, 9)
 scale = Vector2(0.35, 0.35)
 texture = ExtResource("18_h6tyq")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft" unique_id=1298982801]
 shape = SubResource("RectangleShape2D_h6tyq")
 
-[node name="pipefloorleft2" type="StaticBody2D" parent="world-bg/world/CanvasGroup_003 (pipes area)"]
+[node name="pipefloorleft2" type="StaticBody2D" parent="world-bg/world/CanvasGroup_003 (pipes area)" unique_id=1058193922]
 position = Vector2(656, 361)
 
-[node name="SongPressurePlateSmall00003" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft2"]
+[node name="SongPressurePlateSmall00003" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft2" unique_id=1476380524]
 position = Vector2(-19, 9)
 scale = Vector2(0.35, 0.35)
 texture = ExtResource("18_h6tyq")
 
-[node name="SongPressurePlateSmall00002" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft2"]
+[node name="SongPressurePlateSmall00002" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft2" unique_id=347440424]
 position = Vector2(22.0001, 9)
 scale = Vector2(0.35, 0.35)
 texture = ExtResource("18_h6tyq")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft2"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft2" unique_id=1431905651]
 shape = SubResource("RectangleShape2D_h6tyq")
 
-[node name="pipefloorleft4" type="StaticBody2D" parent="world-bg/world/CanvasGroup_003 (pipes area)"]
+[node name="pipefloorleft4" type="StaticBody2D" parent="world-bg/world/CanvasGroup_003 (pipes area)" unique_id=1689712710]
 position = Vector2(409, 369)
 
-[node name="SongPressurePlateSmall00003" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft4"]
+[node name="SongPressurePlateSmall00003" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft4" unique_id=1471790198]
 position = Vector2(-19, 9)
 scale = Vector2(0.35, 0.35)
 texture = ExtResource("18_h6tyq")
 
-[node name="SongPressurePlateSmall00002" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft4"]
+[node name="SongPressurePlateSmall00002" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft4" unique_id=714445384]
 position = Vector2(22.0001, 9)
 scale = Vector2(0.35, 0.35)
 texture = ExtResource("18_h6tyq")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft4"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft4" unique_id=1066200349]
 shape = SubResource("RectangleShape2D_h6tyq")
 
-[node name="IntractSceneChanger" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft4" instance=ExtResource("21_n6rf5")]
+[node name="IntractSceneChanger" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft4" unique_id=96324117 instance=ExtResource("21_n6rf5")]
 position = Vector2(32, -62)
 scale = Vector2(0.25, 0.25)
 target_scene = "res://sos_world/fleabrewarea.tscn"
 
-[node name="pipefloorleft3" type="StaticBody2D" parent="world-bg/world/CanvasGroup_003 (pipes area)"]
+[node name="pipefloorleft3" type="StaticBody2D" parent="world-bg/world/CanvasGroup_003 (pipes area)" unique_id=863588603]
 position = Vector2(479, 369)
 
-[node name="SongPressurePlateSmall00003" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft3"]
+[node name="SongPressurePlateSmall00003" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft3" unique_id=283256447]
 position = Vector2(-19, 9)
 scale = Vector2(0.35, 0.35)
 texture = ExtResource("18_h6tyq")
 
-[node name="SongPressurePlateSmall00002" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft3"]
+[node name="SongPressurePlateSmall00002" type="Sprite2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft3" unique_id=1986071742]
 position = Vector2(22.0001, 9)
 scale = Vector2(0.35, 0.35)
 texture = ExtResource("18_h6tyq")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft3"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft3" unique_id=796317617]
 shape = SubResource("RectangleShape2D_h6tyq")
 
-[node name="CanvasGroup_002 (roof)" type="CanvasGroup" parent="world-bg/world"]
+[node name="CanvasGroup_002 (roof)" type="CanvasGroup" parent="world-bg/world" unique_id=843351381]
 
-[node name="0106_bell_tunnel_01_small3" parent="world-bg/world/CanvasGroup_002 (roof)" instance=ExtResource("2_uxx65")]
+[node name="0106_bell_tunnel_01_small3" parent="world-bg/world/CanvasGroup_002 (roof)" unique_id=424771123 instance=ExtResource("2_uxx65")]
 position = Vector2(125, -248)
 rotation = 3.14159
 scale = Vector2(0.5, 0.5)
 
-[node name="0106_bell_tunnel_01_small4" parent="world-bg/world/CanvasGroup_002 (roof)" instance=ExtResource("2_uxx65")]
+[node name="0106_bell_tunnel_01_small4" parent="world-bg/world/CanvasGroup_002 (roof)" unique_id=457846314 instance=ExtResource("2_uxx65")]
 position = Vector2(269, -248)
 rotation = 3.14159
 scale = Vector2(0.5, 0.5)
 
-[node name="0106_bell_tunnel_01_small5" parent="world-bg/world/CanvasGroup_002 (roof)" instance=ExtResource("2_uxx65")]
+[node name="0106_bell_tunnel_01_small5" parent="world-bg/world/CanvasGroup_002 (roof)" unique_id=146256617 instance=ExtResource("2_uxx65")]
 position = Vector2(411, -248)
 rotation = 3.14159
 scale = Vector2(0.5, 0.5)
 
-[node name="0106_bell_tunnel_01_small6" parent="world-bg/world/CanvasGroup_002 (roof)" instance=ExtResource("2_uxx65")]
+[node name="0106_bell_tunnel_01_small6" parent="world-bg/world/CanvasGroup_002 (roof)" unique_id=226022531 instance=ExtResource("2_uxx65")]
 position = Vector2(554, -248)
 rotation = 3.14159
 scale = Vector2(0.5, 0.5)
 
-[node name="0106_bell_tunnel_01_small7" parent="world-bg/world/CanvasGroup_002 (roof)" instance=ExtResource("2_uxx65")]
+[node name="0106_bell_tunnel_01_small7" parent="world-bg/world/CanvasGroup_002 (roof)" unique_id=1165001731 instance=ExtResource("2_uxx65")]
 position = Vector2(697, -248)
 rotation = 3.14159
 scale = Vector2(0.5, 0.5)
 
-[node name="0106_bell_tunnel_01_small8" parent="world-bg/world/CanvasGroup_002 (roof)" instance=ExtResource("2_uxx65")]
+[node name="0106_bell_tunnel_01_small8" parent="world-bg/world/CanvasGroup_002 (roof)" unique_id=1709433103 instance=ExtResource("2_uxx65")]
 position = Vector2(842, -248)
 rotation = 3.14159
 scale = Vector2(0.5, 0.5)
 
-[node name="0106_bell_tunnel_01_small9" parent="world-bg/world/CanvasGroup_002 (roof)" instance=ExtResource("2_uxx65")]
+[node name="0106_bell_tunnel_01_small9" parent="world-bg/world/CanvasGroup_002 (roof)" unique_id=1497737295 instance=ExtResource("2_uxx65")]
 position = Vector2(988, -248)
 rotation = 3.14159
 scale = Vector2(0.5, 0.5)
 
-[node name="fx" type="Node2D" parent="world-bg/world"]
+[node name="fx" type="Node2D" parent="world-bg/world" unique_id=410058563]
 
-[node name="dustbg" type="GPUParticles2D" parent="world-bg/world/fx"]
+[node name="dustbg" type="GPUParticles2D" parent="world-bg/world/fx" unique_id=1014913975]
 light_mask = 4
 material = ExtResource("8_ekgiv")
 position = Vector2(-112, -240)
@@ -733,29 +733,29 @@ draw_order = 0
 process_material = SubResource("ShaderMaterial_vl4pc")
 script = ExtResource("11_vl4pc")
 
-[node name="entities" type="Node2D" parent="."]
+[node name="entities" type="Node2D" parent="." unique_id=88675439]
 
-[node name="hornet" parent="." instance=ExtResource("1_t3u2x")]
+[node name="hornet" parent="." unique_id=330847587 instance=ExtResource("1_t3u2x")]
 position = Vector2(-13, 3)
 
-[node name="world-fg" type="Node2D" parent="."]
+[node name="world-fg" type="Node2D" parent="." unique_id=1887601285]
 
-[node name="CanvasGroup_000" type="CanvasGroup" parent="world-fg"]
+[node name="CanvasGroup_000" type="CanvasGroup" parent="world-fg" unique_id=643041717]
 
-[node name="CanvasGroup_001" type="CanvasGroup" parent="world-fg"]
+[node name="CanvasGroup_001" type="CanvasGroup" parent="world-fg" unique_id=600281394]
 
-[node name="DockPipe0013Lamp" parent="world-fg/CanvasGroup_001" instance=ExtResource("5_7egoj")]
+[node name="DockPipe0013Lamp" parent="world-fg/CanvasGroup_001" unique_id=1418890014 instance=ExtResource("5_7egoj")]
 position = Vector2(-47, -29)
 scale = Vector2(0.25, 0.25)
 scroll_scale = Vector2(1, 1)
 
-[node name="CoreLiftLock0003Side" type="Sprite2D" parent="world-fg/CanvasGroup_001"]
+[node name="CoreLiftLock0003Side" type="Sprite2D" parent="world-fg/CanvasGroup_001" unique_id=484814267]
 position = Vector2(-60, -50)
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("5_rj2j7")
 flip_h = true
 
-[node name="dustfg" type="GPUParticles2D" parent="world-fg/CanvasGroup_001"]
+[node name="dustfg" type="GPUParticles2D" parent="world-fg/CanvasGroup_001" unique_id=953151689]
 light_mask = 4
 material = ExtResource("8_ekgiv")
 position = Vector2(-120, -240)
@@ -767,51 +767,51 @@ visibility_rect = Rect2(-100, -100, 32768, 1024)
 process_material = SubResource("ShaderMaterial_rfqis")
 script = ExtResource("11_vl4pc")
 
-[node name="DockArchSmallStrut00011NewAngled00021" type="Sprite2D" parent="world-fg/CanvasGroup_001/dustfg"]
+[node name="DockArchSmallStrut00011NewAngled00021" type="Sprite2D" parent="world-fg/CanvasGroup_001/dustfg" unique_id=1958292303]
 position = Vector2(69, 251)
 scale = Vector2(0.4, 0.4)
 texture = ExtResource("3_rj2j7")
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(1.01, 1)
 
-[node name="ColorRect" type="ColorRect" parent="world-fg/CanvasGroup_001/dustfg"]
+[node name="ColorRect" type="ColorRect" parent="world-fg/CanvasGroup_001/dustfg" unique_id=1494900038]
 offset_left = 345.0
 offset_top = 314.0
 offset_right = 1068.0
 offset_bottom = 462.0
 color = Color(0, 0, 0, 1)
 
-[node name="ColorRect2" type="ColorRect" parent="world-fg/CanvasGroup_001/dustfg"]
+[node name="ColorRect2" type="ColorRect" parent="world-fg/CanvasGroup_001/dustfg" unique_id=194852251]
 offset_left = -41.0
 offset_top = -14.0
 offset_right = 55.0
 offset_bottom = 732.0
 color = Color(0, 0, 0, 1)
 
-[node name="LeftArch001" parent="world-fg/CanvasGroup_001/dustfg" instance=ExtResource("1_nneug")]
+[node name="LeftArch001" parent="world-fg/CanvasGroup_001/dustfg" unique_id=1654587983 instance=ExtResource("1_nneug")]
 position = Vector2(100, 87)
 scale = Vector2(0.5, 0.5)
 
-[node name="DockArchSmallStrutIronwork00001HalfThin" type="Sprite2D" parent="world-fg/CanvasGroup_001/dustfg"]
+[node name="DockArchSmallStrutIronwork00001HalfThin" type="Sprite2D" parent="world-fg/CanvasGroup_001/dustfg" unique_id=317326801]
 position = Vector2(46, 249)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("14_ee2ro")
 
-[node name="MusicBoxFlatHallRoof00001" type="Sprite2D" parent="world-fg/CanvasGroup_001"]
+[node name="MusicBoxFlatHallRoof00001" type="Sprite2D" parent="world-fg/CanvasGroup_001" unique_id=387491397]
 position = Vector2(333, 53)
 scale = Vector2(0.125, 0.125)
 texture = ExtResource("17_j37pe")
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(1.01, 1)
 
-[node name="breakablething" type="Area2D" parent="world-fg/CanvasGroup_001"]
+[node name="breakablething" type="Area2D" parent="world-fg/CanvasGroup_001" unique_id=1715908874]
 position = Vector2(311, 40)
 collision_layer = 3
 collision_mask = 0
 monitoring = false
 script = ExtResource("18_llh0r")
 
-[node name="BreakableThingParticles" type="GPUParticles2D" parent="world-fg/CanvasGroup_001/breakablething"]
+[node name="BreakableThingParticles" type="GPUParticles2D" parent="world-fg/CanvasGroup_001/breakablething" unique_id=8247610]
 emitting = false
 amount = 16
 texture = ExtResource("18_j37pe")
@@ -819,66 +819,66 @@ one_shot = true
 explosiveness = 0.6
 process_material = SubResource("ParticleProcessMaterial_llh0r")
 
-[node name="BreakableThingTexture" type="Sprite2D" parent="world-fg/CanvasGroup_001/breakablething"]
+[node name="BreakableThingTexture" type="Sprite2D" parent="world-fg/CanvasGroup_001/breakablething" unique_id=1800491281]
 position = Vector2(0, -2)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("17_i1wnd")
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(1.02, 1.01)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="world-fg/CanvasGroup_001/breakablething"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-fg/CanvasGroup_001/breakablething" unique_id=2091285816]
 editor_description = "name must not be changed or breakablething.gd breaks."
 shape = SubResource("RectangleShape2D_i1wnd")
 
-[node name="CanvasGroup_002 (floors)" type="CanvasGroup" parent="world-fg"]
+[node name="CanvasGroup_002 (floors)" type="CanvasGroup" parent="world-fg" unique_id=2106710783]
 
-[node name="copperthing" parent="world-fg/CanvasGroup_002 (floors)" instance=ExtResource("1_p3kuu")]
+[node name="copperthing" parent="world-fg/CanvasGroup_002 (floors)" unique_id=178005859 instance=ExtResource("1_p3kuu")]
 position = Vector2(0, 88)
 scale = Vector2(0.5, 0.5)
 
-[node name="ChaoticManmadeSpikes (DamagingArea2D)" parent="world-fg/CanvasGroup_002 (floors)" instance=ExtResource("3_318qf")]
+[node name="ChaoticManmadeSpikes (DamagingArea2D)" parent="world-fg/CanvasGroup_002 (floors)" unique_id=2114745691 instance=ExtResource("3_318qf")]
 position = Vector2(144, 92)
 scale = Vector2(0.4, 0.4)
 
-[node name="ManmadeSpikes (DamagingArea2D)" parent="world-fg/CanvasGroup_002 (floors)" instance=ExtResource("4_ee2ro")]
+[node name="ManmadeSpikes (DamagingArea2D)" parent="world-fg/CanvasGroup_002 (floors)" unique_id=1579525601 instance=ExtResource("4_ee2ro")]
 position = Vector2(213, 95)
 rotation = 3.14159
 scale = Vector2(0.25, -0.25)
 
-[node name="triplefloor" parent="world-fg/CanvasGroup_002 (floors)" instance=ExtResource("16_ltbci")]
+[node name="triplefloor" parent="world-fg/CanvasGroup_002 (floors)" unique_id=890488579 instance=ExtResource("16_ltbci")]
 position = Vector2(588, 73)
 scale = Vector2(0.5, 0.5)
 
-[node name="tablething0" parent="world-fg/CanvasGroup_002 (floors)" instance=ExtResource("17_xfiyi")]
+[node name="tablething0" parent="world-fg/CanvasGroup_002 (floors)" unique_id=1238139939 instance=ExtResource("17_xfiyi")]
 position = Vector2(422, 42)
 scale = Vector2(0.25, 0.25)
 
-[node name="ColorRect" type="ColorRect" parent="world-fg/CanvasGroup_002 (floors)/tablething0"]
+[node name="ColorRect" type="ColorRect" parent="world-fg/CanvasGroup_002 (floors)/tablething0" unique_id=156895907]
 show_behind_parent = true
 offset_left = -204.0
 offset_right = 212.0
 offset_bottom = 224.0
 color = Color(0, 0, 0, 1)
 
-[node name="0106_bell_tunnel_01_small2" parent="world-fg/CanvasGroup_002 (floors)" instance=ExtResource("2_uxx65")]
+[node name="0106_bell_tunnel_01_small2" parent="world-fg/CanvasGroup_002 (floors)" unique_id=756326457 instance=ExtResource("2_uxx65")]
 position = Vector2(295, 69)
 scale = Vector2(0.5, 0.5)
 
-[node name="tablething1" parent="world-fg/CanvasGroup_002 (floors)" instance=ExtResource("17_xfiyi")]
+[node name="tablething1" parent="world-fg/CanvasGroup_002 (floors)" unique_id=405675730 instance=ExtResource("17_xfiyi")]
 position = Vector2(753, 42)
 scale = Vector2(0.25, 0.25)
 
-[node name="ColorRect" type="ColorRect" parent="world-fg/CanvasGroup_002 (floors)/tablething1"]
+[node name="ColorRect" type="ColorRect" parent="world-fg/CanvasGroup_002 (floors)/tablething1" unique_id=437155593]
 show_behind_parent = true
 offset_left = -204.0
 offset_right = 212.0
 offset_bottom = 224.0
 color = Color(0, 0, 0, 1)
 
-[node name="CanvasGroup_003" type="CanvasGroup" parent="world-fg"]
+[node name="CanvasGroup_003" type="CanvasGroup" parent="world-fg" unique_id=951999534]
 position = Vector2(1017, 74)
 
-[node name="HangingGarden0017ArchBrace" type="Sprite2D" parent="world-fg/CanvasGroup_003"]
+[node name="HangingGarden0017ArchBrace" type="Sprite2D" parent="world-fg/CanvasGroup_003" unique_id=2051944910]
 position = Vector2(-194, 175)
 scale = Vector2(0.18, 0.18)
 texture = ExtResource("32_3vokg")
@@ -886,148 +886,148 @@ flip_h = true
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(1.01, 1)
 
-[node name="DockPipe0013Lamp" parent="world-fg/CanvasGroup_003/HangingGarden0017ArchBrace" instance=ExtResource("5_7egoj")]
+[node name="DockPipe0013Lamp" parent="world-fg/CanvasGroup_003/HangingGarden0017ArchBrace" unique_id=757552818 instance=ExtResource("5_7egoj")]
 position = Vector2(0, 211.111)
 scale = Vector2(1.38889, 1.38889)
 scroll_scale = Vector2(1, 1)
 
-[node name="StaticBody2D" type="StaticBody2D" parent="world-fg/CanvasGroup_003"]
+[node name="StaticBody2D" type="StaticBody2D" parent="world-fg/CanvasGroup_003" unique_id=1446652909]
 position = Vector2(-542, 157)
 
-[node name="ColorRect" type="ColorRect" parent="world-fg/CanvasGroup_003/StaticBody2D"]
+[node name="ColorRect" type="ColorRect" parent="world-fg/CanvasGroup_003/StaticBody2D" unique_id=1141186936]
 offset_left = -118.0
 offset_top = -34.0
 offset_right = 23.0
 offset_bottom = 6.0
 color = Color(0, 0, 0, 1)
 
-[node name="ColorRect2" type="ColorRect" parent="world-fg/CanvasGroup_003/StaticBody2D"]
+[node name="ColorRect2" type="ColorRect" parent="world-fg/CanvasGroup_003/StaticBody2D" unique_id=1253858869]
 offset_left = -203.0
 offset_top = -34.0
 offset_right = -117.0
 offset_bottom = 140.0
 color = Color(0, 0, 0, 1)
 
-[node name="Brass0004BendPipeShower" type="Sprite2D" parent="world-fg/CanvasGroup_003/StaticBody2D"]
+[node name="Brass0004BendPipeShower" type="Sprite2D" parent="world-fg/CanvasGroup_003/StaticBody2D" unique_id=13463048]
 position = Vector2(-107, 31)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("41_j4i1m")
 flip_v = true
 
-[node name="HornetCore0106BellTunnel01SmallBroken" type="Sprite2D" parent="world-fg/CanvasGroup_003/StaticBody2D"]
+[node name="HornetCore0106BellTunnel01SmallBroken" type="Sprite2D" parent="world-fg/CanvasGroup_003/StaticBody2D" unique_id=679488849]
 position = Vector2(-16, 8)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("41_do7ss")
 flip_v = true
 
-[node name="HornetCore0106BellTunnel01SmallBroken2" type="Sprite2D" parent="world-fg/CanvasGroup_003/StaticBody2D"]
+[node name="HornetCore0106BellTunnel01SmallBroken2" type="Sprite2D" parent="world-fg/CanvasGroup_003/StaticBody2D" unique_id=672879349]
 position = Vector2(-82, 8)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("41_do7ss")
 flip_h = true
 flip_v = true
 
-[node name="HornetCore0106BellTunnel01SmallBreakBridge" type="Sprite2D" parent="world-fg/CanvasGroup_003/StaticBody2D"]
+[node name="HornetCore0106BellTunnel01SmallBreakBridge" type="Sprite2D" parent="world-fg/CanvasGroup_003/StaticBody2D" unique_id=1906582037]
 position = Vector2(18, 1)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("32_j07po")
 
-[node name="HornetCore0106BellTunnel01SmallBreakBridge2" type="Sprite2D" parent="world-fg/CanvasGroup_003/StaticBody2D"]
+[node name="HornetCore0106BellTunnel01SmallBreakBridge2" type="Sprite2D" parent="world-fg/CanvasGroup_003/StaticBody2D" unique_id=1464422185]
 position = Vector2(-102, 124)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("32_j07po")
 
-[node name="CogPillarBasic00071SideThin" type="Sprite2D" parent="world-fg/CanvasGroup_003/StaticBody2D"]
+[node name="CogPillarBasic00071SideThin" type="Sprite2D" parent="world-fg/CanvasGroup_003/StaticBody2D" unique_id=2007762475]
 position = Vector2(-117, 41)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("43_n6rf5")
 flip_h = true
 
-[node name="CogPillarBasic00071SideThin2" type="Sprite2D" parent="world-fg/CanvasGroup_003/StaticBody2D"]
+[node name="CogPillarBasic00071SideThin2" type="Sprite2D" parent="world-fg/CanvasGroup_003/StaticBody2D" unique_id=590264082]
 position = Vector2(-117, 92)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("43_n6rf5")
 flip_h = true
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="world-fg/CanvasGroup_003/StaticBody2D"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="world-fg/CanvasGroup_003/StaticBody2D" unique_id=1733826542]
 polygon = PackedVector2Array(31, -8, 20, 13, -116, 13, -116, 114, -89, 114, -98, 135, -118, 135, -118, 4, 3, 4, 3, -8)
 
-[node name="TunnelRoof" type="StaticBody2D" parent="world-fg/CanvasGroup_003"]
+[node name="TunnelRoof" type="StaticBody2D" parent="world-fg/CanvasGroup_003" unique_id=800590680]
 position = Vector2(-192, 145)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="world-fg/CanvasGroup_003/TunnelRoof"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-fg/CanvasGroup_003/TunnelRoof" unique_id=494700956]
 position = Vector2(-100, 0)
 shape = SubResource("RectangleShape2D_fmtgl")
 
-[node name="CoreBirdcageLockStaues0000DiasFg1" type="Sprite2D" parent="world-fg/CanvasGroup_003/TunnelRoof"]
+[node name="CoreBirdcageLockStaues0000DiasFg1" type="Sprite2D" parent="world-fg/CanvasGroup_003/TunnelRoof" unique_id=362085990]
 position = Vector2(55, 1)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("32_kg6kc")
 flip_v = true
 
-[node name="CoreBirdcageLockStaues0000DiasFg2" type="Sprite2D" parent="world-fg/CanvasGroup_003/TunnelRoof"]
+[node name="CoreBirdcageLockStaues0000DiasFg2" type="Sprite2D" parent="world-fg/CanvasGroup_003/TunnelRoof" unique_id=1084928863]
 position = Vector2(-59, 1)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("32_kg6kc")
 flip_h = true
 flip_v = true
 
-[node name="CoreBirdcageLockStaues0000DiasFg3" type="Sprite2D" parent="world-fg/CanvasGroup_003/TunnelRoof"]
+[node name="CoreBirdcageLockStaues0000DiasFg3" type="Sprite2D" parent="world-fg/CanvasGroup_003/TunnelRoof" unique_id=587372676]
 position = Vector2(-171, 1)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("32_kg6kc")
 flip_h = true
 flip_v = true
 
-[node name="CoreBirdcageLockStaues0000DiasFg4" type="Sprite2D" parent="world-fg/CanvasGroup_003/TunnelRoof"]
+[node name="CoreBirdcageLockStaues0000DiasFg4" type="Sprite2D" parent="world-fg/CanvasGroup_003/TunnelRoof" unique_id=34618786]
 position = Vector2(-283, 1)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("32_kg6kc")
 flip_h = true
 flip_v = true
 
-[node name="pipesfloor" type="StaticBody2D" parent="world-fg/CanvasGroup_003"]
+[node name="pipesfloor" type="StaticBody2D" parent="world-fg/CanvasGroup_003" unique_id=1688262804]
 position = Vector2(-76, 289)
 
-[node name="UnderstoreWallFloorPipes0000Layer-15" type="Sprite2D" parent="world-fg/CanvasGroup_003/pipesfloor"]
+[node name="UnderstoreWallFloorPipes0000Layer-15" type="Sprite2D" parent="world-fg/CanvasGroup_003/pipesfloor" unique_id=20654176]
 position = Vector2(139, 11)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("37_qp8ad")
 
-[node name="UnderstoreWallFloorPipes0001Layer-16" type="Sprite2D" parent="world-fg/CanvasGroup_003/pipesfloor"]
+[node name="UnderstoreWallFloorPipes0001Layer-16" type="Sprite2D" parent="world-fg/CanvasGroup_003/pipesfloor" unique_id=474820469]
 position = Vector2(-59, 1)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("37_jm214")
 
-[node name="UnderstoreWallFloorPipes0001Layer-16Tile" type="Sprite2D" parent="world-fg/CanvasGroup_003/pipesfloor"]
+[node name="UnderstoreWallFloorPipes0001Layer-16Tile" type="Sprite2D" parent="world-fg/CanvasGroup_003/pipesfloor" unique_id=128644481]
 position = Vector2(7, 1)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("39_avkat")
 
-[node name="UnderstoreWallFloorPipes0001Layer-16Tile2" type="Sprite2D" parent="world-fg/CanvasGroup_003/pipesfloor"]
+[node name="UnderstoreWallFloorPipes0001Layer-16Tile2" type="Sprite2D" parent="world-fg/CanvasGroup_003/pipesfloor" unique_id=478691878]
 position = Vector2(73, 1)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("39_avkat")
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="world-fg/CanvasGroup_003/pipesfloor"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="world-fg/CanvasGroup_003/pipesfloor" unique_id=1995970826]
 polygon = PackedVector2Array(-95, -5, 106, -5, 120, 9, 135, 9, 135, 19, 116, 19, 104, 2, -95, 2)
 
-[node name="PipeThing" type="StaticBody2D" parent="world-fg/CanvasGroup_003"]
+[node name="PipeThing" type="StaticBody2D" parent="world-fg/CanvasGroup_003" unique_id=464525570]
 position = Vector2(-196, 292)
 
-[node name="UnderstoreExtenderBridge00011" type="Sprite2D" parent="world-fg/CanvasGroup_003/PipeThing"]
+[node name="UnderstoreExtenderBridge00011" type="Sprite2D" parent="world-fg/CanvasGroup_003/PipeThing" unique_id=2101265297]
 position = Vector2(1, 0)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("38_qp8ad")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="world-fg/CanvasGroup_003/PipeThing"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-fg/CanvasGroup_003/PipeThing" unique_id=1519790498]
 shape = SubResource("RectangleShape2D_qp8ad")
 
-[node name="ChaoticManmadeSpikes (DamagingArea2D)" parent="world-fg/CanvasGroup_003" instance=ExtResource("3_318qf")]
+[node name="ChaoticManmadeSpikes (DamagingArea2D)" parent="world-fg/CanvasGroup_003" unique_id=408889482 instance=ExtResource("3_318qf")]
 position = Vector2(-451, 293)
 scale = Vector2(0.25, 0.25)
 
-[node name="moredust" type="Sprite2D" parent="world-fg"]
+[node name="moredust" type="Sprite2D" parent="world-fg" unique_id=1414098594]
 modulate = Color(0.787759, 0.787759, 0.787759, 1)
 light_mask = 4
 material = SubResource("ShaderMaterial_xk6wc")
@@ -1038,17 +1038,17 @@ texture = ExtResource("33_xk6wc")
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(1.1, 1.1)
 
-[node name="CanvasModulate" type="CanvasModulate" parent="."]
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=24799644]
 visible = false
 color = Color(0.4158, 0.53172, 0.54, 1)
 script = ExtResource("1_a01c4")
 ingame_visible = true
 
-[node name="SceneChangerLeft" parent="." instance=ExtResource("4_w5d72")]
+[node name="SceneChangerLeft" parent="." unique_id=1563649368 instance=ExtResource("4_w5d72")]
 position = Vector2(-74, 8)
 target_scene = "res://sos-main.tscn"
 target_position = Vector2(2087, -977)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="SceneChangerLeft"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SceneChangerLeft" unique_id=774662614]
 position = Vector2(-1, 0)
 shape = SubResource("RectangleShape2D_nneug")
