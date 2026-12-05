@@ -39,12 +39,14 @@
 [ext_resource type="Texture2D" uid="uid://s1mxsvnrtf01" path="res://assets/Particles/breakingthings/break_cauldron_0.png" id="18_j37pe"]
 [ext_resource type="Script" uid="uid://df6de5jecbdyi" path="res://scripts/breakablething.gd" id="18_llh0r"]
 [ext_resource type="PackedScene" uid="uid://blji8bkl0gmrr" path="res://intract_scene_changer.tscn" id="21_n6rf5"]
+[ext_resource type="PackedScene" uid="uid://d3pa1sj1mtmpg" path="res://projected_water_caustics.tscn" id="24_3gdbt"]
 [ext_resource type="Texture2D" uid="uid://bi8imyxin1b8d" path="res://assets/Images/Environment/SeaOfSorrow-civilised/hanging_garden__0017_arch_brace.png" id="32_3vokg"]
 [ext_resource type="Shader" uid="uid://d18xfgglwggwv" path="res://scripts/softedges.gdshader" id="32_gsvu7"]
 [ext_resource type="Texture2D" uid="uid://30jr2yy2pbf7" path="res://assets/Images/Environment/SeaOfSorrow-civilised/Hornet_Core__0106_bell_tunnel_01_small_break_bridge.png" id="32_j07po"]
 [ext_resource type="Texture2D" uid="uid://dgff2nf3l8kya" path="res://assets/Images/Environment/SeaOfSorrow-civilised/core_birdcage_lock_staues_0000_dias_fg.png" id="32_kg6kc"]
 [ext_resource type="Texture2D" uid="uid://bvi0s1mnj4hk0" path="res://assets/Images/Environment/SeaOfSorrow-civilised/_0026_cog_giant_lamp_pole.png" id="33_kg6kc"]
 [ext_resource type="Texture2D" uid="uid://8pxntglkdcua" path="res://assets/Particles/dust_light_texture_fly.png" id="33_xk6wc"]
+[ext_resource type="Texture2D" uid="uid://ddv0kyhhaags5" path="res://assets/Images/corpses/weaver_corpse_shrine_0002_2_mos_heads.png" id="35_ln5rx"]
 [ext_resource type="Texture2D" uid="uid://dhxt1e5k3rmrs" path="res://assets/Images/Environment/SeaOfSorrow-civilised/Understore_wall_floor_pipes_0001_Layer-16.png" id="37_jm214"]
 [ext_resource type="Texture2D" uid="uid://drxgptnd2dt36" path="res://assets/Images/Environment/SeaOfSorrow-civilised/Understore_wall_floor_pipes_0000_Layer-15.png" id="37_qp8ad"]
 [ext_resource type="Texture2D" uid="uid://b6702abobbpph" path="res://assets/Images/Environment/SeaOfSorrow-civilised/Understore_extender_bridge_0001_1.png" id="38_qp8ad"]
@@ -52,6 +54,8 @@
 [ext_resource type="Texture2D" uid="uid://cdq41ldib7tmf" path="res://assets/Images/Environment/SeaOfSorrow-civilised/Hornet_Core__0106_bell_tunnel_01_small_broken.png" id="41_do7ss"]
 [ext_resource type="Texture2D" uid="uid://caqnwt4k0oa2b" path="res://assets/Images/Environment/SeaOfSorrow-civilised/brass__0004_bend_pipe_shower.png" id="41_j4i1m"]
 [ext_resource type="Texture2D" uid="uid://daaobshkregod" path="res://assets/Images/Environment/SeaOfSorrow-civilised/cog_pillar_basic_0007_1_side_thin.png" id="43_n6rf5"]
+[ext_resource type="PackedScene" uid="uid://ddloc8bpij4e2" path="res://env-objects/thin_pillar.tscn" id="50_vv233"]
+[ext_resource type="PackedScene" uid="uid://2ffpty4qe0h5" path="res://env-objects/water.tscn" id="54_fkygr"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_3vokg"]
 animations = [{
@@ -156,6 +160,18 @@ shader_parameter/soft_edge_size = 0.5
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nneug"]
 size = Vector2(20, 100)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ln5rx"]
+size = Vector2(127, 20)
+
+[sub_resource type="Gradient" id="Gradient_3gdbt"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0, 0.53846157, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 0.8059781, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_fkygr"]
+gradient = SubResource("Gradient_3gdbt")
+fill_from = Vector2(1, 1)
 
 [node name="Node2D" type="Node2D" unique_id=2035069964]
 
@@ -515,6 +531,40 @@ texture_scale = 1.3
 
 [node name="CanvasGroup_000" type="CanvasGroup" parent="world-bg/world" unique_id=2069877954]
 
+[node name="CanvasGroup_004" type="CanvasGroup" parent="world-bg/world" unique_id=680212923]
+position = Vector2(1120, 0)
+
+[node name="ColorRect" type="ColorRect" parent="world-bg/world/CanvasGroup_004" unique_id=86939082]
+show_behind_parent = true
+offset_left = 108.0
+offset_top = 44.0
+offset_right = 211.0
+offset_bottom = 178.0
+color = Color(0, 0, 0, 1)
+
+[node name="0106_bell_tunnel_01_small4" parent="world-bg/world/CanvasGroup_004" unique_id=1116648629 instance=ExtResource("2_uxx65")]
+position = Vector2(206, 126)
+rotation = 1.5707964
+scale = Vector2(0.5, 0.5)
+
+[node name="tablething1" parent="world-bg/world/CanvasGroup_004" unique_id=1564475036 instance=ExtResource("17_xfiyi")]
+position = Vector2(159, 44)
+scale = Vector2(0.25, 0.25)
+
+[node name="0106_bell_tunnel_01_small2" parent="world-bg/world/CanvasGroup_004" unique_id=83660550 instance=ExtResource("2_uxx65")]
+position = Vector2(36, 69)
+scale = Vector2(0.5, 0.5)
+
+[node name="0106_bell_tunnel_01_small3" parent="world-bg/world/CanvasGroup_004" unique_id=1817856916 instance=ExtResource("2_uxx65")]
+position = Vector2(348, 24)
+rotation = 4.712389
+scale = Vector2(0.5, 0.5)
+
+[node name="0106_bell_tunnel_01_small5" parent="world-bg/world/CanvasGroup_004" unique_id=998425574 instance=ExtResource("2_uxx65")]
+position = Vector2(348, 124)
+rotation = 4.712389
+scale = Vector2(0.5, 0.5)
+
 [node name="CanvasGroup_001" type="CanvasGroup" parent="world-bg/world" unique_id=1637597333]
 
 [node name="JunkPilesUnderstore00231" type="Sprite2D" parent="world-bg/world/CanvasGroup_001" unique_id=138541930]
@@ -664,6 +714,11 @@ position = Vector2(32, -62)
 scale = Vector2(0.25, 0.25)
 target_scene = "res://sos_world/fleabrewarea.tscn"
 
+[node name="PointLight2D" type="PointLight2D" parent="world-bg/world/CanvasGroup_003 (pipes area)/pipefloorleft4/IntractSceneChanger" unique_id=1308703946]
+color = Color(1, 0.9067526, 0.8339141, 1)
+energy = 1.5
+texture = ExtResource("4_cunt0")
+
 [node name="pipefloorleft3" type="StaticBody2D" parent="world-bg/world/CanvasGroup_003 (pipes area)" unique_id=863588603]
 position = Vector2(479, 369)
 
@@ -717,7 +772,35 @@ position = Vector2(988, -248)
 rotation = 3.14159
 scale = Vector2(0.5, 0.5)
 
+[node name="0106_bell_tunnel_01_small10" parent="world-bg/world/CanvasGroup_002 (roof)" unique_id=1726345325 instance=ExtResource("2_uxx65")]
+position = Vector2(1129, -248)
+rotation = 3.14159
+scale = Vector2(0.5, 0.5)
+
+[node name="0106_bell_tunnel_01_small11" parent="world-bg/world/CanvasGroup_002 (roof)" unique_id=644274870 instance=ExtResource("2_uxx65")]
+position = Vector2(1270, -248)
+rotation = 3.14159
+scale = Vector2(0.5, 0.5)
+
+[node name="LeftArch001" parent="world-bg/world/CanvasGroup_002 (roof)" unique_id=1150164543 instance=ExtResource("1_nneug")]
+position = Vector2(1414, -153)
+scale = Vector2(-0.5, 0.5)
+
 [node name="fx" type="Node2D" parent="world-bg/world" unique_id=410058563]
+
+[node name="ProjectedWaterCaustics2D_000" parent="world-bg/world/fx" unique_id=1890342693 instance=ExtResource("24_3gdbt")]
+position = Vector2(1390, 291.99997)
+rotation = -0.42542696
+scale = Vector2(0.99999994, 0.99999994)
+frame_progress = 0.0
+script = ExtResource("14_4mfvi")
+scroll_scale = Vector2(0.99, 0.99)
+
+[node name="ProjectedWaterCaustics2D_001" parent="world-bg/world/fx/ProjectedWaterCaustics2D_000" unique_id=1695330240 instance=ExtResource("24_3gdbt")]
+position = Vector2(36.574707, -73.452576)
+rotation = -0.45178884
+scale = Vector2(1.0000001, 1.0000001)
+frame_progress = 0.0
 
 [node name="dustbg" type="GPUParticles2D" parent="world-bg/world/fx" unique_id=1014913975]
 light_mask = 4
@@ -797,6 +880,13 @@ position = Vector2(46, 249)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("14_ee2ro")
 
+[node name="ColorRect3" type="ColorRect" parent="world-fg/CanvasGroup_001/dustfg" unique_id=1310586628]
+offset_left = 1597.0
+offset_top = -36.0
+offset_right = 2103.0
+offset_bottom = 319.0
+color = Color(0, 0, 0, 1)
+
 [node name="MusicBoxFlatHallRoof00001" type="Sprite2D" parent="world-fg/CanvasGroup_001" unique_id=387491397]
 position = Vector2(333, 53)
 scale = Vector2(0.125, 0.125)
@@ -818,6 +908,14 @@ texture = ExtResource("18_j37pe")
 one_shot = true
 explosiveness = 0.6
 process_material = SubResource("ParticleProcessMaterial_llh0r")
+
+[node name="Sprite2D2" type="Sprite2D" parent="world-fg/CanvasGroup_001/breakablething" unique_id=2073571839]
+position = Vector2(21, 11)
+rotation = 0.2443461
+scale = Vector2(0.125, 0.125)
+texture = ExtResource("35_ln5rx")
+script = ExtResource("14_4mfvi")
+scroll_scale = Vector2(1.01, 1)
 
 [node name="BreakableThingTexture" type="Sprite2D" parent="world-fg/CanvasGroup_001/breakablething" unique_id=1800491281]
 position = Vector2(0, -2)
@@ -1027,6 +1125,50 @@ shape = SubResource("RectangleShape2D_qp8ad")
 position = Vector2(-451, 293)
 scale = Vector2(0.25, 0.25)
 
+[node name="CanvasGroup_004" type="CanvasGroup" parent="world-fg" unique_id=446011424]
+
+[node name="thin-pillar_001" parent="world-fg/CanvasGroup_004" unique_id=655020531 instance=ExtResource("50_vv233")]
+position = Vector2(1327, 380)
+scale = Vector2(0.15, 0.15)
+
+[node name="thin-pillar_right" parent="world-fg/CanvasGroup_004/thin-pillar_001" unique_id=421918775 instance=ExtResource("50_vv233")]
+position = Vector2(933.3333, -6.666748)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="thin-pillar_002" parent="world-fg/CanvasGroup_004" unique_id=1682326482 instance=ExtResource("50_vv233")]
+position = Vector2(1327, 473)
+scale = Vector2(0.15, 0.15)
+
+[node name="thin-pillar_right" parent="world-fg/CanvasGroup_004/thin-pillar_002" unique_id=1472934545 instance=ExtResource("50_vv233")]
+position = Vector2(933.3333, -6.666748)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="thin-pillar_003" parent="world-fg/CanvasGroup_004" unique_id=635852807 instance=ExtResource("50_vv233")]
+position = Vector2(1327, 566)
+scale = Vector2(0.15, 0.15)
+
+[node name="thin-pillar_right" parent="world-fg/CanvasGroup_004/thin-pillar_003" unique_id=1417627236 instance=ExtResource("50_vv233")]
+position = Vector2(933.3333, -6.666748)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="0106_bell_tunnel_01_small6" parent="world-fg/CanvasGroup_004" unique_id=1436820263 instance=ExtResource("2_uxx65")]
+position = Vector2(1326, 266)
+rotation = 1.5707964
+scale = Vector2(0.5, 0.5)
+
+[node name="copperthing" parent="world-fg/CanvasGroup_004" unique_id=53957989 instance=ExtResource("1_p3kuu")]
+position = Vector2(1451, 304)
+rotation = 3.1415925
+scale = Vector2(0.2, -0.2)
+
+[node name="0106_bell_tunnel_01_small7" parent="world-fg/CanvasGroup_004" unique_id=265124789 instance=ExtResource("2_uxx65")]
+position = Vector2(1468, 264)
+rotation = -1.5707964
+scale = Vector2(0.5, 0.5)
+
 [node name="moredust" type="Sprite2D" parent="world-fg" unique_id=1414098594]
 modulate = Color(0.787759, 0.787759, 0.787759, 1)
 light_mask = 4
@@ -1052,3 +1194,27 @@ target_position = Vector2(2087, -977)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="SceneChangerLeft" unique_id=774662614]
 position = Vector2(-1, 0)
 shape = SubResource("RectangleShape2D_nneug")
+debug_color = Color(0.22077179, 0.5105575, 1, 0.41960785)
+
+[node name="SceneChangerRight" parent="." unique_id=1213911612 instance=ExtResource("4_w5d72")]
+position = Vector2(1397, 562)
+target_position = Vector2(1431, 222)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SceneChangerRight" unique_id=2066944376]
+shape = SubResource("RectangleShape2D_ln5rx")
+debug_color = Color(0.3882756, 0.4726807, 1, 0.41960785)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1460487182]
+offset_left = 1312.0
+offset_top = 328.0
+offset_right = 1489.0
+offset_bottom = 620.0
+texture = SubResource("GradientTexture2D_fkygr")
+
+[node name="water_001" parent="TextureRect" unique_id=652907581 instance=ExtResource("54_fkygr")]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 0.0
+offset_right = 164.0
+offset_bottom = 283.0
+color = Color(0.13333334, 0.4745098, 0.5411765, 1)

@@ -64,8 +64,7 @@ void fragment() {
 
 	colour = mix(colour, tone, desat);
 
-	COLOR.rgb = colour;
+	COLOR.rgb = colour * COLOR.rgb;
 	//COLOR.rg = texture(warble, SCREEN_UV).rg;
 	//COLOR.b = fract(TIME);
 }
-

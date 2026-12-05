@@ -33,7 +33,9 @@
 [ext_resource type="Texture2D" uid="uid://bbcjxnqvc0olk" path="res://assets/Particles/particle_drip.png" id="25_qvtrk"]
 [ext_resource type="Texture2D" uid="uid://dmw8bd37tsw52" path="res://assets/Images/Environment/SeaOfSorrow-civilised/kitchen_cauldrons_0004_1.png" id="26_81eey"]
 [ext_resource type="Texture2D" uid="uid://p2dba30axau2" path="res://assets/Particles/hot_spring_smoke.png" id="27_bgr4d"]
+[ext_resource type="Texture2D" uid="uid://7kbkmt7a1voc" path="res://assets/Images/Environment/SeaOfSorrow-civilised/hanging_garden_far_windows_0000_1_double_lightmask_blurred.png" id="28_bjduc"]
 [ext_resource type="PackedScene" uid="uid://cfdg2jref2uki" path="res://env-objects/preserve_jar.tscn" id="29_bgr4d"]
+[ext_resource type="Texture2D" uid="uid://befji8ehn8k" path="res://assets/Images/grimm_fader.png" id="34_q3yew"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_cjcaf"]
 animations = [{
@@ -300,6 +302,11 @@ randomness = 0.34
 visibility_rect = Rect2(-100, -350, 200, 400)
 process_material = SubResource("ParticleProcessMaterial_cjcaf")
 
+[node name="PointLight2D" type="PointLight2D" parent="world_fg/CanvasGroup_002" unique_id=485949221]
+color = Color(1, 0.8331534, 0.63611937, 1)
+energy = 1.5
+texture = ExtResource("28_bjduc")
+
 [node name="CanvasGroup_001" type="CanvasGroup" parent="world_fg" unique_id=1915021110]
 
 [node name="JunkPilesUnderstore00301" type="Sprite2D" parent="world_fg/CanvasGroup_001" unique_id=645994981]
@@ -340,6 +347,14 @@ target_position = Vector2(444, 329)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="SceneChangerLeft" unique_id=991458889]
 position = Vector2(-47, -36.5)
 shape = SubResource("RectangleShape2D_g84mk")
+
+[node name="PointLight2D" type="PointLight2D" parent="SceneChangerLeft" unique_id=876015831]
+position = Vector2(-46, -37)
+scale = Vector2(0.5, 0.5)
+color = Color(0, 0.68105954, 0.7346306, 1)
+energy = 0.6
+texture = ExtResource("34_q3yew")
+texture_scale = 10.67
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1702011597]
 visible = false

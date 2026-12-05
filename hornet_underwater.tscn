@@ -331,6 +331,7 @@ offset_left = -772.0
 offset_top = -438.0
 offset_right = 776.0
 offset_bottom = 442.0
+color = Color(0.93343014, 0.99148554, 0.99999994, 1)
 script = ExtResource("273_qixvw")
 ingame_visible = true
 

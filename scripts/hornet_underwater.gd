@@ -26,4 +26,7 @@ func _move(delta: float) -> void:
 	if anim.animation == &'attackdown':
 		velocity = Vector2(98.0, 160.0) * POGO_SPEED
 		velocity.x *= facing
-	
+
+func _combat(_delta: float) -> void:
+	# no combat underwater
+	pass

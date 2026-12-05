@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://c1ijubgd6kvcx"]
+
+[ext_resource type="Script" uid="uid://cir3iy24pynga" path="res://scripts/rougelike_generator.gd" id="1_har3u"]
+[ext_resource type="PackedScene" uid="uid://bu3hm6uuhdx48" path="res://env-objects/0106_bell_tunnel_01_small.tscn" id="2_6v32v"]
+[ext_resource type="PackedScene" uid="uid://r6mcw24owmc" path="res://env-objects/civilised-floor.tscn" id="3_v1o2b"]
+[ext_resource type="PackedScene" uid="uid://d4fgxrss7uj80" path="res://env-objects/copperthing.tscn" id="4_fgk5n"]
+[ext_resource type="PackedScene" uid="uid://bs8bvh7qxusu3" path="res://env-objects/grand_gallery_0007_1_bath_plat.tscn" id="5_be7hb"]
+[ext_resource type="PackedScene" uid="uid://b6wce8i8rk4fm" path="res://env-objects/innerworks_static_trapdoor_006_2.tscn" id="6_0jx6f"]
+[ext_resource type="PackedScene" uid="uid://dpie12xredaa" path="res://env-objects/inverse_music_box_reward_pillar_0008.tscn" id="7_uf57l"]
+[ext_resource type="PackedScene" uid="uid://bkpqvtabg3h1x" path="res://env-objects/random_coral_floor.tscn" id="8_qw6nv"]
+[ext_resource type="PackedScene" uid="uid://cd6jlasdrot8b" path="res://env-objects/spiky_platform_large.tscn" id="9_62apq"]
+[ext_resource type="PackedScene" uid="uid://baryoi4ykabo1" path="res://env-objects/spiky_platform_medium.tscn" id="10_rg6rd"]
+[ext_resource type="PackedScene" uid="uid://b7pecs3f3srw7" path="res://env-objects/spiky_platform_small.tscn" id="11_vsg75"]
+[ext_resource type="PackedScene" uid="uid://bp8k4vusjf2yv" path="res://env-objects/spiky_platform_very_large.tscn" id="12_b08gh"]
+[ext_resource type="PackedScene" uid="uid://b204bq0sekjei" path="res://env-objects/tablething_collision.tscn" id="13_hx3hr"]
+[ext_resource type="PackedScene" uid="uid://ctpbskd618dwi" path="res://env-objects/triplefloor.tscn" id="14_iqjjb"]
+[ext_resource type="PackedScene" uid="uid://bipmbkbcp4tif" path="res://hornet.tscn" id="15_td3is"]
+
+[node name="rougelike-area" type="Node2D" unique_id=1774036043]
+
+[node name="world-bg" type="Node2D" parent="." unique_id=1416601740]
+script = ExtResource("1_har3u")
+PLACE_CHANCE = 0.05
+objects = Array[PackedScene]([ExtResource("2_6v32v"), ExtResource("3_v1o2b"), ExtResource("4_fgk5n"), ExtResource("5_be7hb"), ExtResource("6_0jx6f"), ExtResource("7_uf57l"), ExtResource("8_qw6nv"), ExtResource("9_62apq"), ExtResource("10_rg6rd"), ExtResource("11_vsg75"), ExtResource("12_b08gh"), ExtResource("13_hx3hr"), ExtResource("14_iqjjb")])
+
+[node name="hornet" parent="." unique_id=1265122415 instance=ExtResource("15_td3is")]
+
+[node name="world-fg" type="Node2D" parent="." unique_id=1560075301]
+script = ExtResource("1_har3u")
+PLACE_CHANCE = 0.045
+seed = 42
+objects = Array[PackedScene]([ExtResource("2_6v32v"), ExtResource("3_v1o2b"), ExtResource("4_fgk5n"), ExtResource("5_be7hb"), ExtResource("6_0jx6f"), ExtResource("7_uf57l"), ExtResource("8_qw6nv"), ExtResource("9_62apq"), ExtResource("10_rg6rd"), ExtResource("11_vsg75"), ExtResource("12_b08gh"), ExtResource("13_hx3hr"), ExtResource("14_iqjjb")])

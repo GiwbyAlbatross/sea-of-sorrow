@@ -1684,16 +1684,19 @@ theme_override_fonts/font = ExtResource("265_ycudh")
 text = "FPS: %02.01d"
 script = ExtResource("266_drnk6")
 
-[node name="postproc" type="ColorRect" parent="Camera2D" unique_id=435925926]
+[node name="BackBufferCopy" type="BackBufferCopy" parent="Camera2D" unique_id=1687481544]
+visible = false
+z_index = 4039
+position = Vector2(-772, -438)
+copy_mode = 2
+
+[node name="postproc" type="ColorRect" parent="Camera2D/BackBufferCopy" unique_id=435925926]
 editor_description = "breaks all my other shaders unfortunately
 TODO: fix tht (duh)"
-visible = false
 z_index = 4040
 material = SubResource("ShaderMaterial_bwtfk")
-offset_left = -772.0
-offset_top = -438.0
-offset_right = 776.0
-offset_bottom = 442.0
+offset_right = 1548.0
+offset_bottom = 880.0
 
 [node name="dialogue" type="Node2D" parent="Camera2D" unique_id=243423154]
 z_index = 4044
@@ -1747,7 +1750,7 @@ ingame_visible = true
 
 [node name="dustlight" type="PointLight2D" parent="." unique_id=1147494540]
 visible = false
-energy = 16.0
+energy = 4.0
 range_item_cull_mask = 4
 texture = ExtResource("266_uh6ny")
 texture_scale = 6.0

@@ -763,7 +763,7 @@ position = Vector2(755, 110)
 [node name="hornet" parent="." unique_id=1111286860 instance=ExtResource("1_fvgh8")]
 position = Vector2(1719, -1014)
 
-[node name="world-fg" type="Node2D" parent="." unique_id=539875304]
+[node name="world-fg" type="Node2D" parent="." unique_id=815604182]
 scale = Vector2(0.25, 0.25)
 
 [node name="seafloor" type="CanvasGroup" parent="world-fg" unique_id=1713830492]
@@ -787,7 +787,7 @@ scale = Vector2(0.25, 0.25)
 
 [node name="PinkCoralBlob" parent="world-fg" unique_id=451819440 instance=ExtResource("5_qf8yd")]
 position = Vector2(-2056, 128)
-rotation = 0.163788
+rotation = 0.16378798
 
 [node name="PinkCoralBlob" parent="world-fg/PinkCoralBlob" unique_id=744022210 instance=ExtResource("5_qf8yd")]
 position = Vector2(-1256.15, 102.191)

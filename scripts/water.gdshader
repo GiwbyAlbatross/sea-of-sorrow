@@ -21,8 +21,8 @@ varying float screen_baseY;
 
 void vertex() {
 	// from godotshaders.com
-    // uv to screen_uv for getting top screen_uv.y when uv.y==0
-    // firstly uv to local then local to screen_uv, local coordinate is center based so we should convert (0,1) to (-1, 1) mulity with pixels distance
+	// uv to screen_uv for getting top screen_uv.y when uv.y==0
+	// firstly uv to local then local to screen_uv, local coordinate is center based so we should convert (0,1) to (-1, 1) mulity with pixels distance
 	mat4 t = mat4(vec4(2.0, 0, 0, 0), vec4(0, 2.0, 0, 0), vec4(0, 0, 1.0, 0), vec4(-1.0, -1.0, 0, 1.0));
 	screen_baseY = (inverse(t)*SCREEN_MATRIX*CANVAS_MATRIX * (MODEL_MATRIX)*vec4(-1.0/TEXTURE_PIXEL_SIZE.x/2.0,  -1.0/TEXTURE_PIXEL_SIZE.y/2.0, 0, 1.0)).y;
 }
