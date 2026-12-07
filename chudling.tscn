@@ -42,7 +42,7 @@ polygon = PackedVector2Array(273, 455, 274, -93, 176, -188, 97, -397, -18, -458,
 scale = Vector2(0.9, 0.9)
 sprite_frames = SubResource("SpriteFrames_e24ok")
 autoplay = "default"
-frame_progress = 0.9048779
+frame_progress = 0.7829569
 
 [node name="Sprite2D" type="Sprite2D" parent="AnimatedSprite2D" unique_id=1904820123]
 texture = ExtResource("7_firbu")

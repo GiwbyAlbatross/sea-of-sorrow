@@ -1194,8 +1194,7 @@ script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(1.1, 1.1)
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=24799644]
-visible = false
-color = Color(0.4158, 0.53172, 0.54, 1)
+color = Color(0.54, 0.54, 0.54, 1)
 script = ExtResource("1_a01c4")
 ingame_visible = true
 

@@ -1,0 +1,152 @@
+[gd_scene format=3 uid="uid://77ds74b3kukf"]
+
+[ext_resource type="Texture2D" uid="uid://bjrcdjf4ybnh7" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/fungus_temple_backwall_small.png" id="1_ixa8d"]
+[ext_resource type="Texture2D" uid="uid://bx6kc17v133de" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/bonetown_square_0004_2.png" id="2_m6w4q"]
+[ext_resource type="Texture2D" uid="uid://btpdmdx0fuax3" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/abyss_0008_blue_root_08.png" id="2_wpcap"]
+[ext_resource type="PackedScene" uid="uid://ckppcpx8m2iwm" path="res://env-objects/stone_wall_2d.tscn" id="3_ghwve"]
+[ext_resource type="Texture2D" uid="uid://b6ewhhtjl2adc" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/abyss_0010_root_floor_02.png" id="3_sqojt"]
+[ext_resource type="PackedScene" uid="uid://bipmbkbcp4tif" path="res://hornet.tscn" id="3_tfctk"]
+[ext_resource type="PackedScene" uid="uid://rlrdei0yras4" path="res://lifechud.tscn" id="6_ghwve"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wpcap"]
+size = Vector2(1363, 10)
+
+[node name="Node2D" type="Node2D" unique_id=939916611]
+
+[node name="world-bg" type="Node2D" parent="." unique_id=533480130]
+
+[node name="CanvasGroup_000" type="CanvasGroup" parent="world-bg" unique_id=1695847537]
+
+[node name="FungusTempleBackwallSmall_000" type="Sprite2D" parent="world-bg/CanvasGroup_000" unique_id=442580998]
+position = Vector2(257, -121)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_ixa8d")
+
+[node name="FungusTempleBackwallSmall_002" type="Sprite2D" parent="world-bg/CanvasGroup_000/FungusTempleBackwallSmall_000" unique_id=640804977]
+position = Vector2(1652, 0)
+texture = ExtResource("1_ixa8d")
+
+[node name="FungusTempleBackwallSmall_001" type="Sprite2D" parent="world-bg/CanvasGroup_000/FungusTempleBackwallSmall_000" unique_id=1987752500]
+position = Vector2(986, 0)
+texture = ExtResource("1_ixa8d")
+
+[node name="Abyss0008BlueRoot08" type="Sprite2D" parent="world-bg/CanvasGroup_000" unique_id=361276466]
+position = Vector2(286, -17)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_wpcap")
+
+[node name="Abyss0010RootFloor02" type="Sprite2D" parent="world-bg/CanvasGroup_000" unique_id=777581888]
+position = Vector2(500, -13)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("3_sqojt")
+
+[node name="floor" type="StaticBody2D" parent="world-bg/CanvasGroup_000" unique_id=1882838304]
+position = Vector2(0, -4)
+
+[node name="BonetownSquare00042_004" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor" unique_id=1329456751]
+position = Vector2(1320, 2)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_002" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_004" unique_id=1303015272]
+position = Vector2(-223.33337, 0)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_004" unique_id=180593757]
+position = Vector2(-453.33334, 0)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_004" unique_id=284271408]
+position = Vector2(-680, 0)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor" unique_id=993339572]
+position = Vector2(1056, 2)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_002" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_003" unique_id=1168833726]
+position = Vector2(-223.33337, 0)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_003" unique_id=750109370]
+position = Vector2(-453.33334, 0)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_003" unique_id=278663157]
+position = Vector2(-680, 0)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_002" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor" unique_id=2060939075]
+position = Vector2(781, 2)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_002" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_002" unique_id=1101006687]
+position = Vector2(-223.33337, 0)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_002" unique_id=328898101]
+position = Vector2(-453.33334, 0)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_002" unique_id=1491341168]
+position = Vector2(-680, 0)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor" unique_id=1013470388]
+position = Vector2(509, 2)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_002" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_001" unique_id=224532010]
+position = Vector2(-223.33337, 0)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_001" unique_id=793641083]
+position = Vector2(-453.33334, 0)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_001" unique_id=1944340048]
+position = Vector2(-680, 0)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_000" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor" unique_id=807473305]
+position = Vector2(240, 2)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_002" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_000" unique_id=1321503625]
+position = Vector2(-223.33337, 0)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_000" unique_id=1759946912]
+position = Vector2(-453.33334, 0)
+texture = ExtResource("2_m6w4q")
+
+[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_000" unique_id=1895699068]
+position = Vector2(-680, 0)
+texture = ExtResource("2_m6w4q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/CanvasGroup_000/floor" unique_id=1366101988]
+position = Vector2(680.5, 0)
+shape = SubResource("RectangleShape2D_wpcap")
+
+[node name="StoneWall2D" parent="world-bg/CanvasGroup_000" unique_id=632232829 instance=ExtResource("3_ghwve")]
+
+[node name="CanvasGroup_001" type="CanvasGroup" parent="world-bg" unique_id=399314646]
+
+[node name="entities" type="Node2D" parent="." unique_id=5597745]
+
+[node name="LifeChud2D" parent="." unique_id=871914451 instance=ExtResource("6_ghwve")]
+position = Vector2(432, -23)
+rotation = 1.5707964
+scale = Vector2(0.05, 0.05)
+starting_speed = null
+
+[node name="hornet" parent="." unique_id=1920080805 instance=ExtResource("3_tfctk")]
+position = Vector2(58, -74)
+
+[node name="world-fg" type="Node2D" parent="." unique_id=340999921]
+
+[node name="CanvasGroup_000" type="CanvasGroup" parent="world-fg" unique_id=1470559159]

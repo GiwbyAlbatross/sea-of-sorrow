@@ -11,10 +11,12 @@
 [ext_resource type="PackedScene" uid="uid://c5wqleke27xu5" path="res://env-objects/spikes.tscn" id="4_41y2s"]
 [ext_resource type="PackedScene" uid="uid://cxsprkc5golna" path="res://env-objects/pink_coral_blob.tscn" id="5_qf8yd"]
 [ext_resource type="Script" uid="uid://ceg7bc17fbjj0" path="res://scripts/visible_setter_onload.gd" id="6_4n3up"]
+[ext_resource type="Texture2D" uid="uid://c10yup2xodx6q" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/Bonetown_bellway_access_0006_1.png" id="7_daevf"]
 [ext_resource type="PackedScene" uid="uid://ddloc8bpij4e2" path="res://env-objects/thin_pillar.tscn" id="7_dnxlx"]
 [ext_resource type="Texture2D" uid="uid://dcikbofc1pbc4" path="res://assets/Images/corpses/corpses_pilgrim_sand_0003_1.png" id="7_u1e5r"]
 [ext_resource type="PackedScene" uid="uid://c2wkp6mb5h6kk" path="res://env-objects/pink_coral_floor.tscn" id="8_0rkmu"]
 [ext_resource type="PackedScene" uid="uid://bcyfkbgu0urls" path="res://env-objects/random_coral_2d.tscn" id="8_dnxlx"]
+[ext_resource type="Texture2D" uid="uid://bnxv4pqkuarqe" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/Bonetown_bellway_access_0000_7.png" id="9_2y8sn"]
 [ext_resource type="PackedScene" uid="uid://baryoi4ykabo1" path="res://env-objects/spiky_platform_medium.tscn" id="9_hcpwh"]
 [ext_resource type="PackedScene" uid="uid://bt87ras7ka5c4" path="res://env-objects/pillar.tscn" id="10_41y2s"]
 [ext_resource type="PackedScene" uid="uid://bp8k4vusjf2yv" path="res://env-objects/spiky_platform_very_large.tscn" id="10_gql6r"]
@@ -83,7 +85,7 @@ size = Vector2(20, 400)
 size = Vector2(100, 1000)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e1svn"]
-size = Vector2(1000, 800)
+size = Vector2(1000, 660)
 
 [node name="Node2D" type="Node2D" unique_id=737861545]
 
@@ -212,6 +214,18 @@ scale = Vector2(0.25, 0.25)
 
 [node name="CanvasGroup_009" type="CanvasGroup" parent="world-bg/world" unique_id=1611827409]
 position = Vector2(17616, 4448)
+
+[node name="BonetownBellwayAccess00061" type="Sprite2D" parent="world-bg/world/CanvasGroup_009" unique_id=59622426]
+position = Vector2(4240, -448)
+scale = Vector2(4, 4)
+texture = ExtResource("7_daevf")
+script = ExtResource("31_irc3a")
+scroll_scale = Vector2(0.98, 0.999)
+
+[node name="BonetownBellwayAccess00007" type="Sprite2D" parent="world-bg/world/CanvasGroup_009" unique_id=576791568]
+position = Vector2(4144, -384)
+scale = Vector2(4, 4)
+texture = ExtResource("9_2y8sn")
 
 [node name="CorpsesPilgrimSand00031" type="Sprite2D" parent="world-bg/world/CanvasGroup_009" unique_id=1388300856]
 position = Vector2(704, 176)
@@ -809,11 +823,13 @@ position = Vector2(-370, -3510)
 position = Vector2(755, 110)
 
 [node name="hermit" parent="entities" unique_id=1844895669 instance=ExtResource("38_e1svn")]
-position = Vector2(3505, -285)
+position = Vector2(3505, -165.00002)
 text_simple = Array[String](["'sup."])
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="entities/hermit" unique_id=1950871789]
 show_behind_parent = true
+position = Vector2(0, -70)
+scale = Vector2(0.99999994, 0.99999994)
 shape = SubResource("RectangleShape2D_e1svn")
 debug_color = Color(0.80714, 0.41414726, 0.012920001, 0.036000002)
 
@@ -1131,6 +1147,6 @@ position = Vector2(8460, -4228)
 scale = Vector2(2, 2)
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=596633199]
-visible = false
-color = Color(0.163513, 0.406281, 0.476463, 1)
+color = Color(0.87461406, 0.9557304, 0.9816243, 1)
 script = ExtResource("6_4n3up")
+ingame_visible = true

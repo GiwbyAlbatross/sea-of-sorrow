@@ -357,7 +357,6 @@ texture = ExtResource("34_q3yew")
 texture_scale = 10.67
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1702011597]
-visible = false
-color = Color(0.804743, 0.804743, 0.804743, 1)
+color = Color(0.67, 0.60166, 0.4288, 1)
 script = ExtResource("19_17wjl")
 ingame_visible = true

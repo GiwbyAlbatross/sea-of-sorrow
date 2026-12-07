@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://ckppcpx8m2iwm"]
+
+[ext_resource type="Texture2D" uid="uid://btyvbrg1kkhna" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/fung_new_0122_Layer-245.png" id="1_wt14c"]
+
+[node name="StoneWall2D" type="StaticBody2D" unique_id=632232829]
+
+[node name="FungNew0122Layer246" type="Sprite2D" parent="." unique_id=1599486858]
+position = Vector2(1374, -178)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("1_wt14c")
+flip_h = true
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=949378751]
+polygon = PackedVector2Array(1342, -10, 1342, -35, 1347, -43, 1347, -103, 1341, -113, 1341, -140, 1346, -145, 1346, -203, 1340, -212, 1340, -243, 1389, -243, 1389, -11)
+
+[node name="FungNew0122Layer245" type="Sprite2D" parent="." unique_id=551210028]
+position = Vector2(1376, -75)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("1_wt14c")
+flip_h = true

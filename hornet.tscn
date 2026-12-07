@@ -1732,7 +1732,7 @@ offset_bottom = -5.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_fonts/font = ExtResource("265_ycudh")
-text = "Come no closer, ghost."
+text = "Shaw."
 horizontal_alignment = 1
 script = ExtResource("271_avwwb")
 

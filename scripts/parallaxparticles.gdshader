@@ -154,6 +154,7 @@ void start() {
 	*/
 	//COLOR.rgb = CUSTOM.xyz;
 	COLOR.rgb = vec3(1.0);
+	CUSTOM.z = rand_from_seed(seed);
 }
 
 void process() {

@@ -8,13 +8,15 @@ extends CharacterBody2D
 var last_collider
 var last_collider_reset := 0.0
 
+var wall_velocity := 0.0
+
 var hp := 9.0
 
 signal dmg(amt: float)
 
 func _ready():
 	dmg.connect(_on_dmg)
-	velocity = Vector2(0.0, starting_speed * (-1.0 if (randf() < 0.5) else 1.0))
+	wall_velocity = starting_speed * (-1.0 if (randf() < 0.5) else 1.0)
 
 func _on_dmg(amt: float):
 	print("conchfly taking ", amt, " damage")
@@ -28,7 +30,8 @@ func _on_dmg(amt: float):
 
 # Called every tick. 'delta' is the elapsed time since the previous tick.
 func _physics_process(delta: float) -> void:
-	velocity.y += randfn(0.0, 50.0) * delta
+	wall_velocity += randfn(0.0, 50.0) * delta
+	velocity = basis.y * wall_velocity
 	
 	var collided: bool = move_and_slide()
 	if collided:
