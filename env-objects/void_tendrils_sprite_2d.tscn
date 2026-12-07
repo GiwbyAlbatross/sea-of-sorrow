@@ -1,0 +1,331 @@
+[gd_scene format=3 uid="uid://4fl61prmgl15"]
+
+[ext_resource type="Texture2D" uid="uid://bg8ojr0ft5toi" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0000.png" id="1_k0jl4"]
+[ext_resource type="Texture2D" uid="uid://inm3and12qx1" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0001.png" id="2_6ihwp"]
+[ext_resource type="Texture2D" uid="uid://bpi7yp33l32fh" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0002.png" id="3_dw26h"]
+[ext_resource type="Texture2D" uid="uid://db58roe8o6je2" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0003.png" id="4_8t6qg"]
+[ext_resource type="Texture2D" uid="uid://b486vaxa3sr3s" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0004.png" id="5_wp3ju"]
+[ext_resource type="Texture2D" uid="uid://bk1gvxvlfnvgs" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0005.png" id="6_5oj5y"]
+[ext_resource type="Texture2D" uid="uid://hci78hnwkb2g" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0006.png" id="7_vfgif"]
+[ext_resource type="Texture2D" uid="uid://bnwrpk1vvjrnb" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0007.png" id="8_tyag7"]
+[ext_resource type="Texture2D" uid="uid://hh8ls6i6644e" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0008.png" id="9_f6x1x"]
+[ext_resource type="Texture2D" uid="uid://1v2755vb41mw" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0009.png" id="10_oeei7"]
+[ext_resource type="Texture2D" uid="uid://i2ycqdvy78xw" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0010.png" id="11_ax1wq"]
+[ext_resource type="Texture2D" uid="uid://ds1a5uwjttbad" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0011.png" id="12_2q867"]
+[ext_resource type="Texture2D" uid="uid://1u7ibq5073de" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0012.png" id="13_xi4ch"]
+[ext_resource type="Texture2D" uid="uid://cwgw61k746k1r" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0013.png" id="14_nbxvp"]
+[ext_resource type="Texture2D" uid="uid://c2obvs3v288p8" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0014.png" id="15_5rppd"]
+[ext_resource type="Texture2D" uid="uid://1024bvj3lwjt" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0015.png" id="16_2x4cy"]
+[ext_resource type="Texture2D" uid="uid://bw14oy6w4pagu" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0016.png" id="17_ys6sa"]
+[ext_resource type="Texture2D" uid="uid://0phelvcf4mg6" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0017.png" id="18_o48p5"]
+[ext_resource type="Texture2D" uid="uid://bv8rn5hl6c7of" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0018.png" id="19_jca7e"]
+[ext_resource type="Texture2D" uid="uid://diw4hxkx1rj75" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0019.png" id="20_hv0xj"]
+[ext_resource type="Texture2D" uid="uid://by02fglm8bkw3" path="res://assets/Animations/void/Void Tendrils/Abyss_tendrils0020.png" id="21_yb0xe"]
+[ext_resource type="Texture2D" uid="uid://cklcshogkp2rf" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_long0000.png" id="22_g2x68"]
+[ext_resource type="Texture2D" uid="uid://bb4o2dnsov4tp" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_long0001.png" id="23_llcie"]
+[ext_resource type="Texture2D" uid="uid://cnf1wrp64g476" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_long0002.png" id="24_2arrf"]
+[ext_resource type="Texture2D" uid="uid://dyhtt45fe0gxr" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_long0003.png" id="25_t0wcy"]
+[ext_resource type="Texture2D" uid="uid://b874fsndrduf4" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_long0004.png" id="26_sk1i6"]
+[ext_resource type="Texture2D" uid="uid://dvyiv61v7byii" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_long0005.png" id="27_ud8jx"]
+[ext_resource type="Texture2D" uid="uid://cb26ydioqmaxl" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_long0006.png" id="28_5r01q"]
+[ext_resource type="Texture2D" uid="uid://c8imwllibkp51" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_long0007.png" id="29_8r2hv"]
+[ext_resource type="Texture2D" uid="uid://drvy6rywqshky" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0000.png" id="30_jppph"]
+[ext_resource type="Texture2D" uid="uid://iet14votnmhp" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0001.png" id="31_3k2on"]
+[ext_resource type="Texture2D" uid="uid://c66jylqkgj62x" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0002.png" id="32_8ngbw"]
+[ext_resource type="Texture2D" uid="uid://bpb87c1fojn4y" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0003.png" id="33_cko3m"]
+[ext_resource type="Texture2D" uid="uid://sw0bqtnsyo5x" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0004.png" id="34_ilaw3"]
+[ext_resource type="Texture2D" uid="uid://blw0o71rij6p6" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0005.png" id="35_4ka4j"]
+[ext_resource type="Texture2D" uid="uid://bjyw1y0nfbock" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0006.png" id="36_u3l0r"]
+[ext_resource type="Texture2D" uid="uid://cgyi8thvi3fn4" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0007.png" id="37_lkqs3"]
+[ext_resource type="Texture2D" uid="uid://cycn82w10oph2" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0008.png" id="38_uco4c"]
+[ext_resource type="Texture2D" uid="uid://dgkhpwgitkvoh" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0009.png" id="39_ftomu"]
+[ext_resource type="Texture2D" uid="uid://doya0eadacnvk" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0010.png" id="40_2ckal"]
+[ext_resource type="Texture2D" uid="uid://c01eymn57u4bx" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0011.png" id="41_g86x6"]
+[ext_resource type="Texture2D" uid="uid://b61fx4gkdighd" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0012.png" id="42_l1xpe"]
+[ext_resource type="Texture2D" uid="uid://d1qtjt5angxf2" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0013.png" id="43_iqavd"]
+[ext_resource type="Texture2D" uid="uid://t4fnyg1kgox1" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0014.png" id="44_s7dlt"]
+[ext_resource type="Texture2D" uid="uid://cp2gu6d8rsoyp" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0015.png" id="45_or5bq"]
+[ext_resource type="Texture2D" uid="uid://drumo85b1k5ix" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0016.png" id="46_tiw8j"]
+[ext_resource type="Texture2D" uid="uid://dats2ypxeuap3" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0017.png" id="47_0hnp2"]
+[ext_resource type="Texture2D" uid="uid://3a47crfsjkxo" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0018.png" id="48_opvnx"]
+[ext_resource type="Texture2D" uid="uid://mhgegkwi1gpw" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0019.png" id="49_6xmgk"]
+[ext_resource type="Texture2D" uid="uid://2blnkklk8q2m" path="res://assets/Animations/void/Void Tendrils/Abyss_Tendrils_Low0020.png" id="50_otvvn"]
+[ext_resource type="Texture2D" uid="uid://cot0yjpvc7ww2" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_mid_type0000.png" id="51_xv12b"]
+[ext_resource type="Texture2D" uid="uid://ctephfb63m773" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_mid_type0001.png" id="52_d8hyj"]
+[ext_resource type="Texture2D" uid="uid://c7e3dcybjet1q" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_mid_type0002.png" id="53_p4prh"]
+[ext_resource type="Texture2D" uid="uid://dbggwwtccg542" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_mid_type0003.png" id="54_wtq55"]
+[ext_resource type="Texture2D" uid="uid://bpfudkvd1dcpp" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_mid_type0004.png" id="55_pb50w"]
+[ext_resource type="Texture2D" uid="uid://cveia4wedv6u4" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_mid_type0005.png" id="56_d5uq8"]
+[ext_resource type="Texture2D" uid="uid://csx15gy2hnbnx" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_mid_type0006.png" id="57_7ey4e"]
+[ext_resource type="Texture2D" uid="uid://dv8etarc7t6rp" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_mid_type0007.png" id="58_7cc0s"]
+[ext_resource type="Texture2D" uid="uid://fu783h6qx27p" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_mid_type0008.png" id="59_67xc3"]
+[ext_resource type="Texture2D" uid="uid://cgvyo8du0in6m" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_mid_type0009.png" id="60_dyndj"]
+[ext_resource type="Texture2D" uid="uid://cr562h2a8dq88" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_eye_type0000.png" id="61_jc5rq"]
+[ext_resource type="Texture2D" uid="uid://cs8co3mclnytq" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_eye_type0001.png" id="62_ixuxd"]
+[ext_resource type="Texture2D" uid="uid://cjwwe3g4thipr" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_eye_type0002.png" id="63_pp28l"]
+[ext_resource type="Texture2D" uid="uid://bh34v74btol5n" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_eye_type0003.png" id="64_6ox3h"]
+[ext_resource type="Texture2D" uid="uid://76fsvdy62g56" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_eye_type0004.png" id="65_0ggh1"]
+[ext_resource type="Texture2D" uid="uid://c0acvghqxni77" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_eye_type0005.png" id="66_som0f"]
+[ext_resource type="Texture2D" uid="uid://cfikxp2cwppxp" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_eye_type0006.png" id="67_wodka"]
+[ext_resource type="Texture2D" uid="uid://cg3cg2r565uew" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_eye_type0007.png" id="68_uc0yw"]
+[ext_resource type="Texture2D" uid="uid://bdn18ha7tbm04" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_eye_type0008.png" id="69_umghh"]
+[ext_resource type="Texture2D" uid="uid://bvuvfurr1t2uq" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_eye_type0009.png" id="70_6xpi7"]
+[ext_resource type="Texture2D" uid="uid://bhcw5vmny1dnc" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_eye_type0010.png" id="71_fhno1"]
+[ext_resource type="Texture2D" uid="uid://dlprdddffgdbe" path="res://assets/Animations/void/Void Tendrils/abyss_tendril_mild_eye_type0011.png" id="72_vgo63"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_o00ca"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_k0jl4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_6ihwp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_dw26h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_8t6qg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_wp3ju")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_5oj5y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_vfgif")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_tyag7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_f6x1x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_oeei7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ax1wq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_2q867")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_xi4ch")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_nbxvp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_5rppd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_2x4cy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_ys6sa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_o48p5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_jca7e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_hv0xj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_yb0xe")
+}],
+"loop": 1,
+"name": &"abyss_tendrils",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_g2x68")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_llcie")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_2arrf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_t0wcy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_sk1i6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_ud8jx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_5r01q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_8r2hv")
+}],
+"loop": 1,
+"name": &"abyss_tendrils_long",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_jppph")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_3k2on")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_8ngbw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_cko3m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_ilaw3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_4ka4j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_u3l0r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_lkqs3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_uco4c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_ftomu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_2ckal")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_g86x6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_l1xpe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_iqavd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_s7dlt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_or5bq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_tiw8j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_0hnp2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_opvnx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_6xmgk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_otvvn")
+}],
+"loop": 1,
+"name": &"abyss_tendrils_low",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("51_xv12b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_d8hyj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_p4prh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_wtq55")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_pb50w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_d5uq8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_7ey4e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_7cc0s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_67xc3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_dyndj")
+}],
+"loop": 1,
+"name": &"abyss_tendrils_mid",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("61_jc5rq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_ixuxd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_pp28l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_6ox3h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_0ggh1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_som0f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_wodka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_uc0yw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_umghh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_6xpi7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_fhno1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_vgo63")
+}],
+"loop": 1,
+"name": &"abyss_tendrils_mild_eye",
+"speed": 13.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="VoidTendrilsSprite2D" type="AnimatedSprite2D" unique_id=1191165623]
+scale = Vector2(1, -1)
+sprite_frames = SubResource("SpriteFrames_o00ca")
+animation = &"abyss_tendrils"
+frame_progress = 0.28240827
+centered = false
+flip_v = true

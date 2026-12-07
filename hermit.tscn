@@ -1,0 +1,161 @@
+[gd_scene format=3 uid="uid://c2xrk73nfhn5d"]
+
+[ext_resource type="Script" uid="uid://2np0j2apn5xc" path="res://scripts/dialogue.gd" id="1_flrhx"]
+[ext_resource type="Texture2D" uid="uid://dt8168yrkpxqe" path="res://assets/Images/Pharloom_Bay_hermit_npc_memorium.png" id="1_y8xtq"]
+[ext_resource type="Texture2D" uid="uid://c8ivi1yrgpogb" path="res://assets/Images/fx/hermit_npc_eyes/open_raw.png" id="2_cxxc7"]
+[ext_resource type="Texture2D" uid="uid://btcxnykvshre0" path="res://assets/Images/fx/hermit_npc_eyes/half_raw.png" id="3_flrhx"]
+[ext_resource type="Texture2D" uid="uid://6xhvouxkxexf" path="res://assets/Images/fx/hermit_npc_eyes/closed_raw.png" id="4_xjncg"]
+[ext_resource type="Texture2D" uid="uid://sv0kvk66qtwe" path="res://assets/Images/fx/hermit_npc_eyes/open_zoomed_v3.png" id="5_loyyl"]
+[ext_resource type="Texture2D" uid="uid://ym1y7v0ns5u" path="res://assets/Images/fx/hermit_npc_eyes/half_zoomed.png" id="6_aelxd"]
+[ext_resource type="Script" uid="uid://cy25gp50h3062" path="res://scripts/hermit_eyes.gd" id="6_xjncg"]
+[ext_resource type="Texture2D" uid="uid://dm0jp5vp4af8w" path="res://assets/Images/fx/hermit_npc_eyes/closed_zoomed.png" id="7_4hsgd"]
+[ext_resource type="FontFile" uid="uid://ba5jlr30njkft" path="res://assets/TrajanPro.ttf" id="10_xjncg"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_1g8x8"]
+blend_mode = 1
+light_mode = 1
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hfxhf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_loyyl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_aelxd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_4hsgd")
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": 0,
+"name": &"closing",
+"speed": 15.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_loyyl")
+}],
+"loop": 1,
+"name": &"open",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_4hsgd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_aelxd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_loyyl")
+}],
+"loop": 0,
+"name": &"opening",
+"speed": 15.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_drflp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_cxxc7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_flrhx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_xjncg")
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": 0,
+"name": &"closing",
+"speed": 15.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_cxxc7")
+}],
+"loop": 1,
+"name": &"open",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_xjncg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_flrhx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_cxxc7")
+}],
+"loop": 0,
+"name": &"opening",
+"speed": 15.0
+}]
+
+[node name="hermit" type="Area2D" unique_id=1844895669]
+collision_mask = 2
+script = ExtResource("1_flrhx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1233297358]
+texture = ExtResource("1_y8xtq")
+
+[node name="eyes_light" type="PointLight2D" parent="." unique_id=1905782958]
+position = Vector2(0, 70)
+color = Color(0.98130625, 1, 1, 1)
+energy = 4.0
+range_item_cull_mask = 5
+texture = ExtResource("5_loyyl")
+texture_scale = 0.8
+script = ExtResource("6_xjncg")
+light_brightness = 4.0
+
+[node name="eyes_blur" type="AnimatedSprite2D" parent="eyes_light" unique_id=1542347036]
+self_modulate = Color(1.353256, 1.353256, 1.353256, 1)
+material = SubResource("CanvasItemMaterial_1g8x8")
+position = Vector2(0, -71)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_hfxhf")
+animation = &"opening"
+frame = 1
+frame_progress = 0.65999085
+
+[node name="eyes" type="AnimatedSprite2D" parent="eyes_light" unique_id=1105074761]
+position = Vector2(0, -70)
+sprite_frames = SubResource("SpriteFrames_drflp")
+animation = &"opening"
+
+[node name="Label" type="Label" parent="." unique_id=327456290]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -40.0
+offset_top = -214.0
+offset_right = 40.0
+offset_bottom = -190.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("10_xjncg")
+theme_override_font_sizes/font_size = 32
+text = "SPEAK"

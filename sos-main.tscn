@@ -8,11 +8,11 @@
 [ext_resource type="PackedScene" uid="uid://d2uaewj0jryeq" path="res://env-objects/generic_respawn_point_setter_2d.tscn" id="3_lirim"]
 [ext_resource type="Texture2D" uid="uid://jj5maxl24tk6" path="res://assets/Images/Environment/SeaOfSorrow/Coral_0028_Layer-92.png" id="4_00mcr"]
 [ext_resource type="PackedScene" uid="uid://bkpqvtabg3h1x" path="res://env-objects/random_coral_floor.tscn" id="4_2s6u0"]
-[ext_resource type="Texture2D" uid="uid://dmo1tpc1wwqvt" path="res://assets/Images/Weavenest_Murglin_Vine.png" id="4_7q26b"]
 [ext_resource type="PackedScene" uid="uid://c5wqleke27xu5" path="res://env-objects/spikes.tscn" id="4_41y2s"]
 [ext_resource type="PackedScene" uid="uid://cxsprkc5golna" path="res://env-objects/pink_coral_blob.tscn" id="5_qf8yd"]
 [ext_resource type="Script" uid="uid://ceg7bc17fbjj0" path="res://scripts/visible_setter_onload.gd" id="6_4n3up"]
 [ext_resource type="PackedScene" uid="uid://ddloc8bpij4e2" path="res://env-objects/thin_pillar.tscn" id="7_dnxlx"]
+[ext_resource type="Texture2D" uid="uid://dcikbofc1pbc4" path="res://assets/Images/corpses/corpses_pilgrim_sand_0003_1.png" id="7_u1e5r"]
 [ext_resource type="PackedScene" uid="uid://c2wkp6mb5h6kk" path="res://env-objects/pink_coral_floor.tscn" id="8_0rkmu"]
 [ext_resource type="PackedScene" uid="uid://bcyfkbgu0urls" path="res://env-objects/random_coral_2d.tscn" id="8_dnxlx"]
 [ext_resource type="PackedScene" uid="uid://baryoi4ykabo1" path="res://env-objects/spiky_platform_medium.tscn" id="9_hcpwh"]
@@ -48,9 +48,12 @@
 [ext_resource type="Script" uid="uid://bxqmb5v6mdh6" path="res://scripts/better_parallax.gd" id="31_irc3a"]
 [ext_resource type="Material" uid="uid://ci6o8cv6qxv8h" path="res://soft_edges.material" id="31_tly4q"]
 [ext_resource type="PackedScene" uid="uid://pjycgg1jhqnf" path="res://fuzzy_stalker.tscn" id="36_xxjbi"]
+[ext_resource type="PackedScene" uid="uid://c2xrk73nfhn5d" path="res://hermit.tscn" id="38_e1svn"]
 [ext_resource type="Texture2D" uid="uid://clw84febfw4kk" path="res://assets/Images/Environment/SeaOfSorrow-civilised/dock_arch_small_strut_0001_1_new_angled_0002_1.png" id="44_vcjie"]
 [ext_resource type="PackedScene" uid="uid://cvd024i53tlof" path="res://bench.tscn" id="45_1g8x8"]
+[ext_resource type="Texture2D" uid="uid://dmo1tpc1wwqvt" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/Weavenest_Murglin_Vine.png" id="46_e1svn"]
 [ext_resource type="Texture2D" uid="uid://bfi0rsjpvedh8" path="res://assets/Images/Environment/SeaOfSorrow-civilised/dock_arch_small_strut_ironwork0000_1_half_thin.png" id="47_2y8bi"]
+[ext_resource type="Texture2D" uid="uid://bjq1om5fttfeu" path="res://assets/Images/corpses/corpses_pilgrim_sand_0002_1.png" id="50_eqf0u"]
 
 [sub_resource type="Gradient" id="Gradient_kfpsi"]
 offsets = PackedFloat32Array(0, 0.145455, 1)
@@ -78,6 +81,9 @@ size = Vector2(20, 400)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_753y4"]
 size = Vector2(100, 1000)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e1svn"]
+size = Vector2(1000, 800)
 
 [node name="Node2D" type="Node2D" unique_id=737861545]
 
@@ -203,6 +209,48 @@ rotation = 1.5708
 [node name="world" type="Node2D" parent="world-bg" unique_id=1779375903]
 position = Vector2(-2648, -1112)
 scale = Vector2(0.25, 0.25)
+
+[node name="CanvasGroup_009" type="CanvasGroup" parent="world-bg/world" unique_id=1611827409]
+position = Vector2(17616, 4448)
+
+[node name="CorpsesPilgrimSand00031" type="Sprite2D" parent="world-bg/world/CanvasGroup_009" unique_id=1388300856]
+position = Vector2(704, 176)
+scale = Vector2(4, 4)
+texture = ExtResource("7_u1e5r")
+script = ExtResource("31_irc3a")
+scroll_scale = Vector2(0.98, 0.999)
+
+[node name="RandomCoralFloor_000" parent="world-bg/world/CanvasGroup_009" unique_id=10157173 instance=ExtResource("4_2s6u0")]
+position = Vector2(368, 336)
+scale = Vector2(4, 4)
+
+[node name="RandomCoralFloor_001" parent="world-bg/world/CanvasGroup_009" unique_id=1940969190 instance=ExtResource("4_2s6u0")]
+position = Vector2(1248, 336)
+scale = Vector2(4, 4)
+
+[node name="RandomCoralFloor_002" parent="world-bg/world/CanvasGroup_009" unique_id=1562946048 instance=ExtResource("4_2s6u0")]
+position = Vector2(2112, 336)
+scale = Vector2(4, 4)
+
+[node name="RandomCoralFloor_003" parent="world-bg/world/CanvasGroup_009" unique_id=1816024547 instance=ExtResource("4_2s6u0")]
+position = Vector2(2960, 336)
+scale = Vector2(4, 4)
+
+[node name="RandomCoralFloor_004" parent="world-bg/world/CanvasGroup_009" unique_id=606633519 instance=ExtResource("4_2s6u0")]
+position = Vector2(3840, 336)
+scale = Vector2(4, 4)
+
+[node name="RandomCoralFloor_005" parent="world-bg/world/CanvasGroup_009" unique_id=382156176 instance=ExtResource("4_2s6u0")]
+position = Vector2(4512, 336)
+scale = Vector2(4, 4)
+
+[node name="RandomCoralFloor_006" parent="world-bg/world/CanvasGroup_009" unique_id=21211113 instance=ExtResource("4_2s6u0")]
+position = Vector2(5344, 336)
+scale = Vector2(4, 4)
+
+[node name="RandomCoralFloor_007" parent="world-bg/world/CanvasGroup_009" unique_id=588217161 instance=ExtResource("4_2s6u0")]
+position = Vector2(5344, 336)
+scale = Vector2(4, 4)
 
 [node name="CanvasGroup_001" type="CanvasGroup" parent="world-bg/world" unique_id=1153255027]
 position = Vector2(0, -256)
@@ -760,8 +808,17 @@ position = Vector2(-370, -3510)
 [node name="FuzzyStalker" parent="entities" unique_id=443843515 instance=ExtResource("36_xxjbi")]
 position = Vector2(755, 110)
 
+[node name="hermit" parent="entities" unique_id=1844895669 instance=ExtResource("38_e1svn")]
+position = Vector2(3505, -285)
+text_simple = Array[String](["'sup."])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="entities/hermit" unique_id=1950871789]
+show_behind_parent = true
+shape = SubResource("RectangleShape2D_e1svn")
+debug_color = Color(0.80714, 0.41414726, 0.012920001, 0.036000002)
+
 [node name="hornet" parent="." unique_id=1111286860 instance=ExtResource("1_fvgh8")]
-position = Vector2(1719, -1014)
+position = Vector2(-595, -31)
 
 [node name="world-fg" type="Node2D" parent="." unique_id=815604182]
 scale = Vector2(0.25, 0.25)
@@ -795,6 +852,8 @@ rotation = -0.328122
 scale = Vector2(-1, 1)
 
 [node name="water_001" parent="world-fg" unique_id=627260336 instance=ExtResource("16_ov71t")]
+offset_right = 1732.0
+offset_bottom = 216.0
 
 [node name="CanvasGroup_001" type="CanvasGroup" parent="world-fg" unique_id=713271693]
 position = Vector2(-2452, 72)
@@ -866,7 +925,7 @@ GPU usage is fine atm though on my M1 (8core) so should be fine right?"
 [node name="WeavenestMurglinVine" type="Sprite2D" parent="world-fg/CanvasGroup_004/floor" unique_id=1147101576]
 position = Vector2(848, -2640)
 scale = Vector2(0.5, 0.5)
-texture = ExtResource("4_7q26b")
+texture = ExtResource("46_e1svn")
 
 [node name="RandomCoralFloor0" parent="world-fg/CanvasGroup_004/floor" unique_id=328178839 instance=ExtResource("4_2s6u0")]
 position = Vector2(96, -2728)
@@ -998,6 +1057,15 @@ texture = ExtResource("28_471r4")
 [node name="InnerworksTrapdoor00065" type="Sprite2D" parent="world-fg/CanvasGroup_005" unique_id=1654255355]
 position = Vector2(2589.5, -2857.5)
 texture = ExtResource("28_471r4")
+
+[node name="CanvasGroup_008" type="CanvasGroup" parent="world-fg" unique_id=611247919]
+
+[node name="CorpsesPilgrimSand00021" type="Sprite2D" parent="world-fg/CanvasGroup_008" unique_id=263723841]
+position = Vector2(2439.9998, 24)
+rotation = -0.008726646
+texture = ExtResource("50_eqf0u")
+script = ExtResource("31_irc3a")
+scroll_scale = Vector2(1.025, 1.001)
 
 [node name="CanvasGroup_007" type="CanvasGroup" parent="world-fg" unique_id=1260951440]
 

@@ -1,0 +1,200 @@
+[gd_scene format=3 uid="uid://qxmx8meeftr4"]
+
+[ext_resource type="Texture2D" uid="uid://cul2jt8hhkam7" path="res://assets/Animations/void/Void Mass/Abyss_Ball0000.png" id="1_t0o5p"]
+[ext_resource type="Texture2D" uid="uid://cynmrov4vp7h2" path="res://assets/Animations/void/Void Mass/Abyss_Ball0001.png" id="2_81m1h"]
+[ext_resource type="Texture2D" uid="uid://cl7rc7ggje4qw" path="res://assets/Animations/void/Void Mass/Abyss_Ball0002.png" id="3_3ludh"]
+[ext_resource type="Texture2D" uid="uid://b4gdbqtchbxyf" path="res://assets/Animations/void/Void Mass/Abyss_Ball0003.png" id="4_2sr1y"]
+[ext_resource type="Texture2D" uid="uid://cfm0yhjhso3x2" path="res://assets/Animations/void/Void Mass/Abyss_Ball0004.png" id="5_0r2oi"]
+[ext_resource type="Texture2D" uid="uid://b1ndylb3ye623" path="res://assets/Animations/void/Void Mass/Abyss_Ball0005.png" id="6_weiv1"]
+[ext_resource type="Texture2D" uid="uid://bc86fm6i4e4nb" path="res://assets/Animations/void/Void Mass/Abyss_Ball0006.png" id="7_ou05t"]
+[ext_resource type="Texture2D" uid="uid://bx2a8rbe7j7uw" path="res://assets/Animations/void/Void Mass/Abyss_Ball0007.png" id="8_5dq8f"]
+[ext_resource type="Texture2D" uid="uid://woxf0phsyngo" path="res://assets/Animations/void/Void Mass/Abyss_Ball0008.png" id="9_v68r0"]
+[ext_resource type="Texture2D" uid="uid://bwdxep6qbmndo" path="res://assets/Animations/void/Void Mass/Abyss_Ball0009.png" id="10_t27y6"]
+[ext_resource type="Texture2D" uid="uid://c01r0c0dydrqj" path="res://assets/Animations/void/Void Mass/Abyss_Ball0010.png" id="11_x4n6g"]
+[ext_resource type="Texture2D" uid="uid://4d43630iaiwr" path="res://assets/Animations/void/Void Mass/Abyss_Ball0011.png" id="12_ftmck"]
+[ext_resource type="Texture2D" uid="uid://joj4ca5trgrt" path="res://assets/Animations/void/Void Mass/Abyss_Ball0012.png" id="13_fsuap"]
+[ext_resource type="Texture2D" uid="uid://c3wwtfqqh7vdr" path="res://assets/Animations/void/Void Mass/Abyss_Ball0013.png" id="14_jjpmx"]
+[ext_resource type="Texture2D" uid="uid://n3o1d56j6e1a" path="res://assets/Animations/void/Void Mass/Abyss_Ball0014.png" id="15_b0vpb"]
+[ext_resource type="Texture2D" uid="uid://b50pbswlk5ii0" path="res://assets/Animations/void/Void Mass/Abyss_Ball0015.png" id="16_ufq8d"]
+[ext_resource type="Texture2D" uid="uid://b5mtnnuhwtr4j" path="res://assets/Animations/void/Void Mass/Abyss_Ball0016.png" id="17_at2dg"]
+[ext_resource type="Texture2D" uid="uid://dotq0epyqfg83" path="res://assets/Animations/void/Void Mass/Abyss_Ball0017.png" id="18_bm1eo"]
+[ext_resource type="Texture2D" uid="uid://5n1qkxohua6u" path="res://assets/Animations/void/Void Mass/Abyss_Ball0018.png" id="19_widyf"]
+[ext_resource type="Texture2D" uid="uid://bdjcmljaw1i85" path="res://assets/Animations/void/Void Mass/Abyss_Ball0019.png" id="20_nec06"]
+[ext_resource type="Texture2D" uid="uid://b6sfgjcvvawa7" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0000.png" id="21_65he5"]
+[ext_resource type="Texture2D" uid="uid://bd25lb4ugavma" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0001.png" id="22_iay3k"]
+[ext_resource type="Texture2D" uid="uid://7mtt8ufkf5af" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0003.png" id="23_rxmdg"]
+[ext_resource type="Texture2D" uid="uid://k7le8gxmbsu5" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0004.png" id="24_0gvpl"]
+[ext_resource type="Texture2D" uid="uid://hsq51qohn2k8" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0005.png" id="25_xorn6"]
+[ext_resource type="Texture2D" uid="uid://bacfa8gne5yjx" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0006.png" id="26_hp0oe"]
+[ext_resource type="Texture2D" uid="uid://xlwkpkip37w" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0007.png" id="27_4p3hf"]
+[ext_resource type="Texture2D" uid="uid://c8v6n184wcqta" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0008.png" id="28_abkb3"]
+[ext_resource type="Texture2D" uid="uid://cn2yg2fgdv3e6" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0009.png" id="29_yulf2"]
+[ext_resource type="Texture2D" uid="uid://bxero8wjiwttq" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0010.png" id="30_0rfor"]
+[ext_resource type="Texture2D" uid="uid://d1ehvoy4tingj" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0011.png" id="31_jbaix"]
+[ext_resource type="Texture2D" uid="uid://dktr5cw3ugt8i" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0012.png" id="32_2oky2"]
+[ext_resource type="Texture2D" uid="uid://bfvy2xnwykhad" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0013.png" id="33_gwann"]
+[ext_resource type="Texture2D" uid="uid://cft5c4a6gjxt0" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0014.png" id="34_m7waq"]
+[ext_resource type="Texture2D" uid="uid://dg8qmlvg4mbkc" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0015.png" id="35_qsfft"]
+[ext_resource type="Texture2D" uid="uid://d0octbimkg2u" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0016.png" id="36_rq46k"]
+[ext_resource type="Texture2D" uid="uid://dfr5nq2egejna" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0017.png" id="37_3nahw"]
+[ext_resource type="Texture2D" uid="uid://ckdmt5mlsinco" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0018.png" id="38_hn4ml"]
+[ext_resource type="Texture2D" uid="uid://d35klghot6vht" path="res://assets/Animations/void/Void Mass/Abyss_Ball_Large0019.png" id="39_p2c7j"]
+[ext_resource type="Texture2D" uid="uid://daw248hdy8e2i" path="res://assets/Animations/void/Void Mass/abyss_ball_large_antic0000.png" id="40_4o1kx"]
+[ext_resource type="Texture2D" uid="uid://cwif4oysrlnxu" path="res://assets/Animations/void/Void Mass/abyss_ball_large_antic0001.png" id="41_hdwea"]
+[ext_resource type="Texture2D" uid="uid://dq16q0knuxh3s" path="res://assets/Animations/void/Void Mass/abyss_ball_large_antic0002.png" id="42_kuqrk"]
+[ext_resource type="Texture2D" uid="uid://c81hhcvpkgwl6" path="res://assets/Animations/void/Void Mass/abyss_ball_large_antic0003.png" id="43_o76aj"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5k1x6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_t0o5p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_81m1h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_3ludh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_2sr1y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_0r2oi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_weiv1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ou05t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_5dq8f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_v68r0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_t27y6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_x4n6g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ftmck")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_fsuap")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_jjpmx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_b0vpb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_ufq8d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_at2dg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_bm1eo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_widyf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_nec06")
+}],
+"loop": 1,
+"name": &"abyss_ball",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("21_65he5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_iay3k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_rxmdg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_0gvpl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_xorn6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_hp0oe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_4p3hf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_abkb3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_yulf2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_0rfor")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_jbaix")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_2oky2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_gwann")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_m7waq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_qsfft")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_rq46k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_3nahw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_hn4ml")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_p2c7j")
+}],
+"loop": 1,
+"name": &"abyss_ball_small",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("40_4o1kx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_hdwea")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_kuqrk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_o76aj")
+}],
+"loop": 1,
+"name": &"abyss_sinkhole",
+"speed": 20.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="VoidMassSprite2D" type="AnimatedSprite2D" unique_id=493597779]
+sprite_frames = SubResource("SpriteFrames_5k1x6")

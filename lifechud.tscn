@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://rlrdei0yras4"]
+
+[ext_resource type="Script" uid="uid://rv4emndoxmki" path="res://scripts/basechud.gd" id="1_h50dh"]
+[ext_resource type="Texture2D" uid="uid://5vf45bww8dxf" path="res://assets/Animations/lifechud/PNG_0001.png" id="2_pi7vt"]
+[ext_resource type="Texture2D" uid="uid://db4tamamp4jd1" path="res://assets/Animations/lifechud/PNG_0002.png" id="3_pgivy"]
+[ext_resource type="Texture2D" uid="uid://d3ltjgpyxllff" path="res://assets/Animations/lifechud/PNG_0003.png" id="4_xusbd"]
+[ext_resource type="Texture2D" uid="uid://dd5k3l8oywlf3" path="res://assets/Animations/lifechud/PNG_0004.png" id="5_xnw11"]
+[ext_resource type="Texture2D" uid="uid://dpj2e6jsmu76l" path="res://assets/Animations/lifechud/PNG_0005.png" id="6_rvno7"]
+[ext_resource type="Texture2D" uid="uid://c2axfpc64skqg" path="res://assets/Animations/lifechud/lifechud-body.png" id="7_h50dh"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_e24ok"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_pi7vt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_pgivy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_xusbd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xnw11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_rvno7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 10.0
+}]
+
+[node name="LifeChud2D" type="CharacterBody2D" unique_id=871914451]
+script = ExtResource("1_h50dh")
+damage = 1.0
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=137223973]
+polygon = PackedVector2Array(273, 455, 274, -93, 176, -188, 97, -397, -18, -458, -97, -400, -151, -248, -140, -67, -5, 129, -6, 166, -74, 249, -71, 372, 1, 424, 99, 472, 101, 426, 135, 355)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=491852112]
+sprite_frames = SubResource("SpriteFrames_e24ok")
+autoplay = "default"
+frame_progress = 0.6230839
+
+[node name="Sprite2D" type="Sprite2D" parent="AnimatedSprite2D" unique_id=1904820123]
+texture = ExtResource("7_h50dh")

@@ -40,6 +40,7 @@
 [ext_resource type="Script" uid="uid://df6de5jecbdyi" path="res://scripts/breakablething.gd" id="18_llh0r"]
 [ext_resource type="PackedScene" uid="uid://blji8bkl0gmrr" path="res://intract_scene_changer.tscn" id="21_n6rf5"]
 [ext_resource type="PackedScene" uid="uid://d3pa1sj1mtmpg" path="res://projected_water_caustics.tscn" id="24_3gdbt"]
+[ext_resource type="Texture2D" uid="uid://cm6qf23vpct3r" path="res://assets/Images/Environment/SeaOfSorrow-civilised/corpse_pin.png" id="26_mdi6k"]
 [ext_resource type="Texture2D" uid="uid://bi8imyxin1b8d" path="res://assets/Images/Environment/SeaOfSorrow-civilised/hanging_garden__0017_arch_brace.png" id="32_3vokg"]
 [ext_resource type="Shader" uid="uid://d18xfgglwggwv" path="res://scripts/softedges.gdshader" id="32_gsvu7"]
 [ext_resource type="Texture2D" uid="uid://30jr2yy2pbf7" path="res://assets/Images/Environment/SeaOfSorrow-civilised/Hornet_Core__0106_bell_tunnel_01_small_break_bridge.png" id="32_j07po"]
@@ -56,6 +57,7 @@
 [ext_resource type="Texture2D" uid="uid://daaobshkregod" path="res://assets/Images/Environment/SeaOfSorrow-civilised/cog_pillar_basic_0007_1_side_thin.png" id="43_n6rf5"]
 [ext_resource type="PackedScene" uid="uid://ddloc8bpij4e2" path="res://env-objects/thin_pillar.tscn" id="50_vv233"]
 [ext_resource type="PackedScene" uid="uid://2ffpty4qe0h5" path="res://env-objects/water.tscn" id="54_fkygr"]
+[ext_resource type="PackedScene" uid="uid://db6urt6mqv8sf" path="res://env-objects/water_sparkle.tscn" id="57_6472a"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_3vokg"]
 animations = [{
@@ -802,6 +804,17 @@ rotation = -0.45178884
 scale = Vector2(1.0000001, 1.0000001)
 frame_progress = 0.0
 
+[node name="DockPipe0013Lamp" parent="world-bg/world/fx" unique_id=1841592218 instance=ExtResource("5_7egoj")]
+position = Vector2(1396, 208)
+scale = Vector2(0.25, 0.25)
+scroll_scale = Vector2(0.96, 0.99)
+
+[node name="CorpsePin" type="Sprite2D" parent="world-bg/world/fx/DockPipe0013Lamp" unique_id=1661978326]
+position = Vector2(124, -44)
+rotation = 4.712389
+scale = Vector2(2, 2)
+texture = ExtResource("26_mdi6k")
+
 [node name="dustbg" type="GPUParticles2D" parent="world-bg/world/fx" unique_id=1014913975]
 light_mask = 4
 material = ExtResource("8_ekgiv")
@@ -1210,6 +1223,12 @@ offset_top = 328.0
 offset_right = 1489.0
 offset_bottom = 620.0
 texture = SubResource("GradientTexture2D_fkygr")
+
+[node name="WaterSparkle" parent="TextureRect" unique_id=1653763851 instance=ExtResource("57_6472a")]
+material = ExtResource("4_obqu0")
+position = Vector2(84, 22)
+scale = Vector2(0.25, 0.25)
+frame_progress = 0.32128775
 
 [node name="water_001" parent="TextureRect" unique_id=652907581 instance=ExtResource("54_fkygr")]
 layout_mode = 0
