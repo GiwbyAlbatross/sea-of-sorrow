@@ -1740,22 +1740,22 @@ script = ExtResource("271_avwwb")
 z_index = 4096
 
 [node name="PointLight2D" type="PointLight2D" parent="." unique_id=308689779]
-visible = false
 energy = 0.6
 range_item_cull_mask = 5
 texture = SubResource("GradientTexture2D_yjv7m")
 texture_scale = 10.0
 script = ExtResource("269_t4i80")
 ingame_visible = true
+metadata/_edit_lock_ = true
 
 [node name="dustlight" type="PointLight2D" parent="." unique_id=1147494540]
-visible = false
 energy = 4.0
 range_item_cull_mask = 4
 texture = ExtResource("266_uh6ny")
 texture_scale = 6.0
 script = ExtResource("269_t4i80")
 ingame_visible = true
+metadata/_edit_lock_ = true
 
 [node name="voice" type="AudioStreamPlayer2D" parent="." unique_id=1297723647]
 position = Vector2(0, -14)

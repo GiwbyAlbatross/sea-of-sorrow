@@ -7,11 +7,16 @@
 [ext_resource type="PackedScene" uid="uid://ckppcpx8m2iwm" path="res://env-objects/stone_wall_2d.tscn" id="3_ghwve"]
 [ext_resource type="Texture2D" uid="uid://b6ewhhtjl2adc" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/abyss_0010_root_floor_02.png" id="3_sqojt"]
 [ext_resource type="PackedScene" uid="uid://bipmbkbcp4tif" path="res://hornet.tscn" id="3_tfctk"]
+[ext_resource type="Texture2D" uid="uid://d1le8lb58eutl" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/abyss_0009_blue_root_09.png" id="5_t10vq"]
+[ext_resource type="Texture2D" uid="uid://d38tbsx3xhm5q" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/abyss_0005_blue_root_05.png" id="6_gh5t1"]
 [ext_resource type="PackedScene" uid="uid://rlrdei0yras4" path="res://lifechud.tscn" id="6_ghwve"]
 [ext_resource type="PackedScene" uid="uid://ctqsyowtr7hnb" path="res://chudling.tscn" id="8_371u2"]
 [ext_resource type="Texture2D" uid="uid://cuvva7u74yfhy" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/abyss_0011_root_floor_01.png" id="9_50i3q"]
 [ext_resource type="Script" uid="uid://di8iskbjsu0tl" path="res://scripts/life_chud_spawner.gd" id="9_lcvxp"]
 [ext_resource type="Script" uid="uid://ceg7bc17fbjj0" path="res://scripts/visible_setter_onload.gd" id="9_nl4ik"]
+[ext_resource type="Texture2D" uid="uid://6a65ot40bbgv" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/abyss_0007_blue_root_07.png" id="11_2v4i5"]
+[ext_resource type="Texture2D" uid="uid://cb4xukxjhbfdj" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/abyss_0006_blue_root_06.png" id="12_mhwrw"]
+[ext_resource type="Texture2D" uid="uid://dkgxur63pi2tc" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/cocoon_base_01.png" id="16_gh5t1"]
 
 [sub_resource type="Gradient" id="Gradient_nl4ik"]
 interpolation_mode = 2
@@ -43,6 +48,13 @@ void light() {
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_lcvxp"]
 shader = SubResource("Shader_nl4ik")
 
+[sub_resource type="Gradient" id="Gradient_mhwrw"]
+offsets = PackedFloat32Array(0, 0.52519894, 1)
+colors = PackedColorArray(0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_mhwrw"]
+gradient = SubResource("Gradient_mhwrw")
+
 [sub_resource type="Gradient" id="Gradient_50i3q"]
 interpolation_mode = 2
 interpolation_color_space = 2
@@ -59,152 +71,195 @@ fill_to = Vector2(0.5, 0)
 
 [node name="world-bg" type="Node2D" parent="." unique_id=533480130]
 
-[node name="CanvasGroup_000" type="CanvasGroup" parent="world-bg" unique_id=1695847537]
+[node name="CanvasGroup_002" type="CanvasGroup" parent="world-bg" unique_id=61834986]
 
-[node name="FungusTempleBackwallSmall_000" type="Sprite2D" parent="world-bg/CanvasGroup_000" unique_id=442580998]
+[node name="FungusTempleBackwallSmall_000" type="Sprite2D" parent="world-bg/CanvasGroup_002" unique_id=442580998]
 position = Vector2(257, -121)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("1_ixa8d")
 script = ExtResource("2_sqojt")
 scroll_scale = Vector2(0.95, 1)
 
-[node name="FungusTempleBackwallSmall_002" type="Sprite2D" parent="world-bg/CanvasGroup_000/FungusTempleBackwallSmall_000" unique_id=640804977]
+[node name="FungusTempleBackwallSmall_002" type="Sprite2D" parent="world-bg/CanvasGroup_002/FungusTempleBackwallSmall_000" unique_id=640804977]
 position = Vector2(1652, 0)
 texture = ExtResource("1_ixa8d")
 
-[node name="FungusTempleBackwallSmall_001" type="Sprite2D" parent="world-bg/CanvasGroup_000/FungusTempleBackwallSmall_000" unique_id=1987752500]
+[node name="FungusTempleBackwallSmall_001" type="Sprite2D" parent="world-bg/CanvasGroup_002/FungusTempleBackwallSmall_000" unique_id=1987752500]
 position = Vector2(986, 0)
 texture = ExtResource("1_ixa8d")
 
-[node name="Abyss0008BlueRoot08" type="Sprite2D" parent="world-bg/CanvasGroup_000" unique_id=361276466]
+[node name="Abyss0008BlueRoot08" type="Sprite2D" parent="world-bg/CanvasGroup_002" unique_id=361276466]
 position = Vector2(286, -17)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("2_wpcap")
 
-[node name="PointLight2D" type="PointLight2D" parent="world-bg/CanvasGroup_000/Abyss0008BlueRoot08" unique_id=1424048817]
+[node name="PointLight2D" type="PointLight2D" parent="world-bg/CanvasGroup_002/Abyss0008BlueRoot08" unique_id=1424048817]
 color = Color(0.77172065, 1, 1, 1)
 texture = SubResource("GradientTexture2D_nl4ik")
 texture_scale = 10.0
 metadata/_edit_lock_ = true
 
-[node name="Abyss0010RootFloor02" type="Sprite2D" parent="world-bg/CanvasGroup_000" unique_id=777581888]
+[node name="Abyss0010RootFloor02" type="Sprite2D" parent="world-bg/CanvasGroup_002" unique_id=777581888]
 position = Vector2(500, -13)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("3_sqojt")
 
-[node name="PointLight2D1" type="PointLight2D" parent="world-bg/CanvasGroup_000/Abyss0010RootFloor02" unique_id=1174443363]
+[node name="PointLight2D1" type="PointLight2D" parent="world-bg/CanvasGroup_002/Abyss0010RootFloor02" unique_id=1174443363]
 position = Vector2(-108, -16)
 color = Color(0.77172065, 1, 1, 1)
 texture = SubResource("GradientTexture2D_nl4ik")
 texture_scale = 10.0
 
-[node name="PointLight2D2" type="PointLight2D" parent="world-bg/CanvasGroup_000/Abyss0010RootFloor02" unique_id=1800936970]
+[node name="PointLight2D2" type="PointLight2D" parent="world-bg/CanvasGroup_002/Abyss0010RootFloor02" unique_id=1800936970]
 position = Vector2(156, -24)
 color = Color(0.77172065, 1, 1, 1)
 texture = SubResource("GradientTexture2D_nl4ik")
 texture_scale = 10.0
 
-[node name="floor" type="StaticBody2D" parent="world-bg/CanvasGroup_000" unique_id=1882838304]
+[node name="Abyss0009BlueRoot09" type="Sprite2D" parent="world-bg/CanvasGroup_002" unique_id=1484707664]
+position = Vector2(719, -18)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_t10vq")
+
+[node name="PointLight2D" type="PointLight2D" parent="world-bg/CanvasGroup_002/Abyss0009BlueRoot09" unique_id=240765862]
+position = Vector2(8, -12)
+color = Color(0.77172065, 1, 1, 1)
+texture = SubResource("GradientTexture2D_nl4ik")
+texture_scale = 10.0
+metadata/_edit_lock_ = true
+
+[node name="Abyss0005BlueRoot05" type="Sprite2D" parent="world-bg/CanvasGroup_002" unique_id=572910596]
+position = Vector2(929, -16)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("6_gh5t1")
+
+[node name="PointLight2D" type="PointLight2D" parent="world-bg/CanvasGroup_002/Abyss0005BlueRoot05" unique_id=1497016341]
+position = Vector2(-4, -16)
+color = Color(0.77172065, 1, 1, 1)
+texture = SubResource("GradientTexture2D_nl4ik")
+texture_scale = 10.0
+metadata/_edit_lock_ = true
+
+[node name="Abyss0008BlueRoot09" type="Sprite2D" parent="world-bg/CanvasGroup_002" unique_id=978996050]
+position = Vector2(1335, -16.00003)
+rotation = -0.44505897
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_wpcap")
+flip_h = true
+
+[node name="PointLight2D" type="PointLight2D" parent="world-bg/CanvasGroup_002/Abyss0008BlueRoot09" unique_id=1306746642]
+position = Vector2(-14.940159, -33.71624)
+color = Color(0.77172065, 1, 1, 1)
+texture = SubResource("GradientTexture2D_nl4ik")
+texture_scale = 10.0
+metadata/_edit_lock_ = true
+
+[node name="floor" type="StaticBody2D" parent="world-bg/CanvasGroup_002" unique_id=1882838304]
 position = Vector2(0, -4)
 
-[node name="BonetownSquare00042_004" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor" unique_id=1329456751]
+[node name="BonetownSquare00042_004" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor" unique_id=1329456751]
 position = Vector2(1320, 2)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_002" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_004" unique_id=1303015272]
+[node name="BonetownSquare00042_002" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor/BonetownSquare00042_004" unique_id=1303015272]
 position = Vector2(-223.33337, 0)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_004" unique_id=180593757]
+[node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor/BonetownSquare00042_004" unique_id=180593757]
 position = Vector2(-453.33334, 0)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_004" unique_id=284271408]
+[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor/BonetownSquare00042_004" unique_id=284271408]
 position = Vector2(-680, 0)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor" unique_id=993339572]
+[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor" unique_id=993339572]
 position = Vector2(1056, 2)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_002" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_003" unique_id=1168833726]
+[node name="BonetownSquare00042_002" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor/BonetownSquare00042_003" unique_id=1168833726]
 position = Vector2(-223.33337, 0)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_003" unique_id=750109370]
+[node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor/BonetownSquare00042_003" unique_id=750109370]
 position = Vector2(-453.33334, 0)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_003" unique_id=278663157]
+[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor/BonetownSquare00042_003" unique_id=278663157]
 position = Vector2(-680, 0)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_002" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor" unique_id=2060939075]
+[node name="BonetownSquare00042_002" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor" unique_id=2060939075]
 position = Vector2(781, 2)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_002" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_002" unique_id=1101006687]
+[node name="BonetownSquare00042_002" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor/BonetownSquare00042_002" unique_id=1101006687]
 position = Vector2(-223.33337, 0)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_002" unique_id=328898101]
+[node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor/BonetownSquare00042_002" unique_id=328898101]
 position = Vector2(-453.33334, 0)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_002" unique_id=1491341168]
+[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor/BonetownSquare00042_002" unique_id=1491341168]
 position = Vector2(-680, 0)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor" unique_id=1013470388]
+[node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor" unique_id=1013470388]
 position = Vector2(509, 2)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_002" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_001" unique_id=224532010]
+[node name="BonetownSquare00042_002" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor/BonetownSquare00042_001" unique_id=224532010]
 position = Vector2(-223.33337, 0)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_001" unique_id=793641083]
+[node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor/BonetownSquare00042_001" unique_id=793641083]
 position = Vector2(-453.33334, 0)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_001" unique_id=1944340048]
+[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor/BonetownSquare00042_001" unique_id=1944340048]
 position = Vector2(-680, 0)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_000" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor" unique_id=807473305]
+[node name="BonetownSquare00042_000" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor" unique_id=807473305]
 position = Vector2(240, 2)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_002" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_000" unique_id=1321503625]
+[node name="BonetownSquare00042_002" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor/BonetownSquare00042_000" unique_id=1321503625]
 position = Vector2(-223.33337, 0)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_000" unique_id=1759946912]
+[node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor/BonetownSquare00042_000" unique_id=1759946912]
 position = Vector2(-453.33334, 0)
 texture = ExtResource("2_m6w4q")
 
-[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_000/floor/BonetownSquare00042_000" unique_id=1895699068]
+[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor/BonetownSquare00042_000" unique_id=1895699068]
 position = Vector2(-680, 0)
 texture = ExtResource("2_m6w4q")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/CanvasGroup_000/floor" unique_id=1366101988]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/CanvasGroup_002/floor" unique_id=1366101988]
 position = Vector2(680.5, 0)
 shape = SubResource("RectangleShape2D_wpcap")
 
-[node name="StoneWall2D" parent="world-bg/CanvasGroup_000" unique_id=632232829 instance=ExtResource("3_ghwve")]
+[node name="StoneWall2D" parent="world-bg/CanvasGroup_002" unique_id=632232829 instance=ExtResource("3_ghwve")]
 
-[node name="ColorRect" type="ColorRect" parent="world-bg/CanvasGroup_000/StoneWall2D" unique_id=1409707913]
+[node name="ColorRect" type="ColorRect" parent="world-bg/CanvasGroup_002/StoneWall2D" unique_id=1409707913]
 show_behind_parent = true
 offset_left = 1371.0
 offset_top = -271.0
 offset_right = 2020.0
 offset_bottom = 1.0
 color = Color(0, 0, 0, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="CanvasGroup_000" type="CanvasGroup" parent="world-bg" unique_id=1695847537]
+
+[node name="CanvasGroup_003" type="CanvasGroup" parent="world-bg" unique_id=1170315706]
 
 [node name="CanvasGroup_001" type="Node2D" parent="world-bg" unique_id=1788369061]
 
@@ -280,7 +335,7 @@ position = Vector2(1000, 50)
 gizmo_extents = 80.8
 
 [node name="ChudlingSpawner" type="Node2D" parent="entities" unique_id=1319050315]
-position = Vector2(321, -297)
+position = Vector2(321, -304)
 script = ExtResource("9_lcvxp")
 target_transform = Transform2D(0, 0.05, 0.05, 0, 0, 0)
 
@@ -296,6 +351,27 @@ position = Vector2(58, -74)
 [node name="CanvasGroup_000" type="CanvasGroup" parent="world-fg" unique_id=1470559159]
 
 [node name="CanvasGroup_002" type="CanvasGroup" parent="world-fg" unique_id=779933660]
+
+[node name="Abyss0006BlueRoot06" type="Sprite2D" parent="world-fg/CanvasGroup_002" unique_id=1753326451]
+position = Vector2(431, -143)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("12_mhwrw")
+script = ExtResource("2_sqojt")
+scroll_scale = Vector2(1.05, 1)
+
+[node name="PointLight2D" type="PointLight2D" parent="world-fg/CanvasGroup_002/Abyss0006BlueRoot06" unique_id=796242936]
+position = Vector2(1.999939, 102.000015)
+scale = Vector2(4.562502, 13.562502)
+texture = SubResource("GradientTexture2D_mhwrw")
+metadata/_edit_lock_ = true
+
+[node name="Abyss0007BlueRoot07" type="Sprite2D" parent="world-fg/CanvasGroup_002" unique_id=1496778931]
+self_modulate = Color(0, 0, 0, 1)
+position = Vector2(867, -112)
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("11_2v4i5")
+script = ExtResource("2_sqojt")
+scroll_scale = Vector2(1.1, 1.01)
 
 [node name="CanvasGroup_001 (roof)" type="CanvasGroup" parent="world-fg" unique_id=567675258]
 
@@ -317,6 +393,12 @@ rotation = -0.0069081867
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="world-fg/CanvasGroup_001 (roof)/ColorRect/StaticBody2D" unique_id=1073802888]
 self_modulate = Color(1, 1, 1, 0.15200001)
 polygon = PackedVector2Array(754, 72, 695, 79, 631, -85, -572, -99, -630, 51, -644, 62, -668, -153, 738, -135)
+
+[node name="CocoonBase01" type="Sprite2D" parent="world-fg/CanvasGroup_001 (roof)" unique_id=1868063964]
+position = Vector2(1141, -218)
+rotation = 0.0648879
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("16_gh5t1")
 
 [node name="Abyss0010RootFloor03" type="Sprite2D" parent="world-fg/CanvasGroup_001 (roof)" unique_id=897995982]
 position = Vector2(1305, -236)
@@ -381,6 +463,7 @@ position = Vector2(152, 20)
 color = Color(0.6366402, 1, 1, 1)
 texture = SubResource("GradientTexture2D_50i3q")
 texture_scale = 16.0
+metadata/_edit_lock_ = true
 
 [node name="PointLight2D3" type="PointLight2D" parent="world-fg/CanvasGroup_001 (roof)/Abyss0010RootFloor04" unique_id=1793263235]
 position = Vector2(-208, 4)
@@ -649,3 +732,7 @@ texture = SubResource("GradientTexture2D_50i3q")
 texture_scale = 16.0
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=260278430]
+visible = false
+color = Color(0.27, 0.24606001, 0.2187, 1)
+script = ExtResource("9_nl4ik")
+ingame_visible = true
