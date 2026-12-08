@@ -1147,6 +1147,6 @@ position = Vector2(8460, -4228)
 scale = Vector2(2, 2)
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=596633199]
-color = Color(0.87461406, 0.9557304, 0.9816243, 1)
+color = Color(1.0090674, 1.0184952, 1.0214485, 1)
 script = ExtResource("6_4n3up")
 ingame_visible = true

@@ -2,11 +2,29 @@
 
 [ext_resource type="Script" uid="uid://rv4emndoxmki" path="res://scripts/basechud.gd" id="1_hrtee"]
 [ext_resource type="Texture2D" uid="uid://5vf45bww8dxf" path="res://assets/Animations/lifechud/PNG_0001.png" id="2_dp8ph"]
+[ext_resource type="Texture2D" uid="uid://cqxll1tqvy2tx" path="res://assets/Particles/lifechud_death.png" id="2_ohklk"]
 [ext_resource type="Texture2D" uid="uid://db4tamamp4jd1" path="res://assets/Animations/lifechud/PNG_0002.png" id="3_ohklk"]
 [ext_resource type="Texture2D" uid="uid://d3ltjgpyxllff" path="res://assets/Animations/lifechud/PNG_0003.png" id="4_qbslx"]
 [ext_resource type="Texture2D" uid="uid://dd5k3l8oywlf3" path="res://assets/Animations/lifechud/PNG_0004.png" id="5_qqmcc"]
 [ext_resource type="Texture2D" uid="uid://dpj2e6jsmu76l" path="res://assets/Animations/lifechud/PNG_0005.png" id="6_1swnv"]
 [ext_resource type="Texture2D" uid="uid://bkf8bmbgylgjx" path="res://assets/Animations/lifechud/chudling-body.png" id="7_firbu"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_qbslx"]
+particles_animation = true
+particles_anim_h_frames = 1
+particles_anim_v_frames = 5
+particles_anim_loop = false
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_qqmcc"]
+particle_flag_disable_z = true
+direction = Vector3(0, -1, 0)
+spread = 180.0
+initial_velocity_min = 21.609999
+initial_velocity_max = 1000.0
+gravity = Vector3(0, 980, 0)
+scale_min = 0.089999996
+scale_max = 0.21
+anim_offset_max = 1.0
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_e24ok"]
 animations = [{
@@ -32,11 +50,27 @@ animations = [{
 }]
 
 [node name="Chudling2D" type="CharacterBody2D" unique_id=871914451]
+collision_layer = 3
+collision_mask = 3
+motion_mode = 1
+wall_min_slide_angle = 2.0106194
 script = ExtResource("1_hrtee")
+hp = 70.0
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=137223973]
 scale = Vector2(0.9, 0.9)
-polygon = PackedVector2Array(273, 455, 274, -93, 176, -188, 97, -397, -18, -458, -97, -400, -151, -248, -140, -67, -5, 129, -6, 166, -74, 249, -71, 372, 1, 424, 99, 472, 101, 426, 135, 355)
+polygon = PackedVector2Array(274.44446, 334.44446, 274, -93, 176, -188, 97, -397, -18, -458, -97, -400, -151, -248, -140, -67, -5, 129, -6, 166, -74, 249, -71, 372, 1, 424, 99, 472, 101, 426, 135, 355)
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=475379686]
+material = SubResource("CanvasItemMaterial_qbslx")
+emitting = false
+amount = 128
+texture = ExtResource("2_ohklk")
+lifetime = 2.0
+one_shot = true
+explosiveness = 0.71
+randomness = 0.1
+process_material = SubResource("ParticleProcessMaterial_qqmcc")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=491852112]
 scale = Vector2(0.9, 0.9)
