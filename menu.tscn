@@ -1,0 +1,181 @@
+[gd_scene format=3 uid="uid://cuxmmk23yujp7"]
+
+[ext_resource type="Texture2D" uid="uid://csn6kfe5pijti" path="res://assets/Images/Menu/title-bg.png" id="1_lti8b"]
+[ext_resource type="Texture2D" uid="uid://2p1vmlkcbm2" path="res://assets/Particles/ember_particle_round.png" id="2_4hy44"]
+[ext_resource type="Texture2D" uid="uid://b42lg2grfucpx" path="res://assets/Images/Menu/title.png" id="2_mae5d"]
+[ext_resource type="Texture2D" uid="uid://s4203qp2dwhd" path="res://assets/Images/Menu/title-f.png" id="2_ouk20"]
+[ext_resource type="Texture2D" uid="uid://q8vuna8leeo2" path="res://assets/Images/UI/button_hover_cursor.png" id="4_l48gv"]
+[ext_resource type="Theme" uid="uid://cy6f0l28fpk8y" path="res://skong.theme" id="5_ecwwl"]
+[ext_resource type="Script" uid="uid://d3gheqhq8ykou" path="res://scripts/startbutton1.gd" id="5_iqepy"]
+[ext_resource type="Texture2D" uid="uid://bcidqc7cwi1e6" path="res://assets/Images/Menu/Pharloom_Bay_Area_Art.png" id="6_nrnbx"]
+[ext_resource type="Script" uid="uid://cu5wpbjn1ooag" path="res://scripts/quitbutton.gd" id="7_h1wq0"]
+[ext_resource type="Texture2D" uid="uid://b4ffbobtmkyxy" path="res://assets/Images/UI/Relic_Board_Hornet_bottom0000.png" id="7_iqepy"]
+[ext_resource type="Texture2D" uid="uid://dr7458d0mbjub" path="res://assets/Images/UI/Relic_Board_Hornet_top0000.png" id="8_h1wq0"]
+[ext_resource type="Script" uid="uid://cd854ci0wqc7a" path="res://scripts/startbutton2.gd" id="11_dwrpx"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ytr4m"]
+particle_flag_disable_z = true
+emission_shape_offset = Vector3(900, 1100, 0)
+emission_shape = 3
+emission_box_extents = Vector3(900, 1, 1)
+initial_velocity_min = -10.0
+initial_velocity_max = 110.0
+gravity = Vector3(0, -200, 0)
+turbulence_enabled = true
+turbulence_influence_min = 0.006
+turbulence_influence_max = 0.006
+turbulence_initial_displacement_min = 1.490116e-06
+turbulence_initial_displacement_max = 1.490116e-06
+
+[node name="MenuNode2D" type="Node2D" unique_id=1734042051]
+
+[node name="TitleBg" type="Sprite2D" parent="." unique_id=670032209]
+texture = ExtResource("1_lti8b")
+centered = false
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=985886315]
+amount = 512
+texture = ExtResource("2_4hy44")
+lifetime = 4.0
+visibility_rect = Rect2(0, 0, 1920, 1080)
+process_material = SubResource("ParticleProcessMaterial_ytr4m")
+
+[node name="Title" type="Sprite2D" parent="." unique_id=702963366]
+unique_name_in_owner = true
+texture_filter = 5
+position = Vector2(960, 284)
+texture = ExtResource("2_mae5d")
+
+[node name="Container" type="Control" parent="Title" unique_id=167404653]
+layout_mode = 3
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -641.0
+offset_top = 256.0
+offset_right = -141.0
+offset_bottom = 556.0
+grow_horizontal = 2
+pivot_offset = Vector2(250, 0)
+
+[node name="startbutton" type="TextureButton" parent="Title/Container" unique_id=1663035926]
+layout_mode = 0
+offset_right = 500.0
+offset_bottom = 72.0
+texture_hover = ExtResource("4_l48gv")
+ignore_texture_size = true
+script = ExtResource("5_iqepy")
+
+[node name="Label" type="Label" parent="Title/Container/startbutton" unique_id=643263834]
+layout_mode = 0
+offset_right = 500.0
+offset_bottom = 72.0
+theme = ExtResource("5_ecwwl")
+text = "START GAME"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="therearenosettings" type="TextureButton" parent="Title/Container" unique_id=1563189664]
+layout_mode = 0
+offset_top = 94.0
+offset_right = 500.0
+offset_bottom = 166.0
+texture_hover = ExtResource("4_l48gv")
+ignore_texture_size = true
+
+[node name="Label" type="Label" parent="Title/Container/therearenosettings" unique_id=949606290]
+layout_mode = 0
+offset_right = 500.0
+offset_bottom = 72.0
+theme = ExtResource("5_ecwwl")
+text = "THERE ARE NO SETTINGS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="quitbutton" type="TextureButton" parent="Title/Container" unique_id=1274384760]
+layout_mode = 0
+offset_top = 191.0
+offset_right = 500.0
+offset_bottom = 263.0
+texture_hover = ExtResource("4_l48gv")
+ignore_texture_size = true
+script = ExtResource("7_h1wq0")
+
+[node name="Label" type="Label" parent="Title/Container/quitbutton" unique_id=125638167]
+layout_mode = 0
+offset_right = 500.0
+offset_bottom = 72.0
+theme = ExtResource("5_ecwwl")
+text = "QUIT GAME"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="Title" unique_id=786400770]
+offset_left = -388.0
+offset_top = -61.0
+offset_right = -48.0
+offset_bottom = 143.0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="Title/ColorRect" unique_id=801174344]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+scale = Vector2(8, 8)
+text = "JANK"
+
+[node name="areasave" type="Sprite2D" parent="." unique_id=74291882]
+unique_name_in_owner = true
+visible = false
+position = Vector2(640, 475.075)
+texture = ExtResource("6_nrnbx")
+
+[node name="Label" type="Label" parent="areasave" unique_id=982201499]
+offset_left = 301.0
+offset_top = -153.07501
+offset_right = 1017.0
+offset_bottom = -121.07501
+theme = ExtResource("5_ecwwl")
+text = "There are no saves,
+just Sea Of Sorrow."
+
+[node name="Label2" type="Label" parent="areasave" unique_id=683346549]
+offset_left = 309.0
+offset_top = -70.07501
+offset_right = 1025.0
+offset_bottom = -38.075012
+theme = ExtResource("5_ecwwl")
+theme_override_font_sizes/font_size = 24
+text = "Sorry."
+
+[node name="RelicBoardHornetBottom0000" type="Sprite2D" parent="areasave" unique_id=2094464674]
+position = Vector2(0, 323.925)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("7_iqepy")
+
+[node name="RelicBoardHornetTop0000" type="Sprite2D" parent="areasave" unique_id=1102520234]
+position = Vector2(0, -346.075)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("8_h1wq0")
+
+[node name="startbutton" type="TextureButton" parent="areasave" unique_id=499820253]
+offset_left = -252.0
+offset_top = 221.92499
+offset_right = 248.0
+offset_bottom = 293.925
+texture_hover = ExtResource("4_l48gv")
+ignore_texture_size = true
+script = ExtResource("11_dwrpx")
+
+[node name="Label" type="Label" parent="areasave/startbutton" unique_id=1704450910]
+layout_mode = 0
+offset_right = 500.0
+offset_bottom = 72.0
+theme = ExtResource("5_ecwwl")
+text = "START GAME"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TitleF" type="Sprite2D" parent="." unique_id=1963856172]
+position = Vector2(1598, 587)
+texture = ExtResource("2_ouk20")

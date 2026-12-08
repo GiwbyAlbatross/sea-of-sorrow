@@ -139,7 +139,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("21_yb0xe")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"abyss_tendrils",
 "speed": 15.0
 }, {
@@ -168,7 +168,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("29_8r2hv")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"abyss_tendrils_long",
 "speed": 15.0
 }, {
@@ -236,7 +236,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("50_otvvn")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"abyss_tendrils_low",
 "speed": 12.0
 }, {
@@ -271,7 +271,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("60_dyndj")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"abyss_tendrils_mid",
 "speed": 15.0
 }, {
@@ -312,7 +312,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("72_vgo63")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"abyss_tendrils_mild_eye",
 "speed": 13.0
 }, {
@@ -325,7 +325,5 @@ animations = [{
 [node name="VoidTendrilsSprite2D" type="AnimatedSprite2D" unique_id=1191165623]
 scale = Vector2(1, -1)
 sprite_frames = SubResource("SpriteFrames_o00ca")
-animation = &"abyss_tendrils"
-frame_progress = 0.28240827
 centered = false
 flip_v = true

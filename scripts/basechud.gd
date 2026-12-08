@@ -20,7 +20,7 @@ func _ready():
 	wall_velocity = starting_speed * (-1.0 if (randf() < 0.5) else 1.0)
 
 func _on_dmg(amt: float):
-	print("conchfly taking ", amt, " damage")
+	print("chud taking ", amt, " damage")
 	hp -= amt
 	anim.modulate *= 100.1
 	if hp <= 0.0:
@@ -44,7 +44,7 @@ func _physics_process(delta: float) -> void:
 		var collider = collision.get_collider()
 		if ('dmg' in collider) and (collider != last_collider) and !(collider is Chudling2D):
 			collider.dmg.emit(damage)
-			print("conchfly ", self.name, " damaging ", collider)
+			print("chud ", self.name, " damaging ", collider)
 			if 'velocity' in collider: # knockback, unused
 				collider.velocity += velocity
 				collider.velocity += collision.get_normal() * 100.1

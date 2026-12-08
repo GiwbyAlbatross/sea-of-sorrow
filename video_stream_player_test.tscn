@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bxs4lkmsy1j32"]
+
+[ext_resource type="VideoStream" uid="uid://buy5oq1n3wfkr" path="res://assets/Videos/sub_better.ogv" id="1_1ogrm"]
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" unique_id=1635055085]
+offset_right = 40.0
+offset_bottom = 40.0
+stream = ExtResource("1_1ogrm")
+autoplay = true

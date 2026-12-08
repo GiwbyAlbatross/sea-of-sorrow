@@ -10,7 +10,9 @@
 [ext_resource type="Texture2D" uid="uid://d1le8lb58eutl" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/abyss_0009_blue_root_09.png" id="5_t10vq"]
 [ext_resource type="Texture2D" uid="uid://d38tbsx3xhm5q" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/abyss_0005_blue_root_05.png" id="6_gh5t1"]
 [ext_resource type="PackedScene" uid="uid://rlrdei0yras4" path="res://lifechud.tscn" id="6_ghwve"]
+[ext_resource type="PackedScene" uid="uid://4fl61prmgl15" path="res://env-objects/void_tendrils_sprite_2d.tscn" id="7_tw2ad"]
 [ext_resource type="PackedScene" uid="uid://ctqsyowtr7hnb" path="res://chudling.tscn" id="8_371u2"]
+[ext_resource type="Script" uid="uid://yitp8auc1j5d" path="res://scripts/abyssal_eater_of_entities.gd" id="8_p1wwn"]
 [ext_resource type="Texture2D" uid="uid://cuvva7u74yfhy" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/abyss_0011_root_floor_01.png" id="9_50i3q"]
 [ext_resource type="Script" uid="uid://di8iskbjsu0tl" path="res://scripts/life_chud_spawner.gd" id="9_lcvxp"]
 [ext_resource type="Script" uid="uid://ceg7bc17fbjj0" path="res://scripts/visible_setter_onload.gd" id="9_nl4ik"]
@@ -29,8 +31,14 @@ fill = 1
 fill_from = Vector2(0.5, 0.5)
 fill_to = Vector2(0.5, 0)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qmoqr"]
+size = Vector2(300, 100)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wpcap"]
-size = Vector2(1363, 10)
+size = Vector2(986, 9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gh5t1"]
+size = Vector2(274, 10)
 
 [sub_resource type="Shader" id="Shader_nl4ik"]
 code = "// NOTE: Shader automatically converted from Godot Engine 4.8.rc1's CanvasItemMaterial.
@@ -54,6 +62,20 @@ colors = PackedColorArray(0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_mhwrw"]
 gradient = SubResource("Gradient_mhwrw")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p1wwn"]
+size = Vector2(205, 20)
+
+[sub_resource type="Gradient" id="Gradient_tw2ad"]
+interpolation_color_space = 2
+offsets = PackedFloat32Array(0.0026525198, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_tw2ad"]
+gradient = SubResource("Gradient_tw2ad")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
 
 [sub_resource type="Gradient" id="Gradient_50i3q"]
 interpolation_mode = 2
@@ -89,7 +111,7 @@ position = Vector2(986, 0)
 texture = ExtResource("1_ixa8d")
 
 [node name="Abyss0008BlueRoot08" type="Sprite2D" parent="world-bg/CanvasGroup_002" unique_id=361276466]
-position = Vector2(286, -17)
+position = Vector2(210, -17)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("2_wpcap")
 
@@ -153,6 +175,23 @@ color = Color(0.77172065, 1, 1, 1)
 texture = SubResource("GradientTexture2D_nl4ik")
 texture_scale = 10.0
 metadata/_edit_lock_ = true
+
+[node name="VoidTendrilsSprite2D" parent="world-bg/CanvasGroup_002" unique_id=1191165623 instance=ExtResource("7_tw2ad")]
+position = Vector2(273, 0)
+scale = Vector2(0.5, -0.5)
+animation = &"abyss_tendrils_mild_eye"
+frame_progress = 0.0
+script = ExtResource("8_p1wwn")
+
+[node name="Area2D" type="Area2D" parent="world-bg/CanvasGroup_002/VoidTendrilsSprite2D" unique_id=148672389]
+position = Vector2(106, 62)
+collision_layer = 2
+collision_mask = 2
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/CanvasGroup_002/VoidTendrilsSprite2D/Area2D" unique_id=591761485]
+shape = SubResource("RectangleShape2D_qmoqr")
+debug_color = Color(0.83, 0.415, 0, 0.18039216)
 
 [node name="floor" type="StaticBody2D" parent="world-bg/CanvasGroup_002" unique_id=1882838304]
 position = Vector2(0, -4)
@@ -218,11 +257,7 @@ position = Vector2(-223.33337, 0)
 texture = ExtResource("2_m6w4q")
 
 [node name="BonetownSquare00042_001" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor/BonetownSquare00042_001" unique_id=793641083]
-position = Vector2(-453.33334, 0)
-texture = ExtResource("2_m6w4q")
-
-[node name="BonetownSquare00042_003" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor/BonetownSquare00042_001" unique_id=1944340048]
-position = Vector2(-680, 0)
+position = Vector2(-326.6667, 0)
 texture = ExtResource("2_m6w4q")
 
 [node name="BonetownSquare00042_000" type="Sprite2D" parent="world-bg/CanvasGroup_002/floor" unique_id=807473305]
@@ -243,8 +278,12 @@ position = Vector2(-680, 0)
 texture = ExtResource("2_m6w4q")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/CanvasGroup_002/floor" unique_id=1366101988]
-position = Vector2(680.5, 0)
+position = Vector2(869, -0.5)
 shape = SubResource("RectangleShape2D_wpcap")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="world-bg/CanvasGroup_002/floor" unique_id=144272279]
+position = Vector2(137, 0)
+shape = SubResource("RectangleShape2D_gh5t1")
 
 [node name="StoneWall2D" parent="world-bg/CanvasGroup_002" unique_id=632232829 instance=ExtResource("3_ghwve")]
 
@@ -373,6 +412,39 @@ texture = ExtResource("11_2v4i5")
 script = ExtResource("2_sqojt")
 scroll_scale = Vector2(1.1, 1.01)
 
+[node name="StaticBody2D" type="StaticBody2D" parent="world-fg/CanvasGroup_002" unique_id=1714678817]
+editor_description = "HORNET ONLY"
+position = Vector2(273, -4)
+scale = Vector2(0.5, -0.5)
+collision_layer = 8
+collision_mask = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-fg/CanvasGroup_002/StaticBody2D" unique_id=2120290322]
+position = Vector2(103.5, 0)
+shape = SubResource("RectangleShape2D_p1wwn")
+
+[node name="Sprite2D" type="Sprite2D" parent="world-fg/CanvasGroup_002/StaticBody2D" unique_id=189186838]
+position = Vector2(110, 4)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("9_50i3q")
+flip_v = true
+
+[node name="PointLight2D" type="PointLight2D" parent="world-fg/CanvasGroup_002/StaticBody2D/Sprite2D" unique_id=673712812]
+scale = Vector2(2, 1)
+texture = SubResource("GradientTexture2D_tw2ad")
+texture_scale = 8.0
+metadata/_edit_lock_ = true
+
+[node name="ColorRect" type="ColorRect" parent="world-fg/CanvasGroup_002/StaticBody2D" unique_id=2051215760]
+visible = false
+offset_left = -546.0
+offset_top = -804.0
+offset_right = 2250.0
+offset_bottom = -8.0
+color = Color(0, 0, 0, 1)
+script = ExtResource("9_nl4ik")
+ingame_visible = true
+
 [node name="CanvasGroup_001 (roof)" type="CanvasGroup" parent="world-fg" unique_id=567675258]
 
 [node name="ColorRect" type="ColorRect" parent="world-fg/CanvasGroup_001 (roof)" unique_id=1030230118]
@@ -386,11 +458,11 @@ color = Color(0, 0, 0, 1)
 script = ExtResource("9_nl4ik")
 ingame_visible = true
 
-[node name="StaticBody2D" type="StaticBody2D" parent="world-fg/CanvasGroup_001 (roof)/ColorRect" unique_id=812210955]
+[node name="logicalroof" type="StaticBody2D" parent="world-fg/CanvasGroup_001 (roof)/ColorRect" unique_id=812210955]
 position = Vector2(642.82056, 339.91534)
 rotation = -0.0069081867
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="world-fg/CanvasGroup_001 (roof)/ColorRect/StaticBody2D" unique_id=1073802888]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="world-fg/CanvasGroup_001 (roof)/ColorRect/logicalroof" unique_id=1073802888]
 self_modulate = Color(1, 1, 1, 0.15200001)
 polygon = PackedVector2Array(754, 72, 695, 79, 631, -85, -572, -99, -630, 51, -644, 62, -668, -153, 738, -135)
 

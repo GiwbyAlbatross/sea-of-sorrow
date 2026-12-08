@@ -18,3 +18,4 @@ func _process(_delta: float) -> void:
 	newchud.transform = target_transform
 	newchud.position = Vector2(randf(), randf()) * spawn_box
 	add_child(newchud)
+	print("spawning new lifechud at ", newchud.global_position)

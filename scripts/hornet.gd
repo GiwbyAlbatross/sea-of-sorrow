@@ -367,7 +367,7 @@ func _combat(delta: float) -> void:
 		for entity in dmgbox.get_overlapping_bodies():
 			if entity == self: continue
 			if 'dmg' in entity:
-				entity.dmg.emit(20.0) # arbitrary value
+				entity.dmg.emit(1.0) # similar to real skong behaviour
 			if 'velocity' in entity:
 				entity.velocity += Vector2(randfn(0.0, 10.1), randfn(0.0, 10.1))
 		velocity *= 0.0
