@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://bxqmb5v6mdh6" path="res://scripts/better_parallax.gd" id="2_sqojt"]
 [ext_resource type="Texture2D" uid="uid://btpdmdx0fuax3" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/abyss_0008_blue_root_08.png" id="2_wpcap"]
 [ext_resource type="PackedScene" uid="uid://ckppcpx8m2iwm" path="res://env-objects/stone_wall_2d.tscn" id="3_ghwve"]
+[ext_resource type="Texture2D" uid="uid://b3s5w4tfndtlm" path="res://assets/Images/Environment/SeaOfSorrow/_0006_blue_shell1.png" id="3_qmoqr"]
 [ext_resource type="Texture2D" uid="uid://b6ewhhtjl2adc" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/abyss_0010_root_floor_02.png" id="3_sqojt"]
 [ext_resource type="PackedScene" uid="uid://bipmbkbcp4tif" path="res://hornet.tscn" id="3_tfctk"]
 [ext_resource type="Texture2D" uid="uid://d1le8lb58eutl" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/abyss_0009_blue_root_09.png" id="5_t10vq"]
@@ -110,6 +111,12 @@ texture = ExtResource("1_ixa8d")
 position = Vector2(986, 0)
 texture = ExtResource("1_ixa8d")
 
+[node name="0006BlueShell1" type="Sprite2D" parent="world-bg/CanvasGroup_002" unique_id=30124909]
+position = Vector2(579, -180)
+rotation = 1.5707964
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("3_qmoqr")
+
 [node name="Abyss0008BlueRoot08" type="Sprite2D" parent="world-bg/CanvasGroup_002" unique_id=361276466]
 position = Vector2(210, -17)
 scale = Vector2(0.25, 0.25)
@@ -180,7 +187,6 @@ metadata/_edit_lock_ = true
 position = Vector2(273, 0)
 scale = Vector2(0.5, -0.5)
 animation = &"abyss_tendrils_mild_eye"
-frame_progress = 0.0
 script = ExtResource("8_p1wwn")
 
 [node name="Area2D" type="Area2D" parent="world-bg/CanvasGroup_002/VoidTendrilsSprite2D" unique_id=148672389]
@@ -630,12 +636,14 @@ position = Vector2(-280, 32)
 color = Color(0.6366402, 1, 1, 1)
 texture = SubResource("GradientTexture2D_50i3q")
 texture_scale = 16.0
+metadata/_edit_lock_ = true
 
 [node name="PointLight2D5" type="PointLight2D" parent="world-fg/CanvasGroup_001 (roof)/Abyss0010RootFloor06" unique_id=1742840310]
 position = Vector2(-436, 20)
 color = Color(0.6366402, 1, 1, 1)
 texture = SubResource("GradientTexture2D_50i3q")
 texture_scale = 16.0
+metadata/_edit_lock_ = true
 
 [node name="Abyss0010RootFloor07" type="Sprite2D" parent="world-fg/CanvasGroup_001 (roof)" unique_id=791614462]
 position = Vector2(641, -235)
@@ -653,30 +661,35 @@ position = Vector2(-112, 16)
 color = Color(0.6366402, 1, 1, 1)
 texture = SubResource("GradientTexture2D_50i3q")
 texture_scale = 16.0
+metadata/_edit_lock_ = true
 
 [node name="PointLight2D2" type="PointLight2D" parent="world-fg/CanvasGroup_001 (roof)/Abyss0010RootFloor07" unique_id=90544711]
 position = Vector2(152, 20)
 color = Color(0.6366402, 1, 1, 1)
 texture = SubResource("GradientTexture2D_50i3q")
 texture_scale = 16.0
+metadata/_edit_lock_ = true
 
 [node name="PointLight2D3" type="PointLight2D" parent="world-fg/CanvasGroup_001 (roof)/Abyss0010RootFloor07" unique_id=602241158]
 position = Vector2(-208, 4)
 color = Color(0.6366402, 1, 1, 1)
 texture = SubResource("GradientTexture2D_50i3q")
 texture_scale = 16.0
+metadata/_edit_lock_ = true
 
 [node name="PointLight2D4" type="PointLight2D" parent="world-fg/CanvasGroup_001 (roof)/Abyss0010RootFloor07" unique_id=233314562]
 position = Vector2(-280, 32)
 color = Color(0.6366402, 1, 1, 1)
 texture = SubResource("GradientTexture2D_50i3q")
 texture_scale = 16.0
+metadata/_edit_lock_ = true
 
 [node name="PointLight2D5" type="PointLight2D" parent="world-fg/CanvasGroup_001 (roof)/Abyss0010RootFloor07" unique_id=93706576]
 position = Vector2(-436, 20)
 color = Color(0.6366402, 1, 1, 1)
 texture = SubResource("GradientTexture2D_50i3q")
 texture_scale = 16.0
+metadata/_edit_lock_ = true
 
 [node name="Abyss0010RootFloor08" type="Sprite2D" parent="world-fg/CanvasGroup_001 (roof)" unique_id=1088243655]
 position = Vector2(471, -235)
@@ -694,12 +707,14 @@ position = Vector2(-112, 16)
 color = Color(0.6366402, 1, 1, 1)
 texture = SubResource("GradientTexture2D_50i3q")
 texture_scale = 16.0
+metadata/_edit_lock_ = true
 
 [node name="PointLight2D2" type="PointLight2D" parent="world-fg/CanvasGroup_001 (roof)/Abyss0010RootFloor08" unique_id=593486622]
 position = Vector2(152, 20)
 color = Color(0.6366402, 1, 1, 1)
 texture = SubResource("GradientTexture2D_50i3q")
 texture_scale = 16.0
+metadata/_edit_lock_ = true
 
 [node name="PointLight2D3" type="PointLight2D" parent="world-fg/CanvasGroup_001 (roof)/Abyss0010RootFloor08" unique_id=1162170108]
 position = Vector2(-208, 4)

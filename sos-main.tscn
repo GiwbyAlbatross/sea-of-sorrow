@@ -20,8 +20,14 @@
 [ext_resource type="PackedScene" uid="uid://baryoi4ykabo1" path="res://env-objects/spiky_platform_medium.tscn" id="9_hcpwh"]
 [ext_resource type="PackedScene" uid="uid://bt87ras7ka5c4" path="res://env-objects/pillar.tscn" id="10_41y2s"]
 [ext_resource type="PackedScene" uid="uid://bp8k4vusjf2yv" path="res://env-objects/spiky_platform_very_large.tscn" id="10_gql6r"]
+[ext_resource type="Texture2D" uid="uid://bbkgmuffllvse" path="res://assets/Images/Environment/SeaOfSorrow/_0001_blue_shell1.png" id="10_raxf4"]
+[ext_resource type="Texture2D" uid="uid://bq654ax7kitni" path="res://assets/Images/Environment/SeaOfSorrow/_0002_blue_shell1.png" id="12_fp4lb"]
 [ext_resource type="PackedScene" uid="uid://b7pecs3f3srw7" path="res://env-objects/spiky_platform_small.tscn" id="12_ov71t"]
+[ext_resource type="Texture2D" uid="uid://boyecuffohqtt" path="res://assets/Images/Environment/SeaOfSorrow/_0003_blue_shell1.png" id="13_a35v7"]
+[ext_resource type="Texture2D" uid="uid://6ri8sc8ubvfx" path="res://assets/Images/Environment/SeaOfSorrow/beach_extras_0002_4.png" id="13_fp4lb"]
 [ext_resource type="Texture2D" uid="uid://hdkds8pb1nw7" path="res://assets/Images/corpses_pilgrim_spinner_0004_1_sand.png" id="13_gwfgv"]
+[ext_resource type="Texture2D" uid="uid://balf1knmewyqa" path="res://assets/Images/Environment/SeaOfSorrow/_0004_blue_shell1.png" id="14_45125"]
+[ext_resource type="Texture2D" uid="uid://b8a6q7j7bch7d" path="res://assets/Images/Environment/SeaOfSorrow/_0005_blue_shell1.png" id="15_70t87"]
 [ext_resource type="Texture2D" uid="uid://3i20mv4rtbdw" path="res://assets/Images/Environment/SeaOfSorrow-civilised/copper_grate_with_cloth00216000.png" id="15_c4qmr"]
 [ext_resource type="PackedScene" uid="uid://b6wce8i8rk4fm" path="res://env-objects/innerworks_static_trapdoor_006_2.tscn" id="16_kx5f7"]
 [ext_resource type="PackedScene" uid="uid://2ffpty4qe0h5" path="res://env-objects/water.tscn" id="16_ov71t"]
@@ -220,12 +226,19 @@ position = Vector2(4240, -448)
 scale = Vector2(4, 4)
 texture = ExtResource("7_daevf")
 script = ExtResource("31_irc3a")
-scroll_scale = Vector2(0.98, 0.999)
+scroll_scale = Vector2(0.96, 0.999)
 
 [node name="BonetownBellwayAccess00007" type="Sprite2D" parent="world-bg/world/CanvasGroup_009" unique_id=576791568]
 position = Vector2(4144, -384)
 scale = Vector2(4, 4)
 texture = ExtResource("9_2y8sn")
+script = ExtResource("31_irc3a")
+scroll_scale = Vector2(0.995, 1)
+
+[node name="0001BlueShell1" type="Sprite2D" parent="world-bg/world/CanvasGroup_009" unique_id=1539894639]
+position = Vector2(1728, 304)
+scale = Vector2(2, 2)
+texture = ExtResource("10_raxf4")
 
 [node name="CorpsesPilgrimSand00031" type="Sprite2D" parent="world-bg/world/CanvasGroup_009" unique_id=1388300856]
 position = Vector2(704, 176)
@@ -233,6 +246,33 @@ scale = Vector2(4, 4)
 texture = ExtResource("7_u1e5r")
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.98, 0.999)
+
+[node name="0002BlueShell1" type="Sprite2D" parent="world-bg/world/CanvasGroup_009" unique_id=2038422535]
+position = Vector2(3440, 192)
+scale = Vector2(2, 2)
+texture = ExtResource("12_fp4lb")
+script = ExtResource("31_irc3a")
+scroll_scale = Vector2(0.99, 1)
+
+[node name="BeachExtras00024" type="Sprite2D" parent="world-bg/world/CanvasGroup_009" unique_id=1217634267]
+position = Vector2(4064, 224)
+scale = Vector2(2, 2)
+texture = ExtResource("13_fp4lb")
+script = ExtResource("31_irc3a")
+scroll_scale = Vector2(0.98, 1)
+
+[node name="0004BlueShell1" type="Sprite2D" parent="world-bg/world/CanvasGroup_009/BeachExtras00024" unique_id=2142721369]
+position = Vector2(104, -8)
+texture = ExtResource("14_45125")
+
+[node name="0003BlueShell1" type="Sprite2D" parent="world-bg/world/CanvasGroup_009/BeachExtras00024" unique_id=1589704661]
+position = Vector2(-120, -16)
+texture = ExtResource("13_a35v7")
+
+[node name="0005BlueShell1" type="Sprite2D" parent="world-bg/world/CanvasGroup_009" unique_id=1994115271]
+position = Vector2(4992, 176)
+scale = Vector2(2, 2)
+texture = ExtResource("15_70t87")
 
 [node name="RandomCoralFloor_000" parent="world-bg/world/CanvasGroup_009" unique_id=10157173 instance=ExtResource("4_2s6u0")]
 position = Vector2(368, 336)
@@ -834,6 +874,7 @@ shape = SubResource("RectangleShape2D_e1svn")
 debug_color = Color(0.80714, 0.41414726, 0.012920001, 0.036000002)
 
 [node name="hornet" parent="." unique_id=1111286860 instance=ExtResource("1_fvgh8")]
+unique_name_in_owner = true
 position = Vector2(-595, -31)
 
 [node name="world-fg" type="Node2D" parent="." unique_id=815604182]

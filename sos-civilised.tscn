@@ -533,39 +533,13 @@ texture_scale = 1.3
 
 [node name="CanvasGroup_000" type="CanvasGroup" parent="world-bg/world" unique_id=2069877954]
 
-[node name="CanvasGroup_004" type="CanvasGroup" parent="world-bg/world" unique_id=680212923]
-position = Vector2(1120, 0)
-
-[node name="ColorRect" type="ColorRect" parent="world-bg/world/CanvasGroup_004" unique_id=86939082]
+[node name="ColorRect" type="ColorRect" parent="world-bg/world/CanvasGroup_000" unique_id=86939082]
 show_behind_parent = true
-offset_left = 108.0
+offset_left = 1228.0
 offset_top = 44.0
-offset_right = 211.0
+offset_right = 1331.0
 offset_bottom = 178.0
 color = Color(0, 0, 0, 1)
-
-[node name="0106_bell_tunnel_01_small4" parent="world-bg/world/CanvasGroup_004" unique_id=1116648629 instance=ExtResource("2_uxx65")]
-position = Vector2(206, 126)
-rotation = 1.5707964
-scale = Vector2(0.5, 0.5)
-
-[node name="tablething1" parent="world-bg/world/CanvasGroup_004" unique_id=1564475036 instance=ExtResource("17_xfiyi")]
-position = Vector2(159, 44)
-scale = Vector2(0.25, 0.25)
-
-[node name="0106_bell_tunnel_01_small2" parent="world-bg/world/CanvasGroup_004" unique_id=83660550 instance=ExtResource("2_uxx65")]
-position = Vector2(36, 69)
-scale = Vector2(0.5, 0.5)
-
-[node name="0106_bell_tunnel_01_small3" parent="world-bg/world/CanvasGroup_004" unique_id=1817856916 instance=ExtResource("2_uxx65")]
-position = Vector2(348, 24)
-rotation = 4.712389
-scale = Vector2(0.5, 0.5)
-
-[node name="0106_bell_tunnel_01_small5" parent="world-bg/world/CanvasGroup_004" unique_id=998425574 instance=ExtResource("2_uxx65")]
-position = Vector2(348, 124)
-rotation = 4.712389
-scale = Vector2(0.5, 0.5)
 
 [node name="CanvasGroup_001" type="CanvasGroup" parent="world-bg/world" unique_id=1637597333]
 
@@ -784,10 +758,6 @@ position = Vector2(1270, -248)
 rotation = 3.14159
 scale = Vector2(0.5, 0.5)
 
-[node name="LeftArch001" parent="world-bg/world/CanvasGroup_002 (roof)" unique_id=1150164543 instance=ExtResource("1_nneug")]
-position = Vector2(1414, -153)
-scale = Vector2(-0.5, 0.5)
-
 [node name="fx" type="Node2D" parent="world-bg/world" unique_id=410058563]
 
 [node name="ProjectedWaterCaustics2D_000" parent="world-bg/world/fx" unique_id=1890342693 instance=ExtResource("24_3gdbt")]
@@ -803,17 +773,6 @@ position = Vector2(36.574707, -73.452576)
 rotation = -0.45178884
 scale = Vector2(1.0000001, 1.0000001)
 frame_progress = 0.0
-
-[node name="DockPipe0013Lamp" parent="world-bg/world/fx" unique_id=1841592218 instance=ExtResource("5_7egoj")]
-position = Vector2(1396, 208)
-scale = Vector2(0.25, 0.25)
-scroll_scale = Vector2(0.96, 0.99)
-
-[node name="CorpsePin" type="Sprite2D" parent="world-bg/world/fx/DockPipe0013Lamp" unique_id=1661978326]
-position = Vector2(124, -44)
-rotation = 4.712389
-scale = Vector2(2, 2)
-texture = ExtResource("26_mdi6k")
 
 [node name="dustbg" type="GPUParticles2D" parent="world-bg/world/fx" unique_id=1014913975]
 light_mask = 4
@@ -832,11 +791,10 @@ script = ExtResource("11_vl4pc")
 [node name="entities" type="Node2D" parent="." unique_id=88675439]
 
 [node name="hornet" parent="." unique_id=330847587 instance=ExtResource("1_t3u2x")]
+unique_name_in_owner = true
 position = Vector2(-13, 3)
 
 [node name="world-fg" type="Node2D" parent="." unique_id=1887601285]
-
-[node name="CanvasGroup_000" type="CanvasGroup" parent="world-fg" unique_id=643041717]
 
 [node name="CanvasGroup_001" type="CanvasGroup" parent="world-fg" unique_id=600281394]
 
@@ -894,10 +852,10 @@ scale = Vector2(0.5, 0.5)
 texture = ExtResource("14_ee2ro")
 
 [node name="ColorRect3" type="ColorRect" parent="world-fg/CanvasGroup_001/dustfg" unique_id=1310586628]
-offset_left = 1597.0
+offset_left = 1583.0
 offset_top = -36.0
 offset_right = 2103.0
-offset_bottom = 319.0
+offset_bottom = 375.0
 color = Color(0, 0, 0, 1)
 
 [node name="MusicBoxFlatHallRoof00001" type="Sprite2D" parent="world-fg/CanvasGroup_001" unique_id=387491397]
@@ -940,6 +898,50 @@ scroll_scale = Vector2(1.02, 1.01)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="world-fg/CanvasGroup_001/breakablething" unique_id=2091285816]
 editor_description = "name must not be changed or breakablething.gd breaks."
 shape = SubResource("RectangleShape2D_i1wnd")
+
+[node name="CanvasGroup_000" type="CanvasGroup" parent="world-fg" unique_id=643041717]
+
+[node name="LeftArch001" parent="world-fg/CanvasGroup_000" unique_id=1150164543 instance=ExtResource("1_nneug")]
+position = Vector2(1414, -153)
+rotation = 3.1415925
+scale = Vector2(0.5, -0.5)
+
+[node name="DockPipe0013Lamp" parent="world-fg/CanvasGroup_000" unique_id=1841592218 instance=ExtResource("5_7egoj")]
+position = Vector2(1396, 208)
+scale = Vector2(0.25, 0.25)
+scroll_scale = Vector2(0.96, 0.99)
+
+[node name="CorpsePin" type="Sprite2D" parent="world-fg/CanvasGroup_000/DockPipe0013Lamp" unique_id=1661978326]
+position = Vector2(124, -44)
+rotation = 4.712389
+scale = Vector2(2, 2)
+texture = ExtResource("26_mdi6k")
+
+[node name="CanvasGroup_005" type="CanvasGroup" parent="world-fg" unique_id=680212923]
+position = Vector2(1120, 0)
+
+[node name="0106_bell_tunnel_01_small4" parent="world-fg/CanvasGroup_005" unique_id=1116648629 instance=ExtResource("2_uxx65")]
+position = Vector2(206, 126)
+rotation = 1.5707964
+scale = Vector2(0.5, 0.5)
+
+[node name="tablething1" parent="world-fg/CanvasGroup_005" unique_id=1564475036 instance=ExtResource("17_xfiyi")]
+position = Vector2(159, 44)
+scale = Vector2(0.25, 0.25)
+
+[node name="0106_bell_tunnel_01_small2" parent="world-fg/CanvasGroup_005" unique_id=83660550 instance=ExtResource("2_uxx65")]
+position = Vector2(36, 69)
+scale = Vector2(0.5, 0.5)
+
+[node name="0106_bell_tunnel_01_small3" parent="world-fg/CanvasGroup_005" unique_id=1817856916 instance=ExtResource("2_uxx65")]
+position = Vector2(348, 24)
+rotation = 4.712389
+scale = Vector2(0.5, 0.5)
+
+[node name="0106_bell_tunnel_01_small5" parent="world-fg/CanvasGroup_005" unique_id=998425574 instance=ExtResource("2_uxx65")]
+position = Vector2(348, 124)
+rotation = 4.712389
+scale = Vector2(0.5, 0.5)
 
 [node name="CanvasGroup_002 (floors)" type="CanvasGroup" parent="world-fg" unique_id=2106710783]
 
@@ -1194,6 +1196,7 @@ script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(1.1, 1.1)
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=24799644]
+visible = false
 color = Color(0.54, 0.54, 0.54, 1)
 script = ExtResource("1_a01c4")
 ingame_visible = true

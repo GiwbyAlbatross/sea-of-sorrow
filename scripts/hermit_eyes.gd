@@ -7,6 +7,7 @@ var light_target := 0.0
 func _ready() -> void:
 	get_parent().body_entered.connect(_open_eyes)
 	get_parent().body_exited.connect(_close_eyes)
+	_close_eyes()
 
 func _open_eyes(_body: Node2D = null):
 	light_target = light_brightness

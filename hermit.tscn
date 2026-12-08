@@ -10,6 +10,7 @@
 [ext_resource type="Script" uid="uid://cy25gp50h3062" path="res://scripts/hermit_eyes.gd" id="6_xjncg"]
 [ext_resource type="Texture2D" uid="uid://dm0jp5vp4af8w" path="res://assets/Images/fx/hermit_npc_eyes/closed_zoomed.png" id="7_4hsgd"]
 [ext_resource type="FontFile" uid="uid://ba5jlr30njkft" path="res://assets/TrajanPro.ttf" id="10_xjncg"]
+[ext_resource type="Script" uid="uid://ceg7bc17fbjj0" path="res://scripts/visible_setter_onload.gd" id="11_loyyl"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_1g8x8"]
 blend_mode = 1
@@ -159,3 +160,4 @@ grow_horizontal = 2
 theme_override_fonts/font = ExtResource("10_xjncg")
 theme_override_font_sizes/font_size = 32
 text = "SPEAK"
+script = ExtResource("11_loyyl")

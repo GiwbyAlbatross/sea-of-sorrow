@@ -23,8 +23,10 @@ func _on_dmg(amt: float):
 	hp -= amt
 	anim.self_modulate *= 100.1
 	if hp <= 0.0:
-		$GPUParticles2D.emitting = true
-		$GPUParticles2D.reparent(get_parent())
+		var particles: GPUParticles2D = $GPUParticles2D
+		if particles != null: # there's one conchfly without particles somehow somewhere and idk which so this is my janky solution
+			particles.emitting = true
+			particles.reparent(get_parent())
 		queue_free()
 
 func _process(delta: float):

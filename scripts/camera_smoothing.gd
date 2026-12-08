@@ -12,6 +12,8 @@ func add_shaking(amount: float) -> void:
 
 func _ready() -> void:
 	lastpos = global_position
+	if GameplayGlobals.hornet_should_move:
+		lastpos = GameplayGlobals.hornet_should_move_to
 	has_velocity = 'velocity' in get_parent()
 
 func get_smoothing() -> float:

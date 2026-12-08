@@ -61,6 +61,7 @@ func _ready():
 	GameplayGlobals.hornet_pos = global_position
 	GameplayGlobals.hornet = self
 	dmg_cooldown += 0.5
+	GameplayGlobals.run_on_next_load.emit(self)
 
 func _on_dmg(amt: float):
 	if anim.animation == &'CREN': # ie is binding
@@ -376,6 +377,7 @@ func _combat(delta: float) -> void:
 
 func _interact(delta: float) -> void:
 	if Input.is_action_just_pressed("interact"):
+		velocity *= 0.0
 		if dialogue != null:
 			dialogue_node.get_node('Label').dialogue = dialogue
 			dialogue.is_visible = true

@@ -9,6 +9,8 @@ var camera_pos: Vector2
 var hornet_should_move := false
 var hornet_should_move_to: Vector2
 
+signal run_on_next_load(hornet: Hornet)
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
