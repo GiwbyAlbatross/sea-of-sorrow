@@ -5,10 +5,12 @@ resource_name = "Reverb"
 room_size = 0.69
 damping = 0.73
 hipass = 0.05
-wet = 0.08
+wet = 0.13
 
 [sub_resource type="AudioEffectReverb" id="AudioEffectReverb_g28q7"]
 resource_name = "Reverb"
+room_size = 0.52
+wet = 0.07
 
 [resource]
 bus/0/volume_db = -0.130497

@@ -20,6 +20,10 @@
 [ext_resource type="Texture2D" uid="uid://6a65ot40bbgv" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/abyss_0007_blue_root_07.png" id="11_2v4i5"]
 [ext_resource type="Texture2D" uid="uid://cb4xukxjhbfdj" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/abyss_0006_blue_root_06.png" id="12_mhwrw"]
 [ext_resource type="Texture2D" uid="uid://dkgxur63pi2tc" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/cocoon_base_01.png" id="16_gh5t1"]
+[ext_resource type="Texture2D" uid="uid://cgakli8v3ud61" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/fung_new_0138_Layer-231.png" id="18_goo6m"]
+[ext_resource type="Texture2D" uid="uid://c23050ts5ggya" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/fung_new_0144_Layer-224.png" id="21_7wt4p"]
+[ext_resource type="AudioStream" uid="uid://b0wxjlju671sm" path="res://assets/Sounds/music/Ways.wav" id="21_px1sb"]
+[ext_resource type="PackedScene" uid="uid://chywu1psj7shh" path="res://scene_changer.tscn" id="23_et63q"]
 
 [sub_resource type="Gradient" id="Gradient_nl4ik"]
 interpolation_mode = 2
@@ -33,7 +37,7 @@ fill_from = Vector2(0.5, 0.5)
 fill_to = Vector2(0.5, 0)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qmoqr"]
-size = Vector2(300, 100)
+size = Vector2(208, 50)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wpcap"]
 size = Vector2(986, 9)
@@ -89,6 +93,9 @@ gradient = SubResource("Gradient_50i3q")
 fill = 1
 fill_from = Vector2(0.5, 0.5)
 fill_to = Vector2(0.5, 0)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7wt4p"]
+size = Vector2(22, 222)
 
 [node name="Node2D" type="Node2D" unique_id=939916611]
 
@@ -196,6 +203,7 @@ collision_mask = 2
 monitorable = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/CanvasGroup_002/VoidTendrilsSprite2D/Area2D" unique_id=591761485]
+position = Vector2(0, -25)
 shape = SubResource("RectangleShape2D_qmoqr")
 debug_color = Color(0.83, 0.415, 0, 0.18039216)
 
@@ -418,6 +426,10 @@ texture = ExtResource("11_2v4i5")
 script = ExtResource("2_sqojt")
 scroll_scale = Vector2(1.1, 1.01)
 
+[node name="FungNew0138Layer231" type="Sprite2D" parent="world-fg/CanvasGroup_002" unique_id=563408947]
+position = Vector2(-20, -166)
+texture = ExtResource("18_goo6m")
+
 [node name="StaticBody2D" type="StaticBody2D" parent="world-fg/CanvasGroup_002" unique_id=1714678817]
 editor_description = "HORNET ONLY"
 position = Vector2(273, -4)
@@ -450,6 +462,13 @@ offset_bottom = -8.0
 color = Color(0, 0, 0, 1)
 script = ExtResource("9_nl4ik")
 ingame_visible = true
+
+[node name="FungNew0144Layer224" type="Sprite2D" parent="world-fg/CanvasGroup_002" unique_id=1508406811]
+position = Vector2(209, -114)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("21_7wt4p")
+script = ExtResource("2_sqojt")
+scroll_scale = Vector2(1.1, 1.01)
 
 [node name="CanvasGroup_001 (roof)" type="CanvasGroup" parent="world-fg" unique_id=567675258]
 
@@ -823,3 +842,20 @@ visible = false
 color = Color(0.27, 0.24606001, 0.2187, 1)
 script = ExtResource("9_nl4ik")
 ingame_visible = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=330926675]
+stream = ExtResource("21_px1sb")
+autoplay = true
+bus = &"music"
+
+[node name="SceneChanger" parent="." unique_id=1213911612 instance=ExtResource("23_et63q")]
+position = Vector2(-19, -78)
+target_scene = "uid://bur8plglm10p1"
+target_position = Vector2(788, -38.8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SceneChanger" unique_id=1275553465]
+position = Vector2(16, -45)
+shape = SubResource("RectangleShape2D_7wt4p")
+debug_color = Color(0, 0.5631903, 0.87589866, 0.41960785)
+
+[editable path="hornet"]

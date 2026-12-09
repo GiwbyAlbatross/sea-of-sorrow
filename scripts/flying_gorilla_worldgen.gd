@@ -35,12 +35,16 @@ func _generate_terrain(amount := 16) -> void:
 		node.position = Vector2(x*tilesep, i*tilesep+upto*tilesep)
 		add_child(node)
 	if rng.randf() < %hornet.position.y / (400000):
+	#if true: # testing only
 		# spawn a/the abyss creature
-		var ax := rng.randf_range(-10.0, 10.0)
+		var ax := clampf(pow(rng.randf_range(-7.8, 7.8), 3.0), -10.0, 10.0)
+		#var ax := rng.randf_range(-10.0, 10.0)
 		var node = Sprite2D.new()
-		node.position.x = x*100.0
+		node.position.x = ax*100.0
 		node.position.y = rng.randf_range((upto+5)*tilesep, (upto+amount-1)*tilesep)
-		node.flip_h = x < 0
+		node.flip_h = ax < 0
+		node.z_as_relative = false
+		node.z_index = -200
 		node.texture = preload("uid://cw8qdgjp6nbln")
 		get_node("../bg").add_child(node)
 	upto += amount

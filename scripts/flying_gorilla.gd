@@ -11,6 +11,6 @@ func _physics_process(_delta: float) -> void:
 	var direction := Input.get_axis("ui_left", "ui_right")
 	position.x = direction * 100.0
 
-	velocity.y = DOWN_SPEED + log(max(1, position.y))*10.0
+	velocity.y = DOWN_SPEED + log(max(1, position.y))*20.2
 
 	move_and_slide()

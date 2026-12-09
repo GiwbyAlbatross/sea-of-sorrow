@@ -58,6 +58,7 @@
 [ext_resource type="PackedScene" uid="uid://ddloc8bpij4e2" path="res://env-objects/thin_pillar.tscn" id="50_vv233"]
 [ext_resource type="PackedScene" uid="uid://2ffpty4qe0h5" path="res://env-objects/water.tscn" id="54_fkygr"]
 [ext_resource type="PackedScene" uid="uid://db6urt6mqv8sf" path="res://env-objects/water_sparkle.tscn" id="57_6472a"]
+[ext_resource type="AudioStream" uid="uid://bdvtly5rsc6si" path="res://assets/Sounds/music/H129-25 ward.wav" id="59_fwyx5"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_3vokg"]
 animations = [{
@@ -1240,3 +1241,8 @@ offset_top = 0.0
 offset_right = 164.0
 offset_bottom = 283.0
 color = Color(0.13333334, 0.4745098, 0.5411765, 1)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=825973010]
+stream = ExtResource("59_fwyx5")
+autoplay = true
+bus = &"music"

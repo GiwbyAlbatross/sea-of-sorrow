@@ -32,14 +32,18 @@
 [ext_resource type="PackedScene" uid="uid://b6wce8i8rk4fm" path="res://env-objects/innerworks_static_trapdoor_006_2.tscn" id="16_kx5f7"]
 [ext_resource type="PackedScene" uid="uid://2ffpty4qe0h5" path="res://env-objects/water.tscn" id="16_ov71t"]
 [ext_resource type="PackedScene" uid="uid://cwhmpbudnrnp4" path="res://conchfly.tscn" id="16_pkhyt"]
+[ext_resource type="Texture2D" uid="uid://l4uhhwxjtflv" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/abyss_0011_root_floor_01_overhang.png" id="18_70t87"]
 [ext_resource type="Texture2D" uid="uid://bhm3gm5yq4nbi" path="res://assets/Images/Environment/SeaOfSorrow-civilised/dock_pipe__0013_lamp.png" id="18_jtejf"]
 [ext_resource type="PackedScene" uid="uid://duotlclhiymc2" path="res://env-objects/dock_pipe_0013_lamp.tscn" id="18_smfks"]
 [ext_resource type="PackedScene" uid="uid://d4fgxrss7uj80" path="res://env-objects/copperthing.tscn" id="18_yw1gw"]
 [ext_resource type="PackedScene" uid="uid://dc318a5utbwdo" path="res://env-objects/rainywatertop.tscn" id="19_0sl8b"]
 [ext_resource type="PackedScene" uid="uid://clvkwmein1ern" path="res://silkfly.tscn" id="19_3y4v7"]
+[ext_resource type="Script" uid="uid://cfy1glx4o1lfw" path="res://scripts/scenechanger.gd" id="19_5ga27"]
 [ext_resource type="Texture2D" uid="uid://bd0kiqnt1gwem" path="res://assets/Images/Environment/SeaOfSorrow/Coral_Stone_0003_pillar_cut.png" id="19_hcf2l"]
 [ext_resource type="Texture2D" uid="uid://befji8ehn8k" path="res://assets/Images/grimm_fader.png" id="20_3y4v7"]
+[ext_resource type="Texture2D" uid="uid://ddseywcbppm30" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/fung_new_0139_Layer-230_broken.png" id="20_4oxxv"]
 [ext_resource type="PackedScene" uid="uid://bdcnr6hjo6ebk" path="res://env-objects/waterfall.tscn" id="20_hcf2l"]
+[ext_resource type="FontFile" uid="uid://ba5jlr30njkft" path="res://assets/TrajanPro.ttf" id="21_cokvn"]
 [ext_resource type="PackedScene" uid="uid://bs8bvh7qxusu3" path="res://env-objects/grand_gallery_0007_1_bath_plat.tscn" id="23_6ftr7"]
 [ext_resource type="PackedScene" uid="uid://dpie12xredaa" path="res://env-objects/inverse_music_box_reward_pillar_0008.tscn" id="24_rawts"]
 [ext_resource type="PackedScene" uid="uid://r6mcw24owmc" path="res://env-objects/civilised-floor.tscn" id="25_dcfg1"]
@@ -62,6 +66,8 @@
 [ext_resource type="Texture2D" uid="uid://dmo1tpc1wwqvt" path="res://assets/Images/Environment/SeaOfSorrow-lifeblood/Weavenest_Murglin_Vine.png" id="46_e1svn"]
 [ext_resource type="Texture2D" uid="uid://bfi0rsjpvedh8" path="res://assets/Images/Environment/SeaOfSorrow-civilised/dock_arch_small_strut_ironwork0000_1_half_thin.png" id="47_2y8bi"]
 [ext_resource type="Texture2D" uid="uid://bjq1om5fttfeu" path="res://assets/Images/corpses/corpses_pilgrim_sand_0002_1.png" id="50_eqf0u"]
+[ext_resource type="AudioStream" uid="uid://bx4swlgj5kbu6" path="res://assets/Sounds/atmos/atmos_coral_gorge.wav" id="63_45125"]
+[ext_resource type="AudioStream" uid="uid://dln3hiv21s2lb" path="res://assets/Sounds/music/Coral Ruins Sub.wav" id="64_70t87"]
 
 [sub_resource type="Gradient" id="Gradient_kfpsi"]
 offsets = PackedFloat32Array(0, 0.145455, 1)
@@ -77,6 +83,9 @@ shader_parameter/alpha_factor = 0.83
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dnxlx"]
 size = Vector2(2, 78)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i6k0q"]
+size = Vector2(300, 493)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hcpwh"]
 size = Vector2(200, 580)
@@ -214,303 +223,347 @@ shape = SubResource("RectangleShape2D_dnxlx")
 position = Vector2(-3340, -1116)
 rotation = 1.5708
 
-[node name="world" type="Node2D" parent="world-bg" unique_id=1779375903]
+[node name="world-fg" type="Node2D" parent="world-bg" unique_id=1779375903]
 position = Vector2(-2648, -1112)
 scale = Vector2(0.25, 0.25)
 
-[node name="CanvasGroup_009" type="CanvasGroup" parent="world-bg/world" unique_id=1611827409]
+[node name="CanvasGroup_009" type="CanvasGroup" parent="world-bg/world-fg" unique_id=1611827409]
 position = Vector2(17616, 4448)
 
-[node name="BonetownBellwayAccess00061" type="Sprite2D" parent="world-bg/world/CanvasGroup_009" unique_id=59622426]
+[node name="BonetownBellwayAccess00061" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_009" unique_id=59622426]
 position = Vector2(4240, -448)
 scale = Vector2(4, 4)
 texture = ExtResource("7_daevf")
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.96, 0.999)
 
-[node name="BonetownBellwayAccess00007" type="Sprite2D" parent="world-bg/world/CanvasGroup_009" unique_id=576791568]
+[node name="BonetownBellwayAccess00007" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_009" unique_id=576791568]
 position = Vector2(4144, -384)
 scale = Vector2(4, 4)
 texture = ExtResource("9_2y8sn")
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.995, 1)
 
-[node name="0001BlueShell1" type="Sprite2D" parent="world-bg/world/CanvasGroup_009" unique_id=1539894639]
+[node name="0001BlueShell1" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_009" unique_id=1539894639]
 position = Vector2(1728, 304)
 scale = Vector2(2, 2)
 texture = ExtResource("10_raxf4")
 
-[node name="CorpsesPilgrimSand00031" type="Sprite2D" parent="world-bg/world/CanvasGroup_009" unique_id=1388300856]
+[node name="CorpsesPilgrimSand00031" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_009" unique_id=1388300856]
 position = Vector2(704, 176)
 scale = Vector2(4, 4)
 texture = ExtResource("7_u1e5r")
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.98, 0.999)
 
-[node name="0002BlueShell1" type="Sprite2D" parent="world-bg/world/CanvasGroup_009" unique_id=2038422535]
+[node name="0002BlueShell1" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_009" unique_id=2038422535]
 position = Vector2(3440, 192)
 scale = Vector2(2, 2)
 texture = ExtResource("12_fp4lb")
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.99, 1)
 
-[node name="BeachExtras00024" type="Sprite2D" parent="world-bg/world/CanvasGroup_009" unique_id=1217634267]
+[node name="BeachExtras00024" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_009" unique_id=1217634267]
 position = Vector2(4064, 224)
 scale = Vector2(2, 2)
 texture = ExtResource("13_fp4lb")
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.98, 1)
 
-[node name="0004BlueShell1" type="Sprite2D" parent="world-bg/world/CanvasGroup_009/BeachExtras00024" unique_id=2142721369]
+[node name="0004BlueShell1" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_009/BeachExtras00024" unique_id=2142721369]
 position = Vector2(104, -8)
 texture = ExtResource("14_45125")
 
-[node name="0003BlueShell1" type="Sprite2D" parent="world-bg/world/CanvasGroup_009/BeachExtras00024" unique_id=1589704661]
+[node name="0003BlueShell1" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_009/BeachExtras00024" unique_id=1589704661]
 position = Vector2(-120, -16)
 texture = ExtResource("13_a35v7")
 
-[node name="0005BlueShell1" type="Sprite2D" parent="world-bg/world/CanvasGroup_009" unique_id=1994115271]
+[node name="0005BlueShell1" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_009" unique_id=1994115271]
 position = Vector2(4992, 176)
 scale = Vector2(2, 2)
 texture = ExtResource("15_70t87")
 
-[node name="RandomCoralFloor_000" parent="world-bg/world/CanvasGroup_009" unique_id=10157173 instance=ExtResource("4_2s6u0")]
+[node name="RandomCoralFloor_000" parent="world-bg/world-fg/CanvasGroup_009" unique_id=10157173 instance=ExtResource("4_2s6u0")]
 position = Vector2(368, 336)
 scale = Vector2(4, 4)
 
-[node name="RandomCoralFloor_001" parent="world-bg/world/CanvasGroup_009" unique_id=1940969190 instance=ExtResource("4_2s6u0")]
+[node name="RandomCoralFloor_001" parent="world-bg/world-fg/CanvasGroup_009" unique_id=1940969190 instance=ExtResource("4_2s6u0")]
 position = Vector2(1248, 336)
 scale = Vector2(4, 4)
 
-[node name="RandomCoralFloor_002" parent="world-bg/world/CanvasGroup_009" unique_id=1562946048 instance=ExtResource("4_2s6u0")]
+[node name="RandomCoralFloor_002" parent="world-bg/world-fg/CanvasGroup_009" unique_id=1562946048 instance=ExtResource("4_2s6u0")]
 position = Vector2(2112, 336)
 scale = Vector2(4, 4)
 
-[node name="RandomCoralFloor_003" parent="world-bg/world/CanvasGroup_009" unique_id=1816024547 instance=ExtResource("4_2s6u0")]
+[node name="RandomCoralFloor_003" parent="world-bg/world-fg/CanvasGroup_009" unique_id=1816024547 instance=ExtResource("4_2s6u0")]
 position = Vector2(2960, 336)
 scale = Vector2(4, 4)
 
-[node name="RandomCoralFloor_004" parent="world-bg/world/CanvasGroup_009" unique_id=606633519 instance=ExtResource("4_2s6u0")]
+[node name="RandomCoralFloor_004" parent="world-bg/world-fg/CanvasGroup_009" unique_id=606633519 instance=ExtResource("4_2s6u0")]
 position = Vector2(3840, 336)
 scale = Vector2(4, 4)
 
-[node name="RandomCoralFloor_005" parent="world-bg/world/CanvasGroup_009" unique_id=382156176 instance=ExtResource("4_2s6u0")]
+[node name="RandomCoralFloor_005" parent="world-bg/world-fg/CanvasGroup_009" unique_id=382156176 instance=ExtResource("4_2s6u0")]
 position = Vector2(4512, 336)
 scale = Vector2(4, 4)
 
-[node name="RandomCoralFloor_006" parent="world-bg/world/CanvasGroup_009" unique_id=21211113 instance=ExtResource("4_2s6u0")]
+[node name="RandomCoralFloor_006" parent="world-bg/world-fg/CanvasGroup_009" unique_id=21211113 instance=ExtResource("4_2s6u0")]
 position = Vector2(5344, 336)
 scale = Vector2(4, 4)
 
-[node name="RandomCoralFloor_007" parent="world-bg/world/CanvasGroup_009" unique_id=588217161 instance=ExtResource("4_2s6u0")]
+[node name="RandomCoralFloor_007" parent="world-bg/world-fg/CanvasGroup_009" unique_id=588217161 instance=ExtResource("4_2s6u0")]
 position = Vector2(5344, 336)
 scale = Vector2(4, 4)
 
-[node name="CanvasGroup_001" type="CanvasGroup" parent="world-bg/world" unique_id=1153255027]
+[node name="StaticBody2D" type="StaticBody2D" parent="world-bg/world-fg/CanvasGroup_009" unique_id=1135162795]
+position = Vector2(5824, 176)
+scale = Vector2(2, 2)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="world-bg/world-fg/CanvasGroup_009/StaticBody2D" unique_id=1456243817]
+polygon = PackedVector2Array(-208, -96, 208, -96, 216, 152, 160, 152, 32, 48, -48, -24, -192, -24)
+
+[node name="Abyss0011RootFloor01Overhang" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_009/StaticBody2D" unique_id=797150198]
+texture = ExtResource("18_70t87")
+
+[node name="SceneChanger" type="Area2D" parent="world-bg/world-fg/CanvasGroup_009" unique_id=112761504]
+position = Vector2(6144, -512)
+scale = Vector2(2, 2)
+collision_mask = 2
+script = ExtResource("19_5ga27")
+target_scene = "res://sos_world/lifechud_weavenest_murglin.tscn"
+target_position = Vector2(58, -46.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world-fg/CanvasGroup_009/SceneChanger" unique_id=1299686889]
+position = Vector2(0, -14.5)
+shape = SubResource("RectangleShape2D_i6k0q")
+
+[node name="Sprite2D" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_009/SceneChanger" unique_id=931652799]
+position = Vector2(8, -88)
+scale = Vector2(2, 2)
+texture = ExtResource("20_4oxxv")
+
+[node name="Label" type="Node2D" parent="world-bg/world-fg/CanvasGroup_009/SceneChanger" unique_id=12354199]
+visible = false
+
+[node name="Label" type="Label" parent="world-bg/world-fg/CanvasGroup_009/SceneChanger/Label" unique_id=853517575]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -48.0
+offset_top = -200.0
+offset_right = 48.0
+offset_bottom = -164.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("21_cokvn")
+theme_override_font_sizes/font_size = 36
+text = "ENTER"
+horizontal_alignment = 1
+
+[node name="CanvasGroup_001" type="CanvasGroup" parent="world-bg/world-fg" unique_id=1153255027]
 position = Vector2(0, -256)
 
-[node name="DamagingArea2D" parent="world-bg/world/CanvasGroup_001" unique_id=1657188943 instance=ExtResource("4_41y2s")]
+[node name="DamagingArea2D" parent="world-bg/world-fg/CanvasGroup_001" unique_id=1657188943 instance=ExtResource("4_41y2s")]
 position = Vector2(-1120, -2336)
 rotation = -3.14159
 scale = Vector2(4, 4)
 
-[node name="PinkCoralFloor" parent="world-bg/world/CanvasGroup_001" unique_id=85612695 instance=ExtResource("8_0rkmu")]
+[node name="PinkCoralFloor" parent="world-bg/world-fg/CanvasGroup_001" unique_id=85612695 instance=ExtResource("8_0rkmu")]
 position = Vector2(-1952, -2080)
 rotation = 1.5708
 scale = Vector2(4, 4)
 
-[node name="DamagingArea2D2" parent="world-bg/world/CanvasGroup_001" unique_id=2051922748 instance=ExtResource("4_41y2s")]
+[node name="DamagingArea2D2" parent="world-bg/world-fg/CanvasGroup_001" unique_id=2051922748 instance=ExtResource("4_41y2s")]
 position = Vector2(-2176, -1440)
 rotation = -1.5708
 scale = Vector2(4, 4)
 
-[node name="DamagingArea2D4" parent="world-bg/world/CanvasGroup_001" unique_id=631088314 instance=ExtResource("4_41y2s")]
+[node name="DamagingArea2D4" parent="world-bg/world-fg/CanvasGroup_001" unique_id=631088314 instance=ExtResource("4_41y2s")]
 position = Vector2(-2160, -992)
 rotation = -1.5708
 scale = Vector2(4, 4)
 
-[node name="DamagingArea2D3" parent="world-bg/world/CanvasGroup_001" unique_id=1184690935 instance=ExtResource("4_41y2s")]
+[node name="DamagingArea2D3" parent="world-bg/world-fg/CanvasGroup_001" unique_id=1184690935 instance=ExtResource("4_41y2s")]
 position = Vector2(-2160, -1888)
 rotation = -1.5708
 scale = Vector2(4, 4)
 
-[node name="RespawnPointSetter2D" parent="world-bg/world/CanvasGroup_001" unique_id=1848645539 instance=ExtResource("3_lirim")]
+[node name="RespawnPointSetter2D" parent="world-bg/world-fg/CanvasGroup_001" unique_id=1848645539 instance=ExtResource("3_lirim")]
 position = Vector2(-1504, -2912)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/CanvasGroup_001/RespawnPointSetter2D" unique_id=808976160]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world-fg/CanvasGroup_001/RespawnPointSetter2D" unique_id=808976160]
 shape = SubResource("RectangleShape2D_hcpwh")
 
-[node name="RandomCoral2D" parent="world-bg/world/CanvasGroup_001" unique_id=1087404466 instance=ExtResource("8_dnxlx")]
+[node name="RandomCoral2D" parent="world-bg/world-fg/CanvasGroup_001" unique_id=1087404466 instance=ExtResource("8_dnxlx")]
 position = Vector2(-1776, -2512)
 scale = Vector2(2, 2)
 
-[node name="RandomCoral2D2" parent="world-bg/world/CanvasGroup_001" unique_id=1246054265 instance=ExtResource("8_dnxlx")]
+[node name="RandomCoral2D2" parent="world-bg/world-fg/CanvasGroup_001" unique_id=1246054265 instance=ExtResource("8_dnxlx")]
 position = Vector2(-1216, -2512)
 scale = Vector2(2, 2)
 
-[node name="PinkCoralFloor3" parent="world-bg/world/CanvasGroup_001" unique_id=1417495931 instance=ExtResource("8_0rkmu")]
+[node name="PinkCoralFloor3" parent="world-bg/world-fg/CanvasGroup_001" unique_id=1417495931 instance=ExtResource("8_0rkmu")]
 position = Vector2(-1936, -800)
 rotation = 1.5708
 scale = Vector2(4, 4)
 
-[node name="PinkCoralFloor2" parent="world-bg/world/CanvasGroup_001" unique_id=933554330 instance=ExtResource("8_0rkmu")]
+[node name="PinkCoralFloor2" parent="world-bg/world-fg/CanvasGroup_001" unique_id=933554330 instance=ExtResource("8_0rkmu")]
 position = Vector2(-1936, -1360)
 rotation = 1.5708
 scale = Vector2(4, 4)
 
-[node name="pillar" parent="world-bg/world/CanvasGroup_001" unique_id=338904118 instance=ExtResource("10_41y2s")]
+[node name="pillar" parent="world-bg/world-fg/CanvasGroup_001" unique_id=338904118 instance=ExtResource("10_41y2s")]
 position = Vector2(17520, 5072)
 
-[node name="CanvasGroup_002" type="CanvasGroup" parent="world-bg/world" unique_id=1238959260]
+[node name="CanvasGroup_002" type="CanvasGroup" parent="world-bg/world-fg" unique_id=1238959260]
 
-[node name="RandomCoralFloor_001" parent="world-bg/world/CanvasGroup_002" unique_id=1120186423 instance=ExtResource("4_2s6u0")]
+[node name="RandomCoralFloor_001" parent="world-bg/world-fg/CanvasGroup_002" unique_id=1120186423 instance=ExtResource("4_2s6u0")]
 position = Vector2(-832, 704)
 scale = Vector2(4, 4)
 
-[node name="RandomCoralFloor_002" parent="world-bg/world/CanvasGroup_002" unique_id=1209252041 instance=ExtResource("4_2s6u0")]
+[node name="RandomCoralFloor_002" parent="world-bg/world-fg/CanvasGroup_002" unique_id=1209252041 instance=ExtResource("4_2s6u0")]
 position = Vector2(-2592, 704)
 scale = Vector2(4, 4)
 
-[node name="pillar" parent="world-bg/world/CanvasGroup_002" unique_id=685262677 instance=ExtResource("10_41y2s")]
+[node name="pillar" parent="world-bg/world-fg/CanvasGroup_002" unique_id=685262677 instance=ExtResource("10_41y2s")]
 position = Vector2(0, 1904)
 scale = Vector2(4, 4)
 
-[node name="thin-pillar_001" parent="world-bg/world/CanvasGroup_002" unique_id=453694946 instance=ExtResource("7_dnxlx")]
+[node name="thin-pillar_001" parent="world-bg/world-fg/CanvasGroup_002" unique_id=453694946 instance=ExtResource("7_dnxlx")]
 position = Vector2(-2928, -272)
 
-[node name="thin-pillar_003" parent="world-bg/world/CanvasGroup_002" unique_id=1531242198 instance=ExtResource("7_dnxlx")]
+[node name="thin-pillar_003" parent="world-bg/world-fg/CanvasGroup_002" unique_id=1531242198 instance=ExtResource("7_dnxlx")]
 position = Vector2(-2928, -896)
 
-[node name="thin-pillar_004" parent="world-bg/world/CanvasGroup_002" unique_id=1207964693 instance=ExtResource("7_dnxlx")]
+[node name="thin-pillar_004" parent="world-bg/world-fg/CanvasGroup_002" unique_id=1207964693 instance=ExtResource("7_dnxlx")]
 position = Vector2(-2928, -1504)
 
-[node name="thin-pillar_005" parent="world-bg/world/CanvasGroup_002" unique_id=1875538628 instance=ExtResource("7_dnxlx")]
+[node name="thin-pillar_005" parent="world-bg/world-fg/CanvasGroup_002" unique_id=1875538628 instance=ExtResource("7_dnxlx")]
 position = Vector2(-2928, -2096)
 
-[node name="thin-pillar_006" parent="world-bg/world/CanvasGroup_002" unique_id=1241780469 instance=ExtResource("7_dnxlx")]
+[node name="thin-pillar_006" parent="world-bg/world-fg/CanvasGroup_002" unique_id=1241780469 instance=ExtResource("7_dnxlx")]
 position = Vector2(-2928, -2672)
 
-[node name="thin-pillar_007" parent="world-bg/world/CanvasGroup_002" unique_id=1556486739 instance=ExtResource("7_dnxlx")]
+[node name="thin-pillar_007" parent="world-bg/world-fg/CanvasGroup_002" unique_id=1556486739 instance=ExtResource("7_dnxlx")]
 position = Vector2(-2928, -3216)
 
-[node name="thin-pillar_002" parent="world-bg/world/CanvasGroup_002" unique_id=847299940 instance=ExtResource("7_dnxlx")]
+[node name="thin-pillar_002" parent="world-bg/world-fg/CanvasGroup_002" unique_id=847299940 instance=ExtResource("7_dnxlx")]
 position = Vector2(-2928, 336)
 
-[node name="CanvasGroup_000" type="CanvasGroup" parent="world-bg/world" unique_id=1212282628]
+[node name="CanvasGroup_000" type="CanvasGroup" parent="world-bg/world-fg" unique_id=1212282628]
 
-[node name="CanvasGroup_006" type="CanvasGroup" parent="world-bg/world" unique_id=1470811260]
+[node name="CanvasGroup_006" type="CanvasGroup" parent="world-bg/world-fg" unique_id=1470811260]
 
-[node name="CanvasGroup_004" type="CanvasGroup" parent="world-bg/world" unique_id=980646455]
+[node name="CanvasGroup_004" type="CanvasGroup" parent="world-bg/world-fg" unique_id=980646455]
 scale = Vector2(3, 3)
 
-[node name="SpikyPlatformMedium" parent="world-bg/world/CanvasGroup_004" unique_id=1277982907 instance=ExtResource("9_hcpwh")]
+[node name="SpikyPlatformMedium" parent="world-bg/world-fg/CanvasGroup_004" unique_id=1277982907 instance=ExtResource("9_hcpwh")]
 position = Vector2(3098.67, -1856)
 
-[node name="SpikyPlatformVeryLarge" parent="world-bg/world/CanvasGroup_004" unique_id=1510974290 instance=ExtResource("10_gql6r")]
+[node name="SpikyPlatformVeryLarge" parent="world-bg/world-fg/CanvasGroup_004" unique_id=1510974290 instance=ExtResource("10_gql6r")]
 position = Vector2(2730.67, -1717.33)
 
-[node name="RespawnPointSetter2D3" parent="world-bg/world/CanvasGroup_004" unique_id=1651943384 instance=ExtResource("3_lirim")]
+[node name="RespawnPointSetter2D3" parent="world-bg/world-fg/CanvasGroup_004" unique_id=1651943384 instance=ExtResource("3_lirim")]
 position = Vector2(2709.33, -2010.67)
 scale = Vector2(5.33333, 5.33333)
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/CanvasGroup_004/RespawnPointSetter2D3" unique_id=234149217]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world-fg/CanvasGroup_004/RespawnPointSetter2D3" unique_id=234149217]
 shape = SubResource("RectangleShape2D_dnxlx")
 
-[node name="SpikyPlatformSmall" parent="world-bg/world/CanvasGroup_004" unique_id=1016892796 instance=ExtResource("12_ov71t")]
+[node name="SpikyPlatformSmall" parent="world-bg/world-fg/CanvasGroup_004" unique_id=1016892796 instance=ExtResource("12_ov71t")]
 position = Vector2(3040, -1626.67)
 rotation = -3.14159
 
-[node name="CanvasGroup_003" type="CanvasGroup" parent="world-bg/world" unique_id=1582050389]
+[node name="CanvasGroup_003" type="CanvasGroup" parent="world-bg/world-fg" unique_id=1582050389]
 scale = Vector2(4, 4)
 
-[node name="DamagingArea2D" parent="world-bg/world/CanvasGroup_003" unique_id=1943257634 instance=ExtResource("4_41y2s")]
+[node name="DamagingArea2D" parent="world-bg/world-fg/CanvasGroup_003" unique_id=1943257634 instance=ExtResource("4_41y2s")]
 position = Vector2(208, -728)
 scale = Vector2(0.5, 0.5)
 
-[node name="DamagingArea2D2" parent="world-bg/world/CanvasGroup_003" unique_id=516593148 instance=ExtResource("4_41y2s")]
+[node name="DamagingArea2D2" parent="world-bg/world-fg/CanvasGroup_003" unique_id=516593148 instance=ExtResource("4_41y2s")]
 position = Vector2(264, -728)
 scale = Vector2(0.5, 0.5)
 
-[node name="DamagingArea2D3" parent="world-bg/world/CanvasGroup_003" unique_id=1913362434 instance=ExtResource("4_41y2s")]
+[node name="DamagingArea2D3" parent="world-bg/world-fg/CanvasGroup_003" unique_id=1913362434 instance=ExtResource("4_41y2s")]
 position = Vector2(324, -728)
 scale = Vector2(0.5, 0.5)
 
-[node name="DamagingArea2D4" parent="world-bg/world/CanvasGroup_003" unique_id=329153067 instance=ExtResource("4_41y2s")]
+[node name="DamagingArea2D4" parent="world-bg/world-fg/CanvasGroup_003" unique_id=329153067 instance=ExtResource("4_41y2s")]
 position = Vector2(384, -728)
 scale = Vector2(0.5, 0.5)
 
-[node name="DamagingArea2D5" parent="world-bg/world/CanvasGroup_003" unique_id=1317947621 instance=ExtResource("4_41y2s")]
+[node name="DamagingArea2D5" parent="world-bg/world-fg/CanvasGroup_003" unique_id=1317947621 instance=ExtResource("4_41y2s")]
 position = Vector2(444, -728)
 scale = Vector2(0.5, 0.5)
 
-[node name="DamagingArea2D6" parent="world-bg/world/CanvasGroup_003" unique_id=856332894 instance=ExtResource("4_41y2s")]
+[node name="DamagingArea2D6" parent="world-bg/world-fg/CanvasGroup_003" unique_id=856332894 instance=ExtResource("4_41y2s")]
 position = Vector2(508, -728)
 scale = Vector2(0.5, 0.5)
 
-[node name="DamagingArea2D7" parent="world-bg/world/CanvasGroup_003" unique_id=34460572 instance=ExtResource("4_41y2s")]
+[node name="DamagingArea2D7" parent="world-bg/world-fg/CanvasGroup_003" unique_id=34460572 instance=ExtResource("4_41y2s")]
 position = Vector2(572, -728)
 scale = Vector2(0.5, 0.5)
 
-[node name="DamagingArea2D8" parent="world-bg/world/CanvasGroup_003" unique_id=457177767 instance=ExtResource("4_41y2s")]
+[node name="DamagingArea2D8" parent="world-bg/world-fg/CanvasGroup_003" unique_id=457177767 instance=ExtResource("4_41y2s")]
 position = Vector2(632, -728)
 scale = Vector2(0.5, 0.5)
 
-[node name="DamagingArea2D9" parent="world-bg/world/CanvasGroup_003" unique_id=2039192356 instance=ExtResource("4_41y2s")]
+[node name="DamagingArea2D9" parent="world-bg/world-fg/CanvasGroup_003" unique_id=2039192356 instance=ExtResource("4_41y2s")]
 position = Vector2(696, -728)
 scale = Vector2(0.5, 0.5)
 
-[node name="DamagingArea2D10" parent="world-bg/world/CanvasGroup_003" unique_id=122221292 instance=ExtResource("4_41y2s")]
+[node name="DamagingArea2D10" parent="world-bg/world-fg/CanvasGroup_003" unique_id=122221292 instance=ExtResource("4_41y2s")]
 position = Vector2(760, -728)
 scale = Vector2(0.5, 0.5)
 
-[node name="DamagingArea2D11" parent="world-bg/world/CanvasGroup_003" unique_id=194181761 instance=ExtResource("4_41y2s")]
+[node name="DamagingArea2D11" parent="world-bg/world-fg/CanvasGroup_003" unique_id=194181761 instance=ExtResource("4_41y2s")]
 position = Vector2(820, -728)
 scale = Vector2(0.5, 0.5)
 
-[node name="DamagingArea2D12" parent="world-bg/world/CanvasGroup_003" unique_id=243254525 instance=ExtResource("4_41y2s")]
+[node name="DamagingArea2D12" parent="world-bg/world-fg/CanvasGroup_003" unique_id=243254525 instance=ExtResource("4_41y2s")]
 position = Vector2(872, -728)
 scale = Vector2(0.5, 0.5)
 
-[node name="DamagingArea2D13" parent="world-bg/world/CanvasGroup_003" unique_id=478644095 instance=ExtResource("4_41y2s")]
+[node name="DamagingArea2D13" parent="world-bg/world-fg/CanvasGroup_003" unique_id=478644095 instance=ExtResource("4_41y2s")]
 position = Vector2(936, -728)
 scale = Vector2(0.5, 0.5)
 
-[node name="DamagingArea2D14" parent="world-bg/world/CanvasGroup_003" unique_id=564939996 instance=ExtResource("4_41y2s")]
+[node name="DamagingArea2D14" parent="world-bg/world-fg/CanvasGroup_003" unique_id=564939996 instance=ExtResource("4_41y2s")]
 position = Vector2(936, -728)
 scale = Vector2(0.5, 0.5)
 
-[node name="PinkCoralFloor" parent="world-bg/world/CanvasGroup_003" unique_id=551988802 instance=ExtResource("8_0rkmu")]
+[node name="PinkCoralFloor" parent="world-bg/world-fg/CanvasGroup_003" unique_id=551988802 instance=ExtResource("8_0rkmu")]
 position = Vector2(300, -696)
 rotation = 3.14159
 
-[node name="PinkCoralFloor2" parent="world-bg/world/CanvasGroup_003" unique_id=356920951 instance=ExtResource("8_0rkmu")]
+[node name="PinkCoralFloor2" parent="world-bg/world-fg/CanvasGroup_003" unique_id=356920951 instance=ExtResource("8_0rkmu")]
 position = Vector2(504, -696)
 rotation = 3.14159
 
-[node name="PinkCoralFloor3" parent="world-bg/world/CanvasGroup_003" unique_id=848696458 instance=ExtResource("8_0rkmu")]
+[node name="PinkCoralFloor3" parent="world-bg/world-fg/CanvasGroup_003" unique_id=848696458 instance=ExtResource("8_0rkmu")]
 position = Vector2(708, -696)
 rotation = 3.14159
 
-[node name="PinkCoralFloor4" parent="world-bg/world/CanvasGroup_003" unique_id=1099953254 instance=ExtResource("8_0rkmu")]
+[node name="PinkCoralFloor4" parent="world-bg/world-fg/CanvasGroup_003" unique_id=1099953254 instance=ExtResource("8_0rkmu")]
 position = Vector2(904, -696)
 rotation = 3.14159
 
-[node name="PinkCoralFloor5" parent="world-bg/world/CanvasGroup_003" unique_id=121198878 instance=ExtResource("8_0rkmu")]
+[node name="PinkCoralFloor5" parent="world-bg/world-fg/CanvasGroup_003" unique_id=121198878 instance=ExtResource("8_0rkmu")]
 position = Vector2(904, -696)
 rotation = 3.14159
 
-[node name="CanvasGroup_005" type="CanvasGroup" parent="world-bg/world" unique_id=1502835179]
+[node name="CanvasGroup_005" type="CanvasGroup" parent="world-bg/world-fg" unique_id=1502835179]
 
-[node name="CopperGrateWithCloth00216000" type="Sprite2D" parent="world-bg/world/CanvasGroup_005" unique_id=380165213]
+[node name="CopperGrateWithCloth00216000" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_005" unique_id=380165213]
 position = Vector2(19842, -7900)
 scale = Vector2(6, 6)
 texture = ExtResource("15_c4qmr")
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.88, 1)
 
-[node name="CoreLiftLock00001Rod" type="Sprite2D" parent="world-bg/world/CanvasGroup_005" unique_id=983258011]
+[node name="CoreLiftLock00001Rod" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_005" unique_id=983258011]
 position = Vector2(18160, -8000)
 scale = Vector2(8, 8)
 texture = ExtResource("26_076a7")
@@ -518,7 +571,7 @@ flip_v = true
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.95, 1)
 
-[node name="CoreLiftLock00001Rod2" type="Sprite2D" parent="world-bg/world/CanvasGroup_005" unique_id=591600658]
+[node name="CoreLiftLock00001Rod2" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_005" unique_id=591600658]
 position = Vector2(19696, -8000)
 scale = Vector2(8, 8)
 texture = ExtResource("26_076a7")
@@ -526,7 +579,7 @@ flip_v = true
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.95, 1)
 
-[node name="CoreLiftLock00001Rod3" type="Sprite2D" parent="world-bg/world/CanvasGroup_005" unique_id=123999060]
+[node name="CoreLiftLock00001Rod3" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_005" unique_id=123999060]
 position = Vector2(21488, -8000)
 scale = Vector2(8, 8)
 texture = ExtResource("26_076a7")
@@ -534,93 +587,93 @@ flip_v = true
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.95, 1)
 
-[node name="DockPipe0013Lamp" parent="world-bg/world/CanvasGroup_005" unique_id=1130928849 instance=ExtResource("18_smfks")]
+[node name="DockPipe0013Lamp" parent="world-bg/world-fg/CanvasGroup_005" unique_id=1130928849 instance=ExtResource("18_smfks")]
 position = Vector2(18880, -8704)
 scale = Vector2(4, 4)
 
-[node name="DockPipe0013Lamp2" type="Sprite2D" parent="world-bg/world/CanvasGroup_005" unique_id=1720327657]
+[node name="DockPipe0013Lamp2" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_005" unique_id=1720327657]
 position = Vector2(20560, -8704)
 scale = Vector2(4, 4)
 texture = ExtResource("18_jtejf")
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.96, 1)
 
-[node name="silkfly" parent="world-bg/world/CanvasGroup_005/DockPipe0013Lamp2" unique_id=1241871619 instance=ExtResource("19_3y4v7")]
+[node name="silkfly" parent="world-bg/world-fg/CanvasGroup_005/DockPipe0013Lamp2" unique_id=1241871619 instance=ExtResource("19_3y4v7")]
 position = Vector2(0, 20)
 scale = Vector2(1.5, 1.5)
 frame_progress = 0.885632
 
-[node name="dustlamp" type="PointLight2D" parent="world-bg/world/CanvasGroup_005/DockPipe0013Lamp2" unique_id=222048706]
+[node name="dustlamp" type="PointLight2D" parent="world-bg/world-fg/CanvasGroup_005/DockPipe0013Lamp2" unique_id=222048706]
 position = Vector2(0, 20)
 energy = 16.0
 range_item_cull_mask = 4
 texture = ExtResource("20_3y4v7")
 texture_scale = 8.0
 
-[node name="innerworks_trapdoor_006_02_STATIC3" parent="world-bg/world/CanvasGroup_005" unique_id=967941106 instance=ExtResource("16_kx5f7")]
+[node name="innerworks_trapdoor_006_02_STATIC3" parent="world-bg/world-fg/CanvasGroup_005" unique_id=967941106 instance=ExtResource("16_kx5f7")]
 position = Vector2(20770, -9020)
 rotation = -3.14159
 scale = Vector2(4, 4)
 
-[node name="innerworks_trapdoor_006_02_STATIC4" parent="world-bg/world/CanvasGroup_005" unique_id=1915317841 instance=ExtResource("16_kx5f7")]
+[node name="innerworks_trapdoor_006_02_STATIC4" parent="world-bg/world-fg/CanvasGroup_005" unique_id=1915317841 instance=ExtResource("16_kx5f7")]
 position = Vector2(21696, -9020)
 rotation = -3.14159
 scale = Vector2(4, 4)
 
-[node name="innerworks_trapdoor_006_02_STATIC" parent="world-bg/world/CanvasGroup_005" unique_id=399940543 instance=ExtResource("16_kx5f7")]
+[node name="innerworks_trapdoor_006_02_STATIC" parent="world-bg/world-fg/CanvasGroup_005" unique_id=399940543 instance=ExtResource("16_kx5f7")]
 position = Vector2(18914, -9020)
 rotation = -3.14159
 scale = Vector2(4, 4)
 
-[node name="innerworks_trapdoor_006_02_STATIC2" parent="world-bg/world/CanvasGroup_005" unique_id=1781120880 instance=ExtResource("16_kx5f7")]
+[node name="innerworks_trapdoor_006_02_STATIC2" parent="world-bg/world-fg/CanvasGroup_005" unique_id=1781120880 instance=ExtResource("16_kx5f7")]
 position = Vector2(19842, -9020)
 rotation = -3.14159
 scale = Vector2(4, 4)
 
-[node name="copperthing" parent="world-bg/world/CanvasGroup_005" unique_id=215411829 instance=ExtResource("18_yw1gw")]
+[node name="copperthing" parent="world-bg/world-fg/CanvasGroup_005" unique_id=215411829 instance=ExtResource("18_yw1gw")]
 position = Vector2(21952, -6736)
 scale = Vector2(6, 6)
 
-[node name="RespawnPointSetter2D" parent="world-bg/world/CanvasGroup_005" unique_id=1282372126 instance=ExtResource("3_lirim")]
+[node name="RespawnPointSetter2D" parent="world-bg/world-fg/CanvasGroup_005" unique_id=1282372126 instance=ExtResource("3_lirim")]
 position = Vector2(22064, -8000)
 scale = Vector2(16, 16)
 collision_layer = 0
 collision_mask = 2
 monitorable = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/CanvasGroup_005/RespawnPointSetter2D" unique_id=307858228]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world-fg/CanvasGroup_005/RespawnPointSetter2D" unique_id=307858228]
 shape = SubResource("RectangleShape2D_rawts")
 
-[node name="RespawnPointSetter2D2" parent="world-bg/world/CanvasGroup_005" unique_id=1418036364 instance=ExtResource("3_lirim")]
+[node name="RespawnPointSetter2D2" parent="world-bg/world-fg/CanvasGroup_005" unique_id=1418036364 instance=ExtResource("3_lirim")]
 position = Vector2(36448, -12128)
 scale = Vector2(16, 16)
 collision_layer = 0
 collision_mask = 2
 monitorable = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/CanvasGroup_005/RespawnPointSetter2D2" unique_id=2124057484]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world-fg/CanvasGroup_005/RespawnPointSetter2D2" unique_id=2124057484]
 position = Vector2(110, -72)
 shape = SubResource("RectangleShape2D_06dvf")
 
-[node name="bench" parent="world-bg/world/CanvasGroup_005" unique_id=1930347458 instance=ExtResource("45_1g8x8")]
+[node name="bench" parent="world-bg/world-fg/CanvasGroup_005" unique_id=1930347458 instance=ExtResource("45_1g8x8")]
 position = Vector2(19344, -7488)
 scale = Vector2(7.2, 7.2)
 
-[node name="CanvasGroup_007" type="CanvasGroup" parent="world-bg/world" unique_id=1456031019]
+[node name="CanvasGroup_007" type="CanvasGroup" parent="world-bg/world-fg" unique_id=1456031019]
 
-[node name="Grand_Gallery_0007_1_bath_plat" parent="world-bg/world/CanvasGroup_007" unique_id=801512813 instance=ExtResource("23_6ftr7")]
+[node name="Grand_Gallery_0007_1_bath_plat" parent="world-bg/world-fg/CanvasGroup_007" unique_id=801512813 instance=ExtResource("23_6ftr7")]
 position = Vector2(28352, -7264)
 scale = Vector2(4, 4)
 
-[node name="inverse_music_box_reward_pillar_0008" parent="world-bg/world/CanvasGroup_007" unique_id=1942745472 instance=ExtResource("24_rawts")]
+[node name="inverse_music_box_reward_pillar_0008" parent="world-bg/world-fg/CanvasGroup_007" unique_id=1942745472 instance=ExtResource("24_rawts")]
 position = Vector2(31504, -9392)
 scale = Vector2(8, 8)
 
-[node name="civilised-floor2" parent="world-bg/world/CanvasGroup_007" unique_id=916475878 instance=ExtResource("25_dcfg1")]
+[node name="civilised-floor2" parent="world-bg/world-fg/CanvasGroup_007" unique_id=916475878 instance=ExtResource("25_dcfg1")]
 position = Vector2(43216, -10208)
 scale = Vector2(4, 4)
 
-[node name="CopperGrateWithCloth00216001" type="Sprite2D" parent="world-bg/world/CanvasGroup_007/civilised-floor2" unique_id=1908529784]
+[node name="CopperGrateWithCloth00216001" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2" unique_id=1908529784]
 show_behind_parent = true
 position = Vector2(31.5, -290)
 scale = Vector2(1.5, 1.5)
@@ -628,7 +681,7 @@ texture = ExtResource("15_c4qmr")
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.88, 1)
 
-[node name="CoreLiftLock00001Rod4" type="Sprite2D" parent="world-bg/world/CanvasGroup_007/civilised-floor2" unique_id=369792762]
+[node name="CoreLiftLock00001Rod4" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2" unique_id=369792762]
 show_behind_parent = true
 position = Vector2(-389, -315)
 scale = Vector2(2, 2)
@@ -637,7 +690,7 @@ flip_v = true
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.95, 1)
 
-[node name="CoreLiftLock00001Rod5" type="Sprite2D" parent="world-bg/world/CanvasGroup_007/civilised-floor2" unique_id=646951602]
+[node name="CoreLiftLock00001Rod5" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2" unique_id=646951602]
 show_behind_parent = true
 position = Vector2(-5, -315)
 scale = Vector2(2, 2)
@@ -646,7 +699,7 @@ flip_v = true
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.95, 1)
 
-[node name="CoreLiftLock00001Rod6" type="Sprite2D" parent="world-bg/world/CanvasGroup_007/civilised-floor2" unique_id=735312247]
+[node name="CoreLiftLock00001Rod6" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2" unique_id=735312247]
 show_behind_parent = true
 position = Vector2(443, -315)
 scale = Vector2(2, 2)
@@ -655,72 +708,72 @@ flip_v = true
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.95, 1)
 
-[node name="CoreBirdcageLockStaues0000DiasFloor" type="Sprite2D" parent="world-bg/world/CanvasGroup_007/civilised-floor2" unique_id=1130831839]
+[node name="CoreBirdcageLockStaues0000DiasFloor" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2" unique_id=1130831839]
 position = Vector2(0, -48)
 scale = Vector2(2.5, 2.5)
 texture = ExtResource("26_1xiqp")
 
-[node name="DockPipe0013Lamp3" type="Sprite2D" parent="world-bg/world/CanvasGroup_007/civilised-floor2" unique_id=1349480832]
+[node name="DockPipe0013Lamp3" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2" unique_id=1349480832]
 position = Vector2(4, -488)
 texture = ExtResource("18_jtejf")
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.96, 1)
 
-[node name="silkfly" parent="world-bg/world/CanvasGroup_007/civilised-floor2/DockPipe0013Lamp3" unique_id=1937152470 instance=ExtResource("19_3y4v7")]
+[node name="silkfly" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2/DockPipe0013Lamp3" unique_id=1937152470 instance=ExtResource("19_3y4v7")]
 position = Vector2(0, 20)
 scale = Vector2(1.5, 1.5)
 frame_progress = 0.885632
 
-[node name="dustlamp" type="PointLight2D" parent="world-bg/world/CanvasGroup_007/civilised-floor2/DockPipe0013Lamp3" unique_id=1547292994]
+[node name="dustlamp" type="PointLight2D" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2/DockPipe0013Lamp3" unique_id=1547292994]
 position = Vector2(0, 20)
 energy = 16.0
 range_item_cull_mask = 4
 texture = ExtResource("20_3y4v7")
 texture_scale = 8.0
 
-[node name="ManmadeSpikes (DamagingArea2D) 0" parent="world-bg/world/CanvasGroup_007/civilised-floor2" unique_id=1493623972 instance=ExtResource("27_06dvf")]
+[node name="ManmadeSpikes (DamagingArea2D) 0" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2" unique_id=1493623972 instance=ExtResource("27_06dvf")]
 position = Vector2(-500, -700)
 scale = Vector2(-1, 1)
 
-[node name="ManmadeSpikes (DamagingArea2D) 2" parent="world-bg/world/CanvasGroup_007/civilised-floor2" unique_id=1514981140 instance=ExtResource("27_06dvf")]
+[node name="ManmadeSpikes (DamagingArea2D) 2" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2" unique_id=1514981140 instance=ExtResource("27_06dvf")]
 position = Vector2(-288, -704)
 scale = Vector2(-1, 1)
 
-[node name="ManmadeSpikes (DamagingArea2D) 4" parent="world-bg/world/CanvasGroup_007/civilised-floor2" unique_id=801423458 instance=ExtResource("27_06dvf")]
+[node name="ManmadeSpikes (DamagingArea2D) 4" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2" unique_id=801423458 instance=ExtResource("27_06dvf")]
 position = Vector2(-68, -712)
 scale = Vector2(-1, 1)
 
-[node name="ManmadeSpikes (DamagingArea2D) 6" parent="world-bg/world/CanvasGroup_007/civilised-floor2" unique_id=486305280 instance=ExtResource("27_06dvf")]
+[node name="ManmadeSpikes (DamagingArea2D) 6" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2" unique_id=486305280 instance=ExtResource("27_06dvf")]
 position = Vector2(148, -720)
 scale = Vector2(-1, 1)
 
-[node name="ManmadeSpikes (DamagingArea2D) 9" parent="world-bg/world/CanvasGroup_007/civilised-floor2" unique_id=294228069 instance=ExtResource("27_06dvf")]
+[node name="ManmadeSpikes (DamagingArea2D) 9" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2" unique_id=294228069 instance=ExtResource("27_06dvf")]
 position = Vector2(364, -740)
 scale = Vector2(-1, 1)
 
-[node name="ManmadeSpikes (DamagingArea2D) 1" parent="world-bg/world/CanvasGroup_007/civilised-floor2" unique_id=1289624529 instance=ExtResource("27_06dvf")]
+[node name="ManmadeSpikes (DamagingArea2D) 1" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2" unique_id=1289624529 instance=ExtResource("27_06dvf")]
 position = Vector2(-392, -708)
 
-[node name="ManmadeSpikes (DamagingArea2D) 3" parent="world-bg/world/CanvasGroup_007/civilised-floor2" unique_id=1494936822 instance=ExtResource("27_06dvf")]
+[node name="ManmadeSpikes (DamagingArea2D) 3" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2" unique_id=1494936822 instance=ExtResource("27_06dvf")]
 position = Vector2(-180, -708)
 
-[node name="ManmadeSpikes (DamagingArea2D) 5" parent="world-bg/world/CanvasGroup_007/civilised-floor2" unique_id=662350856 instance=ExtResource("27_06dvf")]
+[node name="ManmadeSpikes (DamagingArea2D) 5" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2" unique_id=662350856 instance=ExtResource("27_06dvf")]
 position = Vector2(40, -720)
 
-[node name="ManmadeSpikes (DamagingArea2D) 8" parent="world-bg/world/CanvasGroup_007/civilised-floor2" unique_id=1656910758 instance=ExtResource("27_06dvf")]
+[node name="ManmadeSpikes (DamagingArea2D) 8" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2" unique_id=1656910758 instance=ExtResource("27_06dvf")]
 position = Vector2(40, -720)
 
-[node name="ManmadeSpikes (DamagingArea2D) 7" parent="world-bg/world/CanvasGroup_007/civilised-floor2" unique_id=1850990135 instance=ExtResource("27_06dvf")]
+[node name="ManmadeSpikes (DamagingArea2D) 7" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2" unique_id=1850990135 instance=ExtResource("27_06dvf")]
 position = Vector2(264, -736)
 
-[node name="ManmadeSpikes (DamagingArea2D) 10" parent="world-bg/world/CanvasGroup_007/civilised-floor2" unique_id=740538182 instance=ExtResource("27_06dvf")]
+[node name="ManmadeSpikes (DamagingArea2D) 10" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor2" unique_id=740538182 instance=ExtResource("27_06dvf")]
 position = Vector2(476, -752)
 
-[node name="civilised-floor" parent="world-bg/world/CanvasGroup_007" unique_id=897544197 instance=ExtResource("25_dcfg1")]
+[node name="civilised-floor" parent="world-bg/world-fg/CanvasGroup_007" unique_id=897544197 instance=ExtResource("25_dcfg1")]
 position = Vector2(38848, -10208)
 scale = Vector2(4, 4)
 
-[node name="copperthing" parent="world-bg/world/CanvasGroup_007/civilised-floor" unique_id=1724780329 instance=ExtResource("18_yw1gw")]
+[node name="copperthing" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor" unique_id=1724780329 instance=ExtResource("18_yw1gw")]
 show_behind_parent = true
 position = Vector2(-735.999, -10.25)
 rotation = 3.14159
@@ -728,85 +781,85 @@ scale = Vector2(1.5, -1.5)
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.94, 1)
 
-[node name="CorpsesPilgrimSpinner00041Sand" type="Sprite2D" parent="world-bg/world/CanvasGroup_007/civilised-floor" unique_id=1777632041]
+[node name="CorpsesPilgrimSpinner00041Sand" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor" unique_id=1777632041]
 position = Vector2(-56, -167.999)
 scale = Vector2(1.5, 1.5)
 texture = ExtResource("13_gwfgv")
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.95, 1)
 
-[node name="CorpsePin" type="Sprite2D" parent="world-bg/world/CanvasGroup_007/civilised-floor" unique_id=2127926539]
+[node name="CorpsePin" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor" unique_id=2127926539]
 position = Vector2(36, -152)
 rotation = 2.71748
 texture = ExtResource("28_rawts")
 script = ExtResource("31_irc3a")
 scroll_scale = Vector2(0.96, 1)
 
-[node name="CoreBirdcageLockStaues0000DiasFloor" type="Sprite2D" parent="world-bg/world/CanvasGroup_007/civilised-floor" unique_id=1483244208]
+[node name="CoreBirdcageLockStaues0000DiasFloor" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_007/civilised-floor" unique_id=1483244208]
 position = Vector2(0, -48)
 scale = Vector2(2.5, 2.5)
 texture = ExtResource("26_1xiqp")
 
-[node name="SceneChanger_topleft" parent="world-bg/world/CanvasGroup_007" unique_id=815581982 instance=ExtResource("30_753y4")]
+[node name="SceneChanger_topleft" parent="world-bg/world-fg/CanvasGroup_007" unique_id=815581982 instance=ExtResource("30_753y4")]
 position = Vector2(45280, -11488)
 target_scene = "res://sos-civilised.tscn"
 target_position = Vector2(0, 5)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/CanvasGroup_007/SceneChanger_topleft" unique_id=1423098894]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world-fg/CanvasGroup_007/SceneChanger_topleft" unique_id=1423098894]
 shape = SubResource("RectangleShape2D_753y4")
 
-[node name="CanvasGroup_008" type="CanvasGroup" parent="world-bg/world" unique_id=703983081]
+[node name="CanvasGroup_008" type="CanvasGroup" parent="world-bg/world-fg" unique_id=703983081]
 position = Vector2(24416, -3040)
 
-[node name="ChaoticManmadeSpikes (DamagingArea2D)" parent="world-bg/world/CanvasGroup_008" unique_id=859371062 instance=ExtResource("29_1xiqp")]
+[node name="ChaoticManmadeSpikes (DamagingArea2D)" parent="world-bg/world-fg/CanvasGroup_008" unique_id=859371062 instance=ExtResource("29_1xiqp")]
 position = Vector2(-768, -64)
 scale = Vector2(4, 4)
 
-[node name="ChaoticManmadeSpikes (DamagingArea2D)2" parent="world-bg/world/CanvasGroup_008" unique_id=21547623 instance=ExtResource("29_1xiqp")]
+[node name="ChaoticManmadeSpikes (DamagingArea2D)2" parent="world-bg/world-fg/CanvasGroup_008" unique_id=21547623 instance=ExtResource("29_1xiqp")]
 position = Vector2(384, -64)
 scale = Vector2(4, 4)
 
-[node name="ChaoticManmadeSpikes (DamagingArea2D)3" parent="world-bg/world/CanvasGroup_008" unique_id=1277753852 instance=ExtResource("29_1xiqp")]
+[node name="ChaoticManmadeSpikes (DamagingArea2D)3" parent="world-bg/world-fg/CanvasGroup_008" unique_id=1277753852 instance=ExtResource("29_1xiqp")]
 position = Vector2(1584, -64)
 scale = Vector2(4, 4)
 
-[node name="ChaoticManmadeSpikes (DamagingArea2D)4" parent="world-bg/world/CanvasGroup_008" unique_id=1678380189 instance=ExtResource("29_1xiqp")]
+[node name="ChaoticManmadeSpikes (DamagingArea2D)4" parent="world-bg/world-fg/CanvasGroup_008" unique_id=1678380189 instance=ExtResource("29_1xiqp")]
 position = Vector2(2784, -64)
 scale = Vector2(4, 4)
 
-[node name="ChaoticManmadeSpikes (DamagingArea2D)5" parent="world-bg/world/CanvasGroup_008" unique_id=576687218 instance=ExtResource("29_1xiqp")]
+[node name="ChaoticManmadeSpikes (DamagingArea2D)5" parent="world-bg/world-fg/CanvasGroup_008" unique_id=576687218 instance=ExtResource("29_1xiqp")]
 position = Vector2(3984, -64)
 scale = Vector2(4, 4)
 
-[node name="ChaoticManmadeSpikes (DamagingArea2D)6" parent="world-bg/world/CanvasGroup_008" unique_id=2118653842 instance=ExtResource("29_1xiqp")]
+[node name="ChaoticManmadeSpikes (DamagingArea2D)6" parent="world-bg/world-fg/CanvasGroup_008" unique_id=2118653842 instance=ExtResource("29_1xiqp")]
 position = Vector2(5136, -64)
 scale = Vector2(4, 4)
 
-[node name="ChaoticManmadeSpikes (DamagingArea2D)7" parent="world-bg/world/CanvasGroup_008" unique_id=1322589006 instance=ExtResource("29_1xiqp")]
+[node name="ChaoticManmadeSpikes (DamagingArea2D)7" parent="world-bg/world-fg/CanvasGroup_008" unique_id=1322589006 instance=ExtResource("29_1xiqp")]
 position = Vector2(6288, -64)
 scale = Vector2(4, 4)
 
-[node name="ChaoticManmadeSpikes (DamagingArea2D)8" parent="world-bg/world/CanvasGroup_008" unique_id=534202952 instance=ExtResource("29_1xiqp")]
+[node name="ChaoticManmadeSpikes (DamagingArea2D)8" parent="world-bg/world-fg/CanvasGroup_008" unique_id=534202952 instance=ExtResource("29_1xiqp")]
 position = Vector2(7424, -64)
 scale = Vector2(4, 4)
 
-[node name="ChaoticManmadeSpikes (DamagingArea2D)9" parent="world-bg/world/CanvasGroup_008" unique_id=788771239 instance=ExtResource("29_1xiqp")]
+[node name="ChaoticManmadeSpikes (DamagingArea2D)9" parent="world-bg/world-fg/CanvasGroup_008" unique_id=788771239 instance=ExtResource("29_1xiqp")]
 position = Vector2(8592, -64)
 scale = Vector2(4, 4)
 
-[node name="ChaoticManmadeSpikes (DamagingArea2D)10" parent="world-bg/world/CanvasGroup_008" unique_id=753854696 instance=ExtResource("29_1xiqp")]
+[node name="ChaoticManmadeSpikes (DamagingArea2D)10" parent="world-bg/world-fg/CanvasGroup_008" unique_id=753854696 instance=ExtResource("29_1xiqp")]
 position = Vector2(9744, -64)
 scale = Vector2(4, 4)
 
-[node name="ChaoticManmadeSpikes (DamagingArea2D)11" parent="world-bg/world/CanvasGroup_008" unique_id=474899358 instance=ExtResource("29_1xiqp")]
+[node name="ChaoticManmadeSpikes (DamagingArea2D)11" parent="world-bg/world-fg/CanvasGroup_008" unique_id=474899358 instance=ExtResource("29_1xiqp")]
 position = Vector2(10880, -64)
 scale = Vector2(4, 4)
 
-[node name="ChaoticManmadeSpikes (DamagingArea2D)12" parent="world-bg/world/CanvasGroup_008" unique_id=1828299806 instance=ExtResource("29_1xiqp")]
+[node name="ChaoticManmadeSpikes (DamagingArea2D)12" parent="world-bg/world-fg/CanvasGroup_008" unique_id=1828299806 instance=ExtResource("29_1xiqp")]
 position = Vector2(12048, -64)
 scale = Vector2(4, 4)
 
-[node name="ChaoticManmadeSpikes (DamagingArea2D)13" parent="world-bg/world/CanvasGroup_008" unique_id=702221870 instance=ExtResource("29_1xiqp")]
+[node name="ChaoticManmadeSpikes (DamagingArea2D)13" parent="world-bg/world-fg/CanvasGroup_008" unique_id=702221870 instance=ExtResource("29_1xiqp")]
 position = Vector2(13184, -64)
 scale = Vector2(4, 4)
 
@@ -1191,3 +1244,14 @@ scale = Vector2(2, 2)
 color = Color(1.0090674, 1.0184952, 1.0214485, 1)
 script = ExtResource("6_4n3up")
 ingame_visible = true
+
+[node name="atmos" type="AudioStreamPlayer" parent="." unique_id=243187716]
+stream = ExtResource("63_45125")
+volume_db = -3.033
+autoplay = true
+bus = &"ambience"
+
+[node name="music" type="AudioStreamPlayer" parent="." unique_id=1799826425]
+stream = ExtResource("64_70t87")
+autoplay = true
+bus = &"music"

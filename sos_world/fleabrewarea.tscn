@@ -36,6 +36,7 @@
 [ext_resource type="Texture2D" uid="uid://7kbkmt7a1voc" path="res://assets/Images/Environment/SeaOfSorrow-civilised/hanging_garden_far_windows_0000_1_double_lightmask_blurred.png" id="28_bjduc"]
 [ext_resource type="PackedScene" uid="uid://cfdg2jref2uki" path="res://env-objects/preserve_jar.tscn" id="29_bgr4d"]
 [ext_resource type="Texture2D" uid="uid://befji8ehn8k" path="res://assets/Images/grimm_fader.png" id="34_q3yew"]
+[ext_resource type="AudioStream" uid="uid://b1pf0xm0syscp" path="res://assets/Sounds/music/Snail Shaman Mound music - S19 Shaman.wav" id="37_q3yew"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_cjcaf"]
 animations = [{
@@ -360,3 +361,9 @@ texture_scale = 10.67
 color = Color(0.67, 0.60166, 0.4288, 1)
 script = ExtResource("19_17wjl")
 ingame_visible = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1952753989]
+stream = ExtResource("37_q3yew")
+pitch_scale = 2.0
+autoplay = true
+bus = &"music"

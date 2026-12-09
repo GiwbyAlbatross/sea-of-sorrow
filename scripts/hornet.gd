@@ -114,7 +114,6 @@ func _pick_next_anim():
 			anim.play('sprint')
 		else:
 			anim.play('airdash')
-	
 
 func is_sprinting() -> bool:
 	return Input.is_action_pressed('sprint')
