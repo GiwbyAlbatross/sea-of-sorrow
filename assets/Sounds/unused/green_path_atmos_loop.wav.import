@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://c5cvlnm8srnxe"
-path="res://.godot/imported/green_path_atmos_loop.wav-30db10d32dd5b7aaa7b4eac3f3ae487b.sample"
+path="res://.godot/imported/green_path_atmos_loop.wav-eed2194bb4c494c094a31f0d1b7fdba7.sample"
 
 [deps]
 
-source_file="res://assets/Sounds/green_path_atmos_loop.wav"
-dest_files=["res://.godot/imported/green_path_atmos_loop.wav-30db10d32dd5b7aaa7b4eac3f3ae487b.sample"]
+source_file="res://assets/Sounds/unused/green_path_atmos_loop.wav"
+dest_files=["res://.godot/imported/green_path_atmos_loop.wav-eed2194bb4c494c094a31f0d1b7fdba7.sample"]
 
 [params]
 

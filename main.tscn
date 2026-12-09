@@ -7,10 +7,10 @@
 [ext_resource type="Texture2D" uid="uid://cspl3fwxdacl" path="res://assets/Images/Environment/MossHole/mosshole_floor_2.png" id="4_yjv7m"]
 [ext_resource type="Texture2D" uid="uid://cyrhbwg7rwy00" path="res://assets/Images/Environment/MossHole/mosshole_bone_b_.png" id="6_g65e0"]
 [ext_resource type="PackedScene" uid="uid://bipmbkbcp4tif" path="res://hornet.tscn" id="7_efxa6"]
-[ext_resource type="AudioStream" uid="uid://85wjrf8gsn5w" path="res://assets/Sounds/Hornet - S45 HORNET-110.wav" id="279_4v3l6"]
+[ext_resource type="AudioStream" uid="uid://85wjrf8gsn5w" path="res://assets/Sounds/music/Hornet - S45 HORNET-110.wav" id="279_4v3l6"]
 [ext_resource type="PackedScene" uid="uid://dqmp0bqbag6xa" path="res://lilbug.tscn" id="280_4v3l6"]
 [ext_resource type="PackedScene" uid="uid://xx2tsdkmp7ch" path="res://env-objects/mossblob.tscn" id="280_22udi"]
-[ext_resource type="AudioStream" uid="uid://c5cvlnm8srnxe" path="res://assets/Sounds/green_path_atmos_loop.wav" id="280_xj0gb"]
+[ext_resource type="AudioStream" uid="uid://c5cvlnm8srnxe" path="res://assets/Sounds/unused/green_path_atmos_loop.wav" id="280_xj0gb"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_v8f2s"]
 size = Vector2(923, 20)

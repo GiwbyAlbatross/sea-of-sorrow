@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://cg1nk7njt3q0r" path="res://assets/Images/hornet-arena.png" id="1_kgr2g"]
 [ext_resource type="Texture2D" uid="uid://4i6my2b1iuak" path="res://assets/Particles/spatter_white.png" id="2_ehdms"]
 [ext_resource type="PackedScene" uid="uid://bipmbkbcp4tif" path="res://hornet.tscn" id="2_xhc18"]
-[ext_resource type="AudioStream" uid="uid://85wjrf8gsn5w" path="res://assets/Sounds/Hornet - S45 HORNET-110.wav" id="3_xhc18"]
+[ext_resource type="AudioStream" uid="uid://85wjrf8gsn5w" path="res://assets/Sounds/music/Hornet - S45 HORNET-110.wav" id="3_xhc18"]
 [ext_resource type="PackedScene" uid="uid://pjycgg1jhqnf" path="res://fuzzy_stalker.tscn" id="6_6qpxq"]
 
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_0h0n8"]

@@ -2,13 +2,13 @@
 
 importer="wav"
 type="AudioStreamWAV"
-uid="uid://d5u7rg7wto5n"
-path="res://.godot/imported/music.wav-ad1a593ddc4b82d4a6702b65bf9da9f9.sample"
+uid="uid://dotgdj0rfoeip"
+path="res://.godot/imported/Tomb.wav-b2f6714b1ac79ec6537cbabe8d4755be.sample"
 
 [deps]
 
-source_file="res://assets/Sounds/music.wav"
-dest_files=["res://.godot/imported/music.wav-ad1a593ddc4b82d4a6702b65bf9da9f9.sample"]
+source_file="res://assets/Sounds/music/Tomb.wav"
+dest_files=["res://.godot/imported/Tomb.wav-b2f6714b1ac79ec6537cbabe8d4755be.sample"]
 
 [params]
 

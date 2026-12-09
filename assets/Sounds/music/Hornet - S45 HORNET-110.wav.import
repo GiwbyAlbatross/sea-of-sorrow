@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://85wjrf8gsn5w"
-path="res://.godot/imported/Hornet - S45 HORNET-110.wav-6ca71210f893cb8f021f26656197b46d.sample"
+path="res://.godot/imported/Hornet - S45 HORNET-110.wav-2322eb5e965c3de7bfd023166bf398f4.sample"
 
 [deps]
 
-source_file="res://assets/Sounds/Hornet - S45 HORNET-110.wav"
-dest_files=["res://.godot/imported/Hornet - S45 HORNET-110.wav-6ca71210f893cb8f021f26656197b46d.sample"]
+source_file="res://assets/Sounds/music/Hornet - S45 HORNET-110.wav"
+dest_files=["res://.godot/imported/Hornet - S45 HORNET-110.wav-2322eb5e965c3de7bfd023166bf398f4.sample"]
 
 [params]
 
