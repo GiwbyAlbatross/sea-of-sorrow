@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://b4ffbobtmkyxy" path="res://assets/Images/UI/Relic_Board_Hornet_bottom0000.png" id="7_iqepy"]
 [ext_resource type="Texture2D" uid="uid://dr7458d0mbjub" path="res://assets/Images/UI/Relic_Board_Hornet_top0000.png" id="8_h1wq0"]
 [ext_resource type="Script" uid="uid://cd854ci0wqc7a" path="res://scripts/startbutton2.gd" id="11_dwrpx"]
+[ext_resource type="AudioStream" uid="uid://co4wi2eyx16fw" path="res://assets/Sounds/menu_.mp3" id="13_g7jxm"]
 
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ytr4m"]
 particle_flag_disable_z = true
@@ -179,3 +180,8 @@ vertical_alignment = 1
 [node name="TitleF" type="Sprite2D" parent="." unique_id=1963856172]
 position = Vector2(1598, 587)
 texture = ExtResource("2_ouk20")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1047653441]
+stream = ExtResource("13_g7jxm")
+autoplay = true
+parameters/looping = true

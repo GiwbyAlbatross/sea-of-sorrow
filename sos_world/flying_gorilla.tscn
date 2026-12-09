@@ -1,15 +1,20 @@
 [gd_scene format=3 uid="uid://dl0gwakwkx76e"]
 
+[ext_resource type="Texture2D" uid="uid://cw8qdgjp6nbln" path="res://assets/Images/Abyss_Creature.png" id="1_fjc3h"]
 [ext_resource type="Script" uid="uid://kbp4ja63otbc" path="res://scripts/flying_gorilla_worldgen.gd" id="1_jxmfq"]
 [ext_resource type="Script" uid="uid://f0ftn4oternt" path="res://scripts/flying_gorilla.gd" id="2_4q4rm"]
+[ext_resource type="Texture2D" uid="uid://dnxdut00r12c6" path="res://assets/Images/Environment/SeaOfSorrow/Crust_Tree_plat_mid0001.png" id="2_80fgg"]
 [ext_resource type="Texture2D" uid="uid://doyiwoficn6mi" path="res://assets/Animations/Player/SwimDown/hornet_last_dive_kick0000.png" id="2_bcb5v"]
-[ext_resource type="PackedScene" uid="uid://d2c0gyysddlwl" path="res://env-objects/abstract_flying_gorilla_obstacle_2d.tscn" id="2_ws3vf"]
+[ext_resource type="Texture2D" uid="uid://dvcqdp5rl2avr" path="res://assets/Images/Environment/SeaOfSorrow/Crust_Tree_plat_small0002.png" id="3_6glvv"]
 [ext_resource type="Texture2D" uid="uid://br5y56irpkmjh" path="res://assets/Animations/Player/SwimDown/hornet_last_dive_kick0001.png" id="3_ppl2u"]
-[ext_resource type="Texture2D" uid="uid://cfsgsyswc8uw3" path="res://assets/Images/Environment/SeaOfSorrow/Crust_Tree_Plat_Large0001.png" id="3_q3eqi"]
+[ext_resource type="Texture2D" uid="uid://cuu45jl6y3hy7" path="res://assets/Images/Environment/SeaOfSorrow/Crust_Tree_plat_small0004.png" id="4_hmw46"]
 [ext_resource type="Texture2D" uid="uid://cw23tuq3qe8vy" path="res://assets/Animations/Player/SwimDown/hornet_last_dive_kick0002.png" id="4_pkgvk"]
 [ext_resource type="Texture2D" uid="uid://bqnq0imh7kqjn" path="res://assets/Animations/Player/SwimDown/hornet_last_dive_kick0003.png" id="5_77qop"]
+[ext_resource type="Texture2D" uid="uid://b7c6rmgbup1vx" path="res://assets/Images/Environment/SeaOfSorrow/Crust_Tree_plat_small_spiked0004.png" id="5_bcb5v"]
 [ext_resource type="Script" uid="uid://crxob13tglvqb" path="res://scripts/flying_gorilla_camera.gd" id="6_13mug"]
+[ext_resource type="Texture2D" uid="uid://c3u5jy5524hya" path="res://assets/Images/Environment/SeaOfSorrow/Crust_Tree_Plat_Large0004.png" id="6_ppl2u"]
 [ext_resource type="Texture2D" uid="uid://dxhs3rudkvqhg" path="res://assets/Images/vignette_low_health_quarter.png" id="7_nlhhe"]
+[ext_resource type="Texture2D" uid="uid://no5h576fjleu" path="res://assets/Images/Environment/SeaOfSorrow/Crust_Tree_Plat_Large0003.png" id="7_pkgvk"]
 [ext_resource type="Texture2D" uid="uid://bq0yhf7xyyk8c" path="res://assets/Images/UI/HUD sprites - atlas0 #40694.png" id="8_p1w36"]
 [ext_resource type="Texture2D" uid="uid://bj7bkx7yc607h" path="res://assets/Images/UI/empty-mask.png" id="9_48hph"]
 [ext_resource type="Texture2D" uid="uid://b6x2esx3srs71" path="res://assets/Images/UI/full-mask.png" id="10_5jevx"]
@@ -17,10 +22,10 @@
 [ext_resource type="Texture2D" uid="uid://bjmtxa5p1mdmw" path="res://assets/Images/UI/ins_3.png" id="12_a8tql"]
 [ext_resource type="Material" uid="uid://ci2lqkt3nwip2" path="res://unshaded.material" id="13_r3x11"]
 [ext_resource type="FontFile" uid="uid://ba5jlr30njkft" path="res://assets/TrajanPro.ttf" id="14_calp8"]
-[ext_resource type="Script" uid="uid://ds1e52viowjac" path="res://scripts/fpscounter.gd" id="15_mgclo"]
 [ext_resource type="Shader" uid="uid://b28ycnrtiwwy5" path="res://scripts/underwater.gdshader" id="16_7r6bd"]
 [ext_resource type="Script" uid="uid://ceg7bc17fbjj0" path="res://scripts/visible_setter_onload.gd" id="17_8utft"]
 [ext_resource type="Texture2D" uid="uid://befji8ehn8k" path="res://assets/Images/grimm_fader.png" id="21_gcpeu"]
+[ext_resource type="Script" uid="uid://bomnxdkkvm6it" path="res://scripts/flying_gorilla_counter.gd" id="22_d1lri"]
 [ext_resource type="AudioStream" uid="uid://c7j5swnl537vl" path="res://assets/Sounds/Player/voice_cure.mp3" id="22_vtdqe"]
 [ext_resource type="Script" uid="uid://bgd4emq5fk7gf" path="res://scripts/soundmngr.gd" id="23_raffp"]
 [ext_resource type="AudioStream" uid="uid://cm1g18cjth66t" path="res://assets/Sounds/Player/voice_closeskill_0.MP3" id="24_xqf14"]
@@ -132,14 +137,19 @@ fill_from = Vector2(0.5, 0.5)
 
 [node name="FlyingGorilla2D" type="Node2D" unique_id=1268652522]
 
+[node name="bg" type="Node2D" parent="." unique_id=1253729912]
+
+[node name="AbyssCreature" type="Sprite2D" parent="bg" unique_id=1008057274]
+position = Vector2(597, 25902)
+texture = ExtResource("1_fjc3h")
+
 [node name="worldgen" type="Node2D" parent="." unique_id=1928269930]
 script = ExtResource("1_jxmfq")
-
-[node name="FlyingGorillaObstacle2D" parent="worldgen" unique_id=729944413 instance=ExtResource("2_ws3vf")]
-position = Vector2(0, 291)
-sprite = ExtResource("3_q3eqi")
+obstaclesprites = Array[Texture2D]([ExtResource("2_80fgg"), ExtResource("3_6glvv"), ExtResource("4_hmw46"), ExtResource("5_bcb5v"), ExtResource("6_ppl2u"), ExtResource("7_pkgvk")])
+spawn_chance = 0.25
 
 [node name="hornet" type="CharacterBody2D" parent="." unique_id=2022605372]
+unique_name_in_owner = true
 scale = Vector2(0.5, 0.5)
 collision_layer = 2
 motion_mode = 1
@@ -166,12 +176,15 @@ polygon = PackedVector2Array(-32, -22, -4, 54, 14, 44, 44, -14, 36, -58, -14, -5
 
 [node name="Camera2D" type="Camera2D" parent="hornet" unique_id=317446874]
 position = Vector2(0, -34)
-zoom = Vector2(2.5, 2.5)
+scale = Vector2(2.5, 2.5)
+offset = Vector2(0, 300)
 script = ExtResource("6_13mug")
 
 [node name="vignette" type="Node2D" parent="hornet/Camera2D" unique_id=459098546]
-visible = false
+unique_name_in_owner = true
 z_index = 4000
+position = Vector2(0, 25)
+scale = Vector2(1, 1.5)
 
 [node name="ColorRect" type="ColorRect" parent="hornet/Camera2D/vignette" unique_id=167135808]
 material = SubResource("CanvasItemMaterial_0hhvv")
@@ -180,6 +193,7 @@ offset_top = -432.0
 offset_right = 770.0
 offset_bottom = 432.0
 color = Color(1, 1, 1, 0.011)
+metadata/_edit_lock_ = true
 
 [node name="Sprite2D" type="Sprite2D" parent="hornet/Camera2D/vignette" unique_id=1862511462]
 use_parent_material = true
@@ -187,6 +201,7 @@ position = Vector2(-780, -432)
 scale = Vector2(0.85, 0.85)
 texture = ExtResource("7_nlhhe")
 centered = false
+metadata/_edit_lock_ = true
 
 [node name="Sprite2D4" type="Sprite2D" parent="hornet/Camera2D/vignette" unique_id=120344098]
 use_parent_material = true
@@ -195,6 +210,7 @@ scale = Vector2(0.85, 0.85)
 texture = ExtResource("7_nlhhe")
 centered = false
 flip_v = true
+metadata/_edit_lock_ = true
 
 [node name="Sprite2D2" type="Sprite2D" parent="hornet/Camera2D/vignette" unique_id=649831590]
 use_parent_material = true
@@ -203,6 +219,7 @@ scale = Vector2(0.85, 0.85)
 texture = ExtResource("7_nlhhe")
 centered = false
 flip_h = true
+metadata/_edit_lock_ = true
 
 [node name="Sprite2D3" type="Sprite2D" parent="hornet/Camera2D/vignette" unique_id=1060254298]
 use_parent_material = true
@@ -212,11 +229,12 @@ texture = ExtResource("7_nlhhe")
 centered = false
 flip_h = true
 flip_v = true
+metadata/_edit_lock_ = true
 
 [node name="hud" type="Node2D" parent="hornet/Camera2D" unique_id=723450237]
 z_index = 4004
 material = SubResource("CanvasItemMaterial_3f7oh")
-position = Vector2(-638, -352)
+position = Vector2(-640, -94.4)
 scale = Vector2(0.9, 0.9)
 
 [node name="crest" type="Sprite2D" parent="hornet/Camera2D/hud" unique_id=1566068408]
@@ -254,15 +272,16 @@ texture_progress = SubResource("AtlasTexture_ofyar")
 texture_progress_offset = Vector2(9.196, 10)
 tint_over = Color(1, 1, 1, 0)
 
-[node name="fpscounter" type="Label" parent="hornet/Camera2D/hud" unique_id=2003592505]
+[node name="counter" type="Label" parent="hornet/Camera2D/hud" unique_id=2003592505]
 material = ExtResource("13_r3x11")
-offset_left = 160.0
-offset_top = 48.8889
-offset_right = 269.0
-offset_bottom = 71.8889
+offset_left = 143.55556
+offset_top = 36.444458
+offset_right = 566.55554
+offset_bottom = 71.44446
 theme_override_fonts/font = ExtResource("14_calp8")
-text = "FPS: %02.01d"
-script = ExtResource("15_mgclo")
+text = "FPS: %02.01d
+depth: %03.03f leagues under the Seas of Sorrow"
+script = ExtResource("22_d1lri")
 
 [node name="postproc" type="ColorRect" parent="hornet/Camera2D" unique_id=166551721]
 editor_description = "breaks all my other shaders unfortunately
@@ -338,3 +357,6 @@ sounds = Dictionary[StringName, AudioStream]({
 &"run": ExtResource("44_jvquy"),
 &"threadstorm": ExtResource("45_6prc0")
 })
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1796099648]
+color = Color(0.9374293, 0.962509, 0.9599537, 1)

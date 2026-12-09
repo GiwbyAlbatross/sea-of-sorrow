@@ -3,6 +3,7 @@ extends Area2D
 
 @export var sprite: Texture2D
 @export var parent_scene := 'res://sos-civilised.tscn'
+@export var respawn_point: Vector2
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -11,9 +12,18 @@ func _ready() -> void:
 
 func _murder(body: CollisionObject2D) -> void:
 	if '__magic_is_hornet__' in body:
+		body.get_node('Camera2D/vignette').visible = true
 		# do murder
+		GameplayGlobals.hornet_should_move = true
+		GameplayGlobals.hornet_should_move_to = respawn_point
 		get_tree().change_scene_to_file(parent_scene)
-		GameplayGlobals.run_on_next_load.connect(func (hornet: Hornet): hornet.get_node('voice').play_by_name(&'die', 0.0, 0.01, 1.0, true))
+		var func_ = func (hornet: Hornet):
+			hornet.get_node('voice').play_by_name(&'die', 0.0, 0.01, 1.0, true)
+			for conn in GameplayGlobals.run_on_next_load.get_connections():
+				GameplayGlobals.run_on_next_load.disconnect(conn['callable']) # okay so this is really janky and it means this can only be used once per transition
+		GameplayGlobals.run_on_next_load.connect(
+			func_
+		)
 
 func _in_new_scene(hornet: Hornet) -> void:
 	print("running from new scene")

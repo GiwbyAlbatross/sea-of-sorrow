@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://ccsh5tfrspnec" path="res://scripts/flying_gorilla_obstacle_2d.gd" id="1_0jslm"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_oh2bh"]
-size = Vector2(100, 1)
+size = Vector2(100, 50)
 
 [node name="FlyingGorillaObstacle2D" type="Area2D" unique_id=729944413]
 collision_mask = 10
@@ -11,7 +11,8 @@ monitorable = false
 script = ExtResource("1_0jslm")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=983439860]
+flip_v = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=407200788]
-position = Vector2(0, -45)
+position = Vector2(0, -25)
 shape = SubResource("RectangleShape2D_oh2bh")

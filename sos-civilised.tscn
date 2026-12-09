@@ -1213,6 +1213,7 @@ debug_color = Color(0.22077179, 0.5105575, 1, 0.41960785)
 
 [node name="SceneChangerRight" parent="." unique_id=1213911612 instance=ExtResource("4_w5d72")]
 position = Vector2(1397, 562)
+target_scene = "uid://dl0gwakwkx76e"
 target_position = Vector2(1431, 222)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="SceneChangerRight" unique_id=2066944376]
