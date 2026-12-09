@@ -5,7 +5,8 @@ There is no intention to pass this off as genuine silksong. This is a fan reimpl
 # Sea of Sorrow
 
 > "We had so much fun making Sea of Sorrow, we decided to turn it into a seperate game!"
- -- Fictional Team Cherry and every comment on the Sea of Sorroww trailer video
+
+ – Fictional Team Cherry and every comment on the Sea of Sorrow trailer video
 
 ![Hollow Knight: Janksong menu screen](assets/menu.png)
 
