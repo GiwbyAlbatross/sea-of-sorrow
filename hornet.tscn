@@ -297,7 +297,12 @@
 [ext_resource type="AudioStream" uid="uid://dsyngicqsh8ti" path="res://assets/Sounds/Player/Hornet_Dialogue_Generic_04.wav" id="272_7emqb"]
 [ext_resource type="AudioStream" uid="uid://wwqsymbw0ebj" path="res://assets/Sounds/Player/sound_cure.mp3" id="274_ofyar"]
 [ext_resource type="AudioStream" uid="uid://cm63e8h6l4jd8" path="res://assets/Sounds/Player/hurt.mp3" id="275_l6wcb"]
+[ext_resource type="Texture2D" uid="uid://q8vuna8leeo2" path="res://assets/Images/UI/button_hover_cursor.png" id="277_exa40"]
+[ext_resource type="Script" uid="uid://c74eibwflfbvq" path="res://scripts/pausemenu.gd" id="277_r5um8"]
 [ext_resource type="AudioStream" uid="uid://cbak7u2kyyqps" path="res://assets/Sounds/Player/sound_closeskill.mp3" id="278_lxmeu"]
+[ext_resource type="Script" uid="uid://cbesacguxq44v" path="res://scripts/continue_button.gd" id="278_uviyq"]
+[ext_resource type="Theme" uid="uid://cy6f0l28fpk8y" path="res://skong.theme" id="279_r5um8"]
+[ext_resource type="Script" uid="uid://dbcmusi7lnsxs" path="res://scripts/exit_button.gd" id="280_uviyq"]
 [ext_resource type="AudioStream" uid="uid://kc8rwt4lnerg" path="res://assets/Sounds/Player/bind1.wav" id="287_abcdv"]
 [ext_resource type="AudioStream" uid="uid://coimfckcv1l82" path="res://assets/Sounds/Player/waterwalk.mp3" id="287_xho7s"]
 [ext_resource type="AudioStream" uid="uid://cv4fp4fmkk76f" path="res://assets/Sounds/Player/waterland.mp3" id="288_uh6ny"]
@@ -1688,16 +1693,17 @@ script = ExtResource("266_drnk6")
 [node name="BackBufferCopy" type="BackBufferCopy" parent="Camera2D" unique_id=1687481544]
 visible = false
 z_index = 4039
-position = Vector2(-772, -438)
-copy_mode = 2
+scale = Vector2(7.68, 4.32)
 
 [node name="postproc" type="ColorRect" parent="Camera2D/BackBufferCopy" unique_id=435925926]
 editor_description = "breaks all my other shaders unfortunately
 TODO: fix tht (duh)"
 z_index = 4040
 material = SubResource("ShaderMaterial_bwtfk")
-offset_right = 1548.0
-offset_bottom = 880.0
+offset_left = -100.78125
+offset_top = -105.09259
+offset_right = 107.031235
+offset_bottom = 101.388885
 
 [node name="dialogue" type="Node2D" parent="Camera2D" unique_id=243423154]
 z_index = 4044
@@ -1739,6 +1745,94 @@ script = ExtResource("271_avwwb")
 
 [node name="gui" type="Node2D" parent="Camera2D" unique_id=1003216483]
 z_index = 4096
+
+[node name="pausemenu" type="ColorRect" parent="Camera2D/gui" unique_id=609756326]
+visible = false
+material = ExtResource("265_drnk6")
+offset_left = -768.0
+offset_top = -432.0
+offset_right = 768.0
+offset_bottom = 432.0
+color = Color(0.11207495, 0.11207495, 0.11207495, 0.624)
+script = ExtResource("277_r5um8")
+
+[node name="ContinueButton" type="TextureButton" parent="Camera2D/gui/pausemenu" unique_id=512888807]
+use_parent_material = true
+layout_mode = 0
+offset_left = 528.0
+offset_top = 356.0
+offset_right = 1028.0
+offset_bottom = 428.0
+texture_hover = ExtResource("277_exa40")
+ignore_texture_size = true
+script = ExtResource("278_uviyq")
+
+[node name="Label" type="Label" parent="Camera2D/gui/pausemenu/ContinueButton" unique_id=1961358242]
+use_parent_material = true
+layout_mode = 0
+offset_left = -20.0
+offset_right = 480.0
+offset_bottom = 72.0
+theme = ExtResource("279_r5um8")
+text = "CONTINUE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="therearenosettings2" type="TextureButton" parent="Camera2D/gui/pausemenu" unique_id=283465500]
+use_parent_material = true
+layout_mode = 0
+offset_left = 528.0
+offset_top = 434.0
+offset_right = 1028.0
+offset_bottom = 506.0
+texture_hover = ExtResource("277_exa40")
+ignore_texture_size = true
+
+[node name="Label" type="Label" parent="Camera2D/gui/pausemenu/therearenosettings2" unique_id=1305169415]
+use_parent_material = true
+layout_mode = 0
+offset_left = -20.0
+offset_right = 480.0
+offset_bottom = 72.0
+theme = ExtResource("279_r5um8")
+text = "THERE ARE NO SETTINGS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="QuitButton" type="TextureButton" parent="Camera2D/gui/pausemenu" unique_id=582141124]
+use_parent_material = true
+layout_mode = 0
+offset_left = 528.0
+offset_top = 510.0
+offset_right = 1028.0
+offset_bottom = 582.0
+texture_hover = ExtResource("277_exa40")
+ignore_texture_size = true
+script = ExtResource("280_uviyq")
+
+[node name="Label" type="Label" parent="Camera2D/gui/pausemenu/QuitButton" unique_id=1993676702]
+use_parent_material = true
+layout_mode = 0
+offset_left = -20.0
+offset_right = 480.0
+offset_bottom = 72.0
+theme = ExtResource("279_r5um8")
+text = "QUIT TO TITLE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="Camera2D/gui/pausemenu/QuitButton" unique_id=62040802]
+use_parent_material = true
+layout_mode = 0
+offset_left = -20.0
+offset_top = 30.0
+offset_right = 480.0
+offset_bottom = 102.0
+theme = ExtResource("279_r5um8")
+theme_override_font_sizes/font_size = 16
+text = "(btw it doesn't save)"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="PointLight2D" type="PointLight2D" parent="." unique_id=308689779]
 energy = 0.6

@@ -48,6 +48,7 @@
 [ext_resource type="PackedScene" uid="uid://dpie12xredaa" path="res://env-objects/inverse_music_box_reward_pillar_0008.tscn" id="24_rawts"]
 [ext_resource type="PackedScene" uid="uid://r6mcw24owmc" path="res://env-objects/civilised-floor.tscn" id="25_dcfg1"]
 [ext_resource type="Texture2D" uid="uid://d2hy4mj0kg3bc" path="res://assets/Images/Environment/SeaOfSorrow-civilised/core_birdcage_lock_staues_0000_dias_floor.png" id="26_1xiqp"]
+[ext_resource type="Texture2D" uid="uid://2bb0ujfu7u3f" path="res://assets/Images/Environment/SeaOfSorrow/Coral_Stone_0005_arch.png" id="26_4oxxv"]
 [ext_resource type="Texture2D" uid="uid://bo0l60altmnho" path="res://assets/Images/Environment/SeaOfSorrow-civilised/core_lift_lock_0000_1_rod.png" id="26_076a7"]
 [ext_resource type="PackedScene" uid="uid://drhlafqfpsu7i" path="res://env-objects/manmade_spikes.tscn" id="27_06dvf"]
 [ext_resource type="Texture2D" uid="uid://b0vuqxa746rl1" path="res://assets/Images/Environment/SeaOfSorrow-civilised/innerworks_trapdoor_0006_1.png" id="27_471r4"]
@@ -82,13 +83,16 @@ shader_parameter/gradient = SubResource("GradientTexture1D_56pbd")
 shader_parameter/alpha_factor = 0.83
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dnxlx"]
-size = Vector2(2, 78)
+size = Vector2(21, 78)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5ga27"]
+size = Vector2(20, 1980)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_i6k0q"]
 size = Vector2(300, 493)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hcpwh"]
-size = Vector2(200, 580)
+size = Vector2(200, 1890)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rawts"]
 size = Vector2(20, 500)
@@ -216,7 +220,7 @@ collision_layer = 0
 collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/RespawnPointSetter2D" unique_id=261512395]
-position = Vector2(0, 29)
+position = Vector2(-59, 30)
 shape = SubResource("RectangleShape2D_dnxlx")
 
 [node name="DamagingArea2D" parent="world-bg" unique_id=921165837 instance=ExtResource("4_41y2s")]
@@ -226,6 +230,18 @@ rotation = 1.5708
 [node name="world-fg" type="Node2D" parent="world-bg" unique_id=1779375903]
 position = Vector2(-2648, -1112)
 scale = Vector2(0.25, 0.25)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="world-bg/world-fg" unique_id=2086637528]
+position = Vector2(24128, 4496)
+scale = Vector2(4, 4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world-fg/StaticBody2D" unique_id=1573397914]
+position = Vector2(0, -886)
+shape = SubResource("RectangleShape2D_5ga27")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="world-bg/world-fg/StaticBody2D" unique_id=1813050555]
+position = Vector2(3532, -2664)
+shape = SubResource("RectangleShape2D_5ga27")
 
 [node name="CanvasGroup_009" type="CanvasGroup" parent="world-bg/world-fg" unique_id=1611827409]
 position = Vector2(17616, 4448)
@@ -391,6 +407,7 @@ scale = Vector2(4, 4)
 position = Vector2(-1504, -2912)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world-fg/CanvasGroup_001/RespawnPointSetter2D" unique_id=808976160]
+position = Vector2(0, -655)
 shape = SubResource("RectangleShape2D_hcpwh")
 
 [node name="RandomCoral2D" parent="world-bg/world-fg/CanvasGroup_001" unique_id=1087404466 instance=ExtResource("8_dnxlx")]
@@ -448,6 +465,38 @@ position = Vector2(-2928, -3216)
 
 [node name="thin-pillar_002" parent="world-bg/world-fg/CanvasGroup_002" unique_id=847299940 instance=ExtResource("7_dnxlx")]
 position = Vector2(-2928, 336)
+
+[node name="NatualSpikes (DamagingArea2D)" parent="world-bg/world-fg/CanvasGroup_002" unique_id=1397805737 instance=ExtResource("4_41y2s")]
+position = Vector2(-1872, -5040)
+rotation = 0.48869222
+scale = Vector2(3.9999998, 3.9999998)
+
+[node name="NatualSpikes (DamagingArea2D)2" parent="world-bg/world-fg/CanvasGroup_002" unique_id=163113053 instance=ExtResource("4_41y2s")]
+position = Vector2(-2144, -5184)
+rotation = 0.48869225
+scale = Vector2(3.9999995, 3.9999995)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="world-bg/world-fg/CanvasGroup_002" unique_id=749616047]
+position = Vector2(-2944, -3824)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="world-bg/world-fg/CanvasGroup_002/StaticBody2D" unique_id=1465958402]
+polygon = PackedVector2Array(-32, 288, 64, 288, 128, 224, 128, 112, 416, -64, 416, -192, 672, -336, 672, -480, 944, -640, 944, -784, 1232, -976, 592, -1392, 560, -608, 128, -608, -32, -1424)
+
+[node name="CoralStone0005Arch" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_002/StaticBody2D" unique_id=1503297986]
+position = Vector2(208, 96)
+texture = ExtResource("26_4oxxv")
+
+[node name="CoralStone0005Arch2" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_002/StaticBody2D" unique_id=340268936]
+position = Vector2(496, -208)
+texture = ExtResource("26_4oxxv")
+
+[node name="CoralStone0005Arch3" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_002/StaticBody2D" unique_id=232503892]
+position = Vector2(752, -496)
+texture = ExtResource("26_4oxxv")
+
+[node name="CoralStone0005Arch4" type="Sprite2D" parent="world-bg/world-fg/CanvasGroup_002/StaticBody2D" unique_id=318064585]
+position = Vector2(1040, -800)
+texture = ExtResource("26_4oxxv")
 
 [node name="CanvasGroup_000" type="CanvasGroup" parent="world-bg/world-fg" unique_id=1212282628]
 
@@ -895,7 +944,7 @@ scale = Vector2(0.2, 0.2)
 position = Vector2(-1240, -395)
 
 [node name="conchfly2" parent="entities" unique_id=1684489568 instance=ExtResource("16_pkhyt")]
-position = Vector2(-2500, -355)
+position = Vector2(7859.9995, -5670)
 
 [node name="conchfly3" parent="entities" unique_id=863141200 instance=ExtResource("16_pkhyt")]
 position = Vector2(-3915, -550)
@@ -979,6 +1028,20 @@ position = Vector2(-312, -504)
 scale = Vector2(0.5, 0.5)
 
 [node name="CanvasGroup_000" type="CanvasGroup" parent="world-fg" unique_id=711056705]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="world-fg/CanvasGroup_000" unique_id=1085098979]
+position = Vector2(-3624, -1296)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="world-fg/CanvasGroup_000/StaticBody2D" unique_id=1117281165]
+polygon = PackedVector2Array(48, 1380, 52, -3376, 576, -3484, 672, -3700, 20, -3588, -4, -1848, -4, 1384)
+
+[node name="Label" type="Label" parent="world-fg/CanvasGroup_000/StaticBody2D/CollisionPolygon2D" unique_id=1462490438]
+offset_left = 176.0
+offset_top = -3544.0
+offset_right = 390.0
+offset_bottom = -3495.0
+text = "yes this is an invisible wall
+i dare you to get around it"
 
 [node name="CanvasGroup_002" type="Node2D" parent="world-fg" unique_id=1459498026]
 

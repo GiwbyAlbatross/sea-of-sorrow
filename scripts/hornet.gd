@@ -309,7 +309,7 @@ func _combat(delta: float) -> void:
 			if anim.animation == &'attackdown' and !('__magic_no_pogo__' in entity):
 				print("bouncing because of ", entity)
 				anim.play("attackbounce")
-				#velocity *= 0.01
+				velocity *= 0.9 # breaks pogoing
 				velocity.y = SPRINT_JUMP_VELOCITY
 				attack_cooldown *= 0.1
 			attackingEntites.append(entity)
@@ -322,7 +322,7 @@ func _combat(delta: float) -> void:
 			if anim.animation == &'attackdown' and !('__magic_no_pogo__' in entity):
 				print("bouncing because of ", entity)
 				anim.play("attackbounce")
-				#velocity *= 0.01
+				velocity *= 0.9
 				velocity.y = SPRINT_JUMP_VELOCITY
 				attack_cooldown *= 0.05
 			if 'dmg' in entity:
@@ -334,9 +334,9 @@ func _combat(delta: float) -> void:
 		for entity in attackingEntites:
 			print("attacking: ", entity)
 			if entity == self:
-				entity.velocity -= velocity * 0.1
-				entity.velocity.x -= facing * SPEED / 3
-				#entity.velocity.y += JUMP_VELOCITY / 3
+				velocity *= 0.9
+				velocity.x -= facing * SPEED / 3
+				#velocity.y += JUMP_VELOCITY / 3
 				continue
 			#if !('__magic_no_pogo__' in entity):
 			#	should_pogo = true
@@ -374,7 +374,7 @@ func _combat(delta: float) -> void:
 	elif threadstorm_timer > -1.0:
 		attacks.get_node('threadstorm/AnimatedSprite2D').play('default')
 
-func _interact(delta: float) -> void:
+func _interact(_delta: float) -> void:
 	if Input.is_action_just_pressed("interact"):
 		velocity *= 0.0
 		if dialogue != null:

@@ -16,6 +16,7 @@ func _murder(body: CollisionObject2D) -> void:
 		# do murder
 		GameplayGlobals.hornet_should_move = true
 		GameplayGlobals.hornet_should_move_to = respawn_point
+		GameplayGlobals.hornet_hp -= 1 # no dmg function carp on this as there is no active `Hornet`
 		get_tree().change_scene_to_file(parent_scene)
 		var func_ = func (hornet: Hornet):
 			hornet.get_node('voice').play_by_name(&'die', 0.0, 0.01, 1.0, true)

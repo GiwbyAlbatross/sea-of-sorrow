@@ -44,6 +44,8 @@ func _on_dmg(amt: float) -> void:
 		hp -= amt
 		dmg_cooldown = sqrt(amt)
 	anim.self_modulate = Color(100.1, 100.1, 100.1, 2.0)
+	if hp < 0.0:
+		queue_free()
 
 
 func _process(delta: float) -> void:

@@ -185,10 +185,12 @@ texture = ExtResource("2_ouk20")
 [node name="music" type="AudioStreamPlayer" parent="." unique_id=1047653441]
 stream = ExtResource("13_g7jxm")
 autoplay = true
+bus = &"music"
 parameters/looping = true
 
 [node name="atmos" type="AudioStreamPlayer" parent="." unique_id=2002662879]
 stream = ExtResource("14_jspdm")
 volume_db = -15.167
 autoplay = true
+bus = &"ambience"
 parameters/looping = true
