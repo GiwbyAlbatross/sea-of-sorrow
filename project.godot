@@ -12,7 +12,7 @@ config_version=5
 
 config/name="Hollow Knight: Janksong"
 config/description="SEA OF SORROW"
-config/version="v0.2-alpha"
+config/version="v1.0"
 run/main_scene="uid://cuxmmk23yujp7"
 config/features=PackedStringArray("4.8", "Mobile")
 run/max_fps=60
