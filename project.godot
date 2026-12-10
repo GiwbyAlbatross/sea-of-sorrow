@@ -21,6 +21,10 @@ boot_splash/image="uid://c7c6xekc2tuj5"
 config/icon="uid://bfjguukj33v2p"
 boot_splash/minimum_display_time=1500
 
+[audio]
+
+buses/default_bus_layout="uid://cg84xkt5ns8nw"
+
 [autoload]
 
 GameplayGlobals="*res://scripts/gameplay_globals.gd"
@@ -550,6 +554,7 @@ dialogue_next={
 2d_render/layer_1="world/hornet"
 2d_render/layer_2="hornet"
 2d_render/layer_3="dust/particles"
+2d_render/layer_4="loretablet"
 2d_physics/layer_1="world"
 2d_physics/layer_2="entities"
 2d_physics/layer_3="interact"

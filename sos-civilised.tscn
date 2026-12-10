@@ -57,7 +57,11 @@
 [ext_resource type="Texture2D" uid="uid://daaobshkregod" path="res://assets/Images/Environment/SeaOfSorrow-civilised/cog_pillar_basic_0007_1_side_thin.png" id="43_n6rf5"]
 [ext_resource type="PackedScene" uid="uid://ddloc8bpij4e2" path="res://env-objects/thin_pillar.tscn" id="50_vv233"]
 [ext_resource type="PackedScene" uid="uid://2ffpty4qe0h5" path="res://env-objects/water.tscn" id="54_fkygr"]
+[ext_resource type="Script" uid="uid://2mw1bswhlgne" path="res://scripts/scroll.gd" id="55_8pv3r"]
+[ext_resource type="Texture2D" uid="uid://dnlqx3cvyyb6v" path="res://assets/Images/Environment/SeaOfSorrow-civilised/scrolls_02.png" id="55_iocwa"]
+[ext_resource type="Theme" uid="uid://cy6f0l28fpk8y" path="res://skong.theme" id="57_5l61v"]
 [ext_resource type="PackedScene" uid="uid://db6urt6mqv8sf" path="res://env-objects/water_sparkle.tscn" id="57_6472a"]
+[ext_resource type="Texture2D" uid="uid://delasqwux660t" path="res://assets/Images/Environment/SeaOfSorrow-civilised/unrolled_scroll_01.png" id="58_r1h5w"]
 [ext_resource type="AudioStream" uid="uid://bdvtly5rsc6si" path="res://assets/Sounds/music/H129-25 ward.wav" id="59_fwyx5"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_3vokg"]
@@ -112,6 +116,9 @@ shader_parameter/sat_variance = 0.0
 shader_parameter/val_center = 1.0
 shader_parameter/val_variance = 0.0
 shader_parameter/seed_offset = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8pv3r"]
+size = Vector2(108.94263, 71.45929)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_rfqis"]
 shader = ExtResource("8_vfx6f")
@@ -789,6 +796,299 @@ draw_order = 0
 process_material = SubResource("ShaderMaterial_vl4pc")
 script = ExtResource("11_vl4pc")
 
+[node name="Scrolls02" type="Area2D" parent="world-bg/world/fx" unique_id=1118010485]
+editor_description = "Plasmium
+
+    For the content pack, released on 20 April 2018, see Plasmium (Content Pack).
+
+    For the breakable objects, see Plasmium Cocoon or Plasmium Cocoon.
+
+There is an echo also of other infections I have witnessed. I wonder at the meaning of it all... or if I am perhaps imagining similarities where there are none.
+– Hornet
+
+Plasmium, also known as Lifeblood or Liquid Lifeseed,[1] is a mysterious substance in Hollow Knight. It also serves as a minor antagonistic force in Hollow Knight: Silksong, leading to strange mutations and aberrations in the Wormways.
+Contents
+
+    Mechanics
+    Plasmium Sources
+    Background
+    In-Game Events
+    Manifestation
+    Abyss Creature
+    Gallery
+    Names in Other Languages
+    References
+
+Mechanics
+
+Plasmium serves as \"bonus health\", providing extra masks that don't regenerate. They can't be healed during combat, but they're useful as a buffer to take extra damage. Sitting on a Bench removes all Plasmium masks. However, any charms that add will immediately replenish them. In Hollow Knight, entering a dream or exiting Pantheons will reset all .
+
+In Hollow Knight, when the Hiveblood and Joni's Blessing charms are equipped, the most recently damaged may regenerate over time. Similarly, in Hollow Knight: Silksong, when Hornet is plasmified, masks will regenerate over time. While plasmified, Hornet's Bind only heals 1 .
+Plasmium Sources
+Hollow Knight
+A Plasmium Cocoon found along the climb up to Bardoon
+
+    Plasmium Cocoons spawn 2–5 Lifeseeds depending on the cocoon, each of which can be killed and absorbed to gain .
+    The Plasmium Heart Charm adds when resting at a bench.
+    The Plasmium Core Charm adds when resting at a bench.
+    The Joni's Blessing Charm changes all Masks into Plasmium Masks and increases the total number of Masks by 40%.
+        When paired with the Hiveblood Charm, Plasmium Masks slowly regenerate after taking damage.
+
+Hollow Knight: Silksong
+
+    Plasmium Cocoons spawn 2 Winged Lifeseeds, each of which can be killed and absorbed to gain .
+    The Plasmium Phial adds per use, up to a maximum of 6 times with maximum tool capacity, or 7 with the Steel Soul Exclusive Content Shell Satchel.
+        The Plasmium Gland endlessly refills the Plasmium Phial whenever one is crafted by resting at a bench.
+    After gaining 9x , Hornet becomes plasmified, replacing her normal Masks with regenerating Masks.
+
+Background
+Hollow Knight
+
+In Hallownest, Salubra describes consuming Plasmium as \"a bit of a taboo\".[2] Blue Child Joni was able to grant a blessing to transfigure a bug's vital fluids into Plasmium and was seen as a heretic.[3] Plasmium spread all around her tomb in Joni's Repose. The substance was once allowed to flourish in the caves of Hallownest, leading to mutations.[4]
+Hollow Knight: Silksong
+
+Plasmium is known as Plasmium in Pharloom. The substance is not native to the region,[5] but was first brought there by Alchemist Zylotol under the instruction of his master, who discovered it hidden deep in salt-stricken waters at the farthest edge of the kingdom. She directed Zylotol to bring Plasmium to the Wormways so that he could study how it flourishes in a foreign place.[6] Here, Zylotol, with his assistant Zango, injected Plasmium into the local flora and fauna to test its effects.[7] Zango later died in the Wormways while carrying out Alchemist Zylotol's instructions to plant Plasmium buds in the caves.[8]
+In-Game Events
+Hollow Knight: Silksong
+Alchemist Zylotol's room, post-mutation
+
+Plasmium (referred to as Plasmium) can be found in the Wormways, accessible with a Simple Key. During the events of Act 3, this section of the Wormways becomes overrun with Plasmium, and the previous enemies become visibly and dangerously mutated, bloated, and dripping with Plasmified blood. Hornet notices a similarity with the Infection but says that it may be a coincidence.[9]
+
+Alchemist Zylotol can be found here, studying Plasmium and its effects on the environment. He gives Hornet the Alchemist's Assistant wish.
+
+After the Plasmium spreads, Zylotol becomes visibly mutated and exhibits mental abnormalities, disregarding his own health.[10] He will now give Hornet the Advanced Alchemy wish, with his very own Plasmium Gland as a reward. Resting on a bench elsewhere and coming back will reveal he has fallen to the ground and is responsive only to the Needolin.
+Assistant Zango's room, pre-mutation
+
+Zylotol's assistant, Zango, can also be found in a secret room at the bottom of the Wormways. He died sometime before the events of the game and has Plasmium veins growing around his body. After Plasmium overtakes the Wormways, it re-animates his body.[11] Zango can be fought in this state, though he has no dialogue and exhibits no clear signs of lucidity.
+Manifestation
+A Plasmium Cocoon carrying several Lifeseeds
+
+Unlike the Infection, Plasmium seems to primarily exist physically, most notably in the form of small, scuttling creatures called Lifeseeds or their winged equivalents, found nesting in Plasmium Cocoons, which shake and produce a quiet chirping sound every now and then, indicating the presence of said small creatures. These cocoons start out as small Plasmium buds, and eventually mature into Plasmium Cocoons.[8]
+
+Blue veins and butterfly-like protrusions can always be found leading to large concentrations of Plasmium, especially in the Wormways and the Abyss. They are often sustained by nearby Plasmium buds, withering and turning grey once the Plasmium is extracted from the bud. They appear similarly to plants, with one of the butterfly-like protrusions in Assistant Zango's room growing bigger when exposed to light, and also resemble the veins of the Infection seen around the Ancient Basin or the Infected Crossroads.
+
+When imbibed, Plasmium will empower the user, healing and strengthening their shell.[12] Plasmium can be consumed in liquid form, injected into the body, or even infused via the use of a charm. Though drinking the substance is considered somewhat taboo in Hallownest,[2] with its users like Joni even being considered heretics, it is said to be quite tasty and to improve constitution.[13] Alchemist Zylotol describes Plasmium injections as feeling exquisitely good.[14]
+Mutation
+A regular Grom, mutated by Plasmium into a Plasmidas
+
+Despite its beneficial effects, an excess of Plasmium can mutate the user's shell, as seen when Hornet or enemies in the Wormways become plasmified. Perhaps on account of being made to contain the Infection, The Knight is seemingly immune to this effect.
+
+In its later stages, there are many visible signs of mutation:
+
+    Severe bloating of the shell.
+    Plasmium veins growing from the body.[15]
+    Visible tumour-like growths of Plasmium, as seen with the Plasmidas.
+    Glowing blue liquid visible in the eyes and mouth, and even through the shell.
+
+As seen in the Wormways with Plasmified Zango, Plasmium can even animate the dead, though it is unclear if their mind also returns.
+
+Additionally, Plasmium is described as growing to reshape the world in its own image.[16]
+Mental
+Overgrowth of Plasmium in the Dream Realm
+
+Plasmium may overtake the minds of those afflicted by its mutation.[17] Mutated creatures may also have their sense of self-preservation twisted into the instinct to preserve Plasmium, with one mutation even developing the ability to scent out Plasmium.[18][19] They do, however, seem to preserve their sense of self.[10]
+
+Plasmium has some ability to manifest in dreams, as evidenced by its presence in the Godhome and by the room with the Plasmium Core Charm being a dream. It is unclear how strongly Plasmium is correlated with dreams.
+Abyss Creature
+The Abyss Creature's head.
+
+The Abyss Creature, a massive, multi-eyed head, can be seen in the Plasmium Chamber in the Abyss. The inside of the chamber is itself a dream with bright-blue hues and is full of Plasmium plants. At the end of the chamber are the Plasmium Core Charm and the Abyss Creature.
+
+The Abyss Creature can also be seen within the Godhome, in the room with the blue dreamcatcher.
+
+In both locations, it makes no noise and cannot be interacted with in any way. It is referred to in the game files as \"Abyss Creature\", though only the head sprite exists for it. Any specific relations to Plasmium or the rest of the events in Pharloom are, as of yet, unknown. "
+position = Vector2(1510, -10)
+collision_layer = 4
+collision_mask = 12
+script = ExtResource("55_8pv3r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/fx/Scrolls02" unique_id=250377163]
+position = Vector2(19.528687, 3.4999905)
+shape = SubResource("RectangleShape2D_8pv3r")
+
+[node name="Scrolls02" type="Sprite2D" parent="world-bg/world/fx/Scrolls02" unique_id=400677132]
+position = Vector2(1, 1)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("55_iocwa")
+
+[node name="text" type="Node2D" parent="world-bg/world/fx/Scrolls02" unique_id=1536163285]
+visible = false
+z_index = 128
+position = Vector2(53, 14)
+scale = Vector2(0.25, 0.25)
+script = ExtResource("14_4mfvi")
+scroll_scale = Vector2(1.2, 1.2)
+
+[node name="TextEdit" type="TextEdit" parent="world-bg/world/fx/Scrolls02/text" unique_id=525848113]
+light_mask = 12
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = -340.0
+offset_top = -588.0
+offset_right = 412.0
+offset_bottom = 348.0
+grow_vertical = 2
+theme = ExtResource("57_5l61v")
+theme_override_colors/background_color = Color(0.2, 0.1376, 0.044000007, 0.49019608)
+theme_override_colors/current_line_color = Color(0.25, 0.25, 0.26, 0.8)
+text = "PLASMIUM
+
+    For the content pack, released on 20 April 2018, see Lifeblood (Content Pack).
+
+    For the breakable objects, see Lifeblood Cocoon or Plasmium Cocoon.
+
+\"There is an echo also of other infections I have witnessed. I wonder at the meaning of it all... or if I am perhaps imagining similarities where there are none.\"
+– Hornet
+
+Plasmium, also known as Lifeblood or Liquid Lifeseed,[1] is a mysterious substance in Hollow Knight. It also serves as a minor antagonistic force in Hollow Knight: Silksong, leading to strange mutations and aberrations in the Wormways.
+
+CONTENTS
+
+    Mechanics
+    Lifeblood Sources
+    Background
+    In-Game Events
+    Manifestation
+    Abyss Creature
+    Gallery
+    Names in Other Languages
+    References
+
+MECHANICS
+
+Lifeblood serves as \"bonus health\", providing extra masks that don't regenerate. They can't be healed during combat, but they're useful as a buffer to take extra damage. Sitting on a Bench removes all Plasmium masks. However, any charms that add them will immediately replenish them. In Hollow Knight, entering a dream or exiting Pantheons will reset all .
+
+In Hollow Knight, when the Hiveblood and Joni's Blessing charms are equipped, the most recently damaged may regenerate over time. Similarly, in Hollow Knight: Silksong, when Hornet is plasmified, masks will regenerate over time. While plasmified, Hornet's Bind only heals 1 .
+
+PLASMIUM SOURCES
+
+Hollow Knight
+A Lifeblood Cocoon found along the climb up to Bardoon
+
+    Lifeblood Cocoons spawn 2–5 Lifeseeds depending on the cocoon, each of which can be killed and absorbed to gain .
+    The Lifeblood Heart Charm adds when resting at a bench.
+    The Lifeblood Core Charm adds when resting at a bench.
+    The Joni's Blessing Charm changes all Masks into Lifeblood Masks and increases the total number of Masks by 40%.
+        When paired with the Hiveblood Charm, Lifeblood Masks slowly regenerate after taking damage.
+
+Hollow Knight: Silksong
+
+    Plasmium Cocoons spawn 2 Winged Lifeseeds, each of which can be killed and absorbed to gain .
+    The Plasmium Phial adds per use, up to a maximum of 6 times with maximum tool capacity, or 7 with the Steel Soul Exclusive Content Shell Satchel.
+        The Plasmium Gland endlessly refills the Plasmium Phial whenever one is crafted by resting at a bench.
+    After gaining 9x , Hornet becomes plasmified, replacing her normal Masks with regenerating Masks.
+
+BACKGROUND
+
+Hollow Knight
+
+In Hallownest, Salubra describes consuming Lifeblood as \"a bit of a taboo\".[2] Blue Child Joni was able to grant a blessing to transfigure a bug's vital fluids into Lifeblood and was seen as a heretic.[3] Lifeblood spread all around her tomb in Joni's Repose. The substance was once allowed to flourish in the caves of Hallownest, leading to mutations.[4]
+Hollow Knight: Silksong
+
+Lifeblood is known as Plasmium in Pharloom. The substance is not native to the region,[5] but was first brought there by Alchemist Zylotol under the instruction of his master, who discovered it hidden deep in salt-stricken waters at the farthest edge of the kingdom. She directed Zylotol to bring Plasmium to the Wormways so that he could study how it flourishes in a foreign place.[6] Here, Zylotol, with his assistant Zango, injected Plasmium into the local flora and fauna to test its effects.[7] Zango later died in the Wormways while carrying out Alchemist Zylotol's instructions to plant Plasmium buds in the caves.[8]
+
+IN-GAME EVENTS (spoiler alert)
+
+Hollow Knight: Silksong
+
+Lifeblood (referred to as Plasmium) can be found in the Wormways, accessible with a Simple Key. During the events of Act 3, this section of the Wormways becomes overrun with Plasmium, and the previous enemies become visibly and dangerously mutated, bloated, and dripping with Plasmified blood. Hornet notices a similarity with the Infection but says that it may be a coincidence.[9]
+
+Alchemist Zylotol can be found here, studying Plasmium and its effects on the environment. He gives Hornet the Alchemist's Assistant wish.
+
+After the Plasmium spreads, Zylotol becomes visibly mutated and exhibits mental abnormalities, disregarding his own health.[10] He will now give Hornet the Advanced Alchemy wish, with his very own Plasmium Gland as a reward. Resting on a bench elsewhere and coming back will reveal he has fallen to the ground and is responsive only to the Needolin.
+
+Zylotol's assistant, Zango, can also be found in a secret room at the bottom of the Wormways. He died sometime before the events of the game and has Plasmium veins growing around his body. After Plasmium overtakes the Wormways, it re-animates his body.[11] Zango can be fought in this state, though he has no dialogue and exhibits no clear signs of lucidity.
+
+MANIFESTATION
+
+Unlike the Infection, Plasmium seems to primarily exist physically, most notably in the form of small, scuttling creatures called Lifeseeds or their winged equivalents, found nesting in Plasmium Cocoons, which shake and produce a quiet chirping sound every now and then, indicating the presence of said small creatures. These cocoons start out as small Plasmium buds, and eventually mature into Plasmium Cocoons.[8]
+
+Blue veins and butterfly-like protrusions can always be found leading to large concentrations of Lifeblood, especially in the Wormways and the Abyss. They are often sustained by nearby Plasmium buds, withering and turning grey once the Plasmium is extracted from the bud. They appear similarly to plants, with one of the butterfly-like protrusions in Assistant Zango's room growing bigger when exposed to light, and also resemble the veins of the Infection seen around the Ancient Basin or the Infected Crossroads.
+
+When imbibed, Plasmium will empower the user, healing and strengthening their shell.[12] Plasmium can be consumed in liquid form, injected into the body, or even infused via the use of a charm. Though drinking the substance is considered somewhat taboo in Hallownest,[2] with its users like Joni even being considered heretics, it is said to be quite tasty and to improve constitution.[13] Alchemist Zylotol describes Plasmium injections as feeling exquisitely good.[14]
+
+MUTATION
+
+Despite its beneficial effects, an excess of Plasmium can mutate the user's shell, as seen when Hornet or enemies in the Wormways become plasmified. Perhaps on account of being made to contain the Infection, Vessels are seemingly immune to this effect. Thismay not to be the case for part-vessels.
+
+In its later stages, there are many visible signs of mutation:
+
+    Severe bloating of the shell.
+    Plasmium veins growing from the body.[15]
+    Visible tumour-like growths of Plasmium, as seen with the Plasmidas.
+    Glowing blue liquid visible in the eyes and mouth, and even through the shell.
+
+As seen in the Wormways with Plasmified Zango, Plasmium can even animate the dead, though it is unclear if their mind also returns (probably not).
+
+Additionally, Lifeblood is described as growing to reshape the world in its own image.[16]
+
+MENTAL
+
+Plasmium may overtake the minds of those afflicted by its mutation.[17] Mutated creatures may also have their sense of self-preservation twisted into the instinct to preserve Plasmium, with one mutation even developing the ability to scent out Plasmium.[18][19] They do, however, seem to preserve their sense of self.[10]
+
+Plasmium has some ability to manifest in dreams, as evidenced by its presence in the Godhome and by the room with the Lifeblood Core Charm being a dream. It is unclear how strongly Lifeblood is correlated with dreams.
+
+ABYSS CREATURE
+
+The Abyss Creature, a massive, multi-eyed head, can be seen in the Lifeblood Chamber in the Abyss. The inside of the chamber is itself a dream with bright-blue hues and is full of Lifeblood plants, but retains the physical makeup of the abyss and does not resemble Dream Boss dreams or Dreamer/Radiance dreams. At the end of the chamber are the Lifeblood Core Charm and the Abyss Creature. It is also present in the Godhome. Both of these instances are dreams, and we have no clue why it is visible in that hole in the lab where you can get to the void somehow.
+"
+editable = false
+context_menu_enabled = false
+emoji_menu_enabled = false
+shortcut_keys_enabled = false
+selecting_enabled = false
+deselect_on_focus_loss_enabled = false
+drag_and_drop_selection_enabled = false
+middle_mouse_paste_enabled = false
+empty_selection_clipboard_enabled = false
+wrap_mode = 1
+tab_input_mode = false
+virtual_keyboard_enabled = false
+minimap_draw = true
+
+[node name="UnrolledScroll01" type="Sprite2D" parent="world-bg/world/fx/Scrolls02/text" unique_id=989383780]
+light_mask = 5
+position = Vector2(-388, 16)
+scale = Vector2(3, 3)
+texture = ExtResource("58_r1h5w")
+
+[node name="UnrolledScroll01" type="Sprite2D" parent="world-bg/world/fx/Scrolls02/text/UnrolledScroll01" unique_id=1589596702]
+light_mask = 5
+position = Vector2(276, 0)
+texture = ExtResource("58_r1h5w")
+
+[node name="ColorRect" type="ColorRect" parent="world-bg/world/fx/Scrolls02/text/UnrolledScroll01/UnrolledScroll01" unique_id=511110175]
+offset_left = -14.666668
+offset_top = -201.33333
+offset_right = 14.666706
+offset_bottom = -116.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect" type="ColorRect" parent="world-bg/world/fx/Scrolls02/text/UnrolledScroll01" unique_id=74476931]
+offset_left = -14.666668
+offset_top = -201.33333
+offset_right = 14.666706
+offset_bottom = -116.0
+color = Color(0, 0, 0, 1)
+
+[node name="uilight" type="PointLight2D" parent="world-bg/world/fx/Scrolls02/text" unique_id=1577139826]
+position = Vector2(20, -212)
+scale = Vector2(1, 1.36)
+energy = 16.0
+range_item_cull_mask = 8
+texture = ExtResource("4_cunt0")
+texture_scale = 1.2
+metadata/_edit_lock_ = true
+
+[node name="dustlight" type="PointLight2D" parent="world-bg/world/fx/Scrolls02/text" unique_id=1279602398]
+position = Vector2(0, -191.99998)
+scale = Vector2(1, 1.36)
+color = Color(0.91987723, 0.87726736, 0.85410076, 1)
+range_item_cull_mask = 4
+texture = ExtResource("4_cunt0")
+texture_scale = 1.3
+metadata/_edit_lock_ = true
+
 [node name="entities" type="Node2D" parent="." unique_id=88675439]
 
 [node name="hornet" parent="." unique_id=330847587 instance=ExtResource("1_t3u2x")]
@@ -856,8 +1156,9 @@ texture = ExtResource("14_ee2ro")
 offset_left = 1583.0
 offset_top = -36.0
 offset_right = 2103.0
-offset_bottom = 375.0
+offset_bottom = 180.0
 color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
 
 [node name="MusicBoxFlatHallRoof00001" type="Sprite2D" parent="world-fg/CanvasGroup_001" unique_id=387491397]
 position = Vector2(333, 53)
@@ -907,6 +1208,34 @@ position = Vector2(1414, -153)
 rotation = 3.1415925
 scale = Vector2(0.5, -0.5)
 
+[node name="LeftArch002" parent="world-fg/CanvasGroup_000" unique_id=2079987296 instance=ExtResource("1_nneug")]
+position = Vector2(1868, 38)
+rotation = 3.1415925
+scale = Vector2(0.5, -0.5)
+
+[node name="ColorRect" type="ColorRect" parent="world-fg/CanvasGroup_000/LeftArch002" unique_id=1954949974]
+show_behind_parent = true
+offset_left = -522.8638
+offset_top = -203.99997
+offset_right = -78.29126
+offset_bottom = 27.99237
+color = Color(0, 0, 0, 1)
+
+[node name="0106_bell_tunnel_01_small12" parent="world-fg/CanvasGroup_000" unique_id=1116648629 instance=ExtResource("2_uxx65")]
+position = Vector2(1726, -55)
+rotation = 3.14159
+scale = Vector2(0.5, 0.5)
+
+[node name="0106_bell_tunnel_01_small13" parent="world-fg/CanvasGroup_000" unique_id=1400576791 instance=ExtResource("2_uxx65")]
+position = Vector2(1531, -55)
+rotation = 3.14159
+scale = Vector2(0.5, 0.5)
+
+[node name="0106_bell_tunnel_01_small14" parent="world-fg/CanvasGroup_000" unique_id=1179118129 instance=ExtResource("2_uxx65")]
+position = Vector2(1631, -55)
+rotation = 3.14159
+scale = Vector2(0.5, 0.5)
+
 [node name="DockPipe0013Lamp" parent="world-fg/CanvasGroup_000" unique_id=1841592218 instance=ExtResource("5_7egoj")]
 position = Vector2(1396, 208)
 scale = Vector2(0.25, 0.25)
@@ -921,7 +1250,7 @@ texture = ExtResource("26_mdi6k")
 [node name="CanvasGroup_005" type="CanvasGroup" parent="world-fg" unique_id=680212923]
 position = Vector2(1120, 0)
 
-[node name="0106_bell_tunnel_01_small4" parent="world-fg/CanvasGroup_005" unique_id=1116648629 instance=ExtResource("2_uxx65")]
+[node name="0106_bell_tunnel_01_small4" parent="world-fg/CanvasGroup_005" unique_id=1866520893 instance=ExtResource("2_uxx65")]
 position = Vector2(206, 126)
 rotation = 1.5707964
 scale = Vector2(0.5, 0.5)
@@ -934,9 +1263,19 @@ scale = Vector2(0.25, 0.25)
 position = Vector2(36, 69)
 scale = Vector2(0.5, 0.5)
 
-[node name="0106_bell_tunnel_01_small3" parent="world-fg/CanvasGroup_005" unique_id=1817856916 instance=ExtResource("2_uxx65")]
-position = Vector2(348, 24)
-rotation = 4.712389
+[node name="ColorRect" type="ColorRect" parent="world-fg/CanvasGroup_005" unique_id=385713072]
+offset_left = 349.0
+offset_top = 63.0
+offset_right = 843.0
+offset_bottom = 201.0
+color = Color(0, 0, 0, 1)
+
+[node name="triplefloor" parent="world-fg/CanvasGroup_005" unique_id=80810001 instance=ExtResource("16_ltbci")]
+position = Vector2(466, 70)
+scale = Vector2(0.5, 0.5)
+
+[node name="triplefloor2" parent="world-fg/CanvasGroup_005" unique_id=2039117145 instance=ExtResource("16_ltbci")]
+position = Vector2(692, 70)
 scale = Vector2(0.5, 0.5)
 
 [node name="0106_bell_tunnel_01_small5" parent="world-fg/CanvasGroup_005" unique_id=998425574 instance=ExtResource("2_uxx65")]
@@ -1195,6 +1534,9 @@ scale = Vector2(0.3, 0.3)
 texture = ExtResource("33_xk6wc")
 script = ExtResource("14_4mfvi")
 scroll_scale = Vector2(1.1, 1.1)
+
+[node name="CanvasGroup_006" type="CanvasGroup" parent="world-fg" unique_id=703990925]
+position = Vector2(1484, 0)
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=24799644]
 visible = false

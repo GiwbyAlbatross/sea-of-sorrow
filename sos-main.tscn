@@ -243,6 +243,20 @@ shape = SubResource("RectangleShape2D_5ga27")
 position = Vector2(3532, -2664)
 shape = SubResource("RectangleShape2D_5ga27")
 
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="world-bg/world-fg/StaticBody2D" unique_id=1039766352]
+position = Vector2(5360, -5632)
+scale = Vector2(-1, 1)
+polygon = PackedVector2Array(48, 1380, 52, -3376, 576, -3484, 672, -3700, 20, -3588, -4, -1848, -4, 1384)
+
+[node name="Label" type="Label" parent="world-bg/world-fg/StaticBody2D/CollisionPolygon2D" unique_id=1193843180]
+offset_left = 420.0
+offset_top = -3544.0
+offset_right = 634.0
+offset_bottom = -3495.0
+scale = Vector2(-1, 1)
+text = "yes this is an invisible wall
+i dare you to get around it"
+
 [node name="CanvasGroup_009" type="CanvasGroup" parent="world-bg/world-fg" unique_id=1611827409]
 position = Vector2(17616, 4448)
 

@@ -1,4 +1,4 @@
-class_name Dialogue # base class, still usable
+class_name Dialogue # base class, not abstract
 extends Area2D
 
 @export var text_simple: Array[String]
@@ -32,6 +32,6 @@ func _on_body_exit(body: CollisionObject2D) -> void:
 	if "dialogue" in body: # ie is player
 		body.dialogue = null
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+# Called every frame. '_delta' is the elapsed time since the previous frame.
+func _process(_delta: float) -> void:
 	pass

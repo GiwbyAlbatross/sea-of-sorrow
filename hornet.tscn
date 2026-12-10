@@ -1719,7 +1719,7 @@ offset_top = -60.0
 offset_right = 720.0
 offset_bottom = 16.0
 grow_horizontal = 2
-color = Color(0, 0, 0, 0.054902)
+color = Color(0, 0, 0, 0.34500003)
 
 [node name="PromptIdle0000" type="Sprite2D" parent="Camera2D/dialogue" unique_id=2055728797]
 material = ExtResource("265_drnk6")
