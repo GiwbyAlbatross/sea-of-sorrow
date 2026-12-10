@@ -41,6 +41,7 @@
 [ext_resource type="PackedScene" uid="uid://blji8bkl0gmrr" path="res://intract_scene_changer.tscn" id="21_n6rf5"]
 [ext_resource type="PackedScene" uid="uid://d3pa1sj1mtmpg" path="res://projected_water_caustics.tscn" id="24_3gdbt"]
 [ext_resource type="Texture2D" uid="uid://cm6qf23vpct3r" path="res://assets/Images/Environment/SeaOfSorrow-civilised/corpse_pin.png" id="26_mdi6k"]
+[ext_resource type="Texture2D" uid="uid://yese7j1etuij" path="res://assets/Images/Environment/SeaOfSorrow-civilised/scrolls_1.png" id="31_r1h5w"]
 [ext_resource type="Texture2D" uid="uid://bi8imyxin1b8d" path="res://assets/Images/Environment/SeaOfSorrow-civilised/hanging_garden__0017_arch_brace.png" id="32_3vokg"]
 [ext_resource type="Shader" uid="uid://d18xfgglwggwv" path="res://scripts/softedges.gdshader" id="32_gsvu7"]
 [ext_resource type="Texture2D" uid="uid://30jr2yy2pbf7" path="res://assets/Images/Environment/SeaOfSorrow-civilised/Hornet_Core__0106_bell_tunnel_01_small_break_bridge.png" id="32_j07po"]
@@ -118,7 +119,21 @@ shader_parameter/val_variance = 0.0
 shader_parameter/seed_offset = 1
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8pv3r"]
-size = Vector2(108.94263, 71.45929)
+size = Vector2(111, 71.45929)
+
+[sub_resource type="Gradient" id="Gradient_5l61v"]
+interpolation_mode = 2
+interpolation_color_space = 2
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_5l61v"]
+gradient = SubResource("Gradient_5l61v")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5l61v"]
+size = Vector2(137, 71.45929)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_rfqis"]
 shader = ExtResource("8_vfx6f")
@@ -906,10 +921,15 @@ script = ExtResource("55_8pv3r")
 position = Vector2(19.528687, 3.4999905)
 shape = SubResource("RectangleShape2D_8pv3r")
 
-[node name="Scrolls02" type="Sprite2D" parent="world-bg/world/fx/Scrolls02" unique_id=400677132]
+[node name="Sprite2D" type="Sprite2D" parent="world-bg/world/fx/Scrolls02" unique_id=400677132]
 position = Vector2(1, 1)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("55_iocwa")
+
+[node name="PointLight2D" type="PointLight2D" parent="world-bg/world/fx/Scrolls02/Sprite2D" unique_id=1352888472]
+energy = 2.56
+texture = SubResource("GradientTexture2D_5l61v")
+texture_scale = 6.0
 
 [node name="text" type="Node2D" parent="world-bg/world/fx/Scrolls02" unique_id=1536163285]
 visible = false
@@ -921,6 +941,7 @@ scroll_scale = Vector2(1.2, 1.2)
 
 [node name="TextEdit" type="TextEdit" parent="world-bg/world/fx/Scrolls02/text" unique_id=525848113]
 light_mask = 12
+visibility_layer = 12
 anchors_preset = 9
 anchor_bottom = 1.0
 offset_left = -340.0
@@ -1088,6 +1109,255 @@ range_item_cull_mask = 4
 texture = ExtResource("4_cunt0")
 texture_scale = 1.3
 metadata/_edit_lock_ = true
+
+[node name="Label" type="Node2D" parent="world-bg/world/fx/Scrolls02" unique_id=2022783175]
+visible = false
+script = ExtResource("14_4mfvi")
+scroll_scale = Vector2(1.05, 1.04)
+
+[node name="Label" type="Label" parent="world-bg/world/fx/Scrolls02/Label" unique_id=1130678678]
+z_index = 127
+offset_left = -20.0
+offset_top = -48.999996
+offset_right = 53.0
+offset_bottom = -24.999996
+scale = Vector2(0.5, 0.5)
+theme = ExtResource("57_5l61v")
+theme_override_font_sizes/font_size = 24
+text = "READ"
+horizontal_alignment = 1
+
+[node name="Scrolls01" type="Area2D" parent="world-bg/world/fx" unique_id=1740964370]
+editor_description = "Plasmium
+
+    For the content pack, released on 20 April 2018, see Plasmium (Content Pack).
+
+    For the breakable objects, see Plasmium Cocoon or Plasmium Cocoon.
+
+There is an echo also of other infections I have witnessed. I wonder at the meaning of it all... or if I am perhaps imagining similarities where there are none.
+– Hornet
+
+Plasmium, also known as Lifeblood or Liquid Lifeseed,[1] is a mysterious substance in Hollow Knight. It also serves as a minor antagonistic force in Hollow Knight: Silksong, leading to strange mutations and aberrations in the Wormways.
+Contents
+
+    Mechanics
+    Plasmium Sources
+    Background
+    In-Game Events
+    Manifestation
+    Abyss Creature
+    Gallery
+    Names in Other Languages
+    References
+
+Mechanics
+
+Plasmium serves as \"bonus health\", providing extra masks that don't regenerate. They can't be healed during combat, but they're useful as a buffer to take extra damage. Sitting on a Bench removes all Plasmium masks. However, any charms that add will immediately replenish them. In Hollow Knight, entering a dream or exiting Pantheons will reset all .
+
+In Hollow Knight, when the Hiveblood and Joni's Blessing charms are equipped, the most recently damaged may regenerate over time. Similarly, in Hollow Knight: Silksong, when Hornet is plasmified, masks will regenerate over time. While plasmified, Hornet's Bind only heals 1 .
+Plasmium Sources
+Hollow Knight
+A Plasmium Cocoon found along the climb up to Bardoon
+
+    Plasmium Cocoons spawn 2–5 Lifeseeds depending on the cocoon, each of which can be killed and absorbed to gain .
+    The Plasmium Heart Charm adds when resting at a bench.
+    The Plasmium Core Charm adds when resting at a bench.
+    The Joni's Blessing Charm changes all Masks into Plasmium Masks and increases the total number of Masks by 40%.
+        When paired with the Hiveblood Charm, Plasmium Masks slowly regenerate after taking damage.
+
+Hollow Knight: Silksong
+
+    Plasmium Cocoons spawn 2 Winged Lifeseeds, each of which can be killed and absorbed to gain .
+    The Plasmium Phial adds per use, up to a maximum of 6 times with maximum tool capacity, or 7 with the Steel Soul Exclusive Content Shell Satchel.
+        The Plasmium Gland endlessly refills the Plasmium Phial whenever one is crafted by resting at a bench.
+    After gaining 9x , Hornet becomes plasmified, replacing her normal Masks with regenerating Masks.
+
+Background
+Hollow Knight
+
+In Hallownest, Salubra describes consuming Plasmium as \"a bit of a taboo\".[2] Blue Child Joni was able to grant a blessing to transfigure a bug's vital fluids into Plasmium and was seen as a heretic.[3] Plasmium spread all around her tomb in Joni's Repose. The substance was once allowed to flourish in the caves of Hallownest, leading to mutations.[4]
+Hollow Knight: Silksong
+
+Plasmium is known as Plasmium in Pharloom. The substance is not native to the region,[5] but was first brought there by Alchemist Zylotol under the instruction of his master, who discovered it hidden deep in salt-stricken waters at the farthest edge of the kingdom. She directed Zylotol to bring Plasmium to the Wormways so that he could study how it flourishes in a foreign place.[6] Here, Zylotol, with his assistant Zango, injected Plasmium into the local flora and fauna to test its effects.[7] Zango later died in the Wormways while carrying out Alchemist Zylotol's instructions to plant Plasmium buds in the caves.[8]
+In-Game Events
+Hollow Knight: Silksong
+Alchemist Zylotol's room, post-mutation
+
+Plasmium (referred to as Plasmium) can be found in the Wormways, accessible with a Simple Key. During the events of Act 3, this section of the Wormways becomes overrun with Plasmium, and the previous enemies become visibly and dangerously mutated, bloated, and dripping with Plasmified blood. Hornet notices a similarity with the Infection but says that it may be a coincidence.[9]
+
+Alchemist Zylotol can be found here, studying Plasmium and its effects on the environment. He gives Hornet the Alchemist's Assistant wish.
+
+After the Plasmium spreads, Zylotol becomes visibly mutated and exhibits mental abnormalities, disregarding his own health.[10] He will now give Hornet the Advanced Alchemy wish, with his very own Plasmium Gland as a reward. Resting on a bench elsewhere and coming back will reveal he has fallen to the ground and is responsive only to the Needolin.
+Assistant Zango's room, pre-mutation
+
+Zylotol's assistant, Zango, can also be found in a secret room at the bottom of the Wormways. He died sometime before the events of the game and has Plasmium veins growing around his body. After Plasmium overtakes the Wormways, it re-animates his body.[11] Zango can be fought in this state, though he has no dialogue and exhibits no clear signs of lucidity.
+Manifestation
+A Plasmium Cocoon carrying several Lifeseeds
+
+Unlike the Infection, Plasmium seems to primarily exist physically, most notably in the form of small, scuttling creatures called Lifeseeds or their winged equivalents, found nesting in Plasmium Cocoons, which shake and produce a quiet chirping sound every now and then, indicating the presence of said small creatures. These cocoons start out as small Plasmium buds, and eventually mature into Plasmium Cocoons.[8]
+
+Blue veins and butterfly-like protrusions can always be found leading to large concentrations of Plasmium, especially in the Wormways and the Abyss. They are often sustained by nearby Plasmium buds, withering and turning grey once the Plasmium is extracted from the bud. They appear similarly to plants, with one of the butterfly-like protrusions in Assistant Zango's room growing bigger when exposed to light, and also resemble the veins of the Infection seen around the Ancient Basin or the Infected Crossroads.
+
+When imbibed, Plasmium will empower the user, healing and strengthening their shell.[12] Plasmium can be consumed in liquid form, injected into the body, or even infused via the use of a charm. Though drinking the substance is considered somewhat taboo in Hallownest,[2] with its users like Joni even being considered heretics, it is said to be quite tasty and to improve constitution.[13] Alchemist Zylotol describes Plasmium injections as feeling exquisitely good.[14]
+Mutation
+A regular Grom, mutated by Plasmium into a Plasmidas
+
+Despite its beneficial effects, an excess of Plasmium can mutate the user's shell, as seen when Hornet or enemies in the Wormways become plasmified. Perhaps on account of being made to contain the Infection, The Knight is seemingly immune to this effect.
+
+In its later stages, there are many visible signs of mutation:
+
+    Severe bloating of the shell.
+    Plasmium veins growing from the body.[15]
+    Visible tumour-like growths of Plasmium, as seen with the Plasmidas.
+    Glowing blue liquid visible in the eyes and mouth, and even through the shell.
+
+As seen in the Wormways with Plasmified Zango, Plasmium can even animate the dead, though it is unclear if their mind also returns.
+
+Additionally, Plasmium is described as growing to reshape the world in its own image.[16]
+Mental
+Overgrowth of Plasmium in the Dream Realm
+
+Plasmium may overtake the minds of those afflicted by its mutation.[17] Mutated creatures may also have their sense of self-preservation twisted into the instinct to preserve Plasmium, with one mutation even developing the ability to scent out Plasmium.[18][19] They do, however, seem to preserve their sense of self.[10]
+
+Plasmium has some ability to manifest in dreams, as evidenced by its presence in the Godhome and by the room with the Plasmium Core Charm being a dream. It is unclear how strongly Plasmium is correlated with dreams.
+Abyss Creature
+The Abyss Creature's head.
+
+The Abyss Creature, a massive, multi-eyed head, can be seen in the Plasmium Chamber in the Abyss. The inside of the chamber is itself a dream with bright-blue hues and is full of Plasmium plants. At the end of the chamber are the Plasmium Core Charm and the Abyss Creature.
+
+The Abyss Creature can also be seen within the Godhome, in the room with the blue dreamcatcher.
+
+In both locations, it makes no noise and cannot be interacted with in any way. It is referred to in the game files as \"Abyss Creature\", though only the head sprite exists for it. Any specific relations to Plasmium or the rest of the events in Pharloom are, as of yet, unknown. "
+position = Vector2(1735, -10)
+collision_layer = 4
+collision_mask = 12
+script = ExtResource("55_8pv3r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="world-bg/world/fx/Scrolls01" unique_id=1196383841]
+position = Vector2(5.5, 3.4999905)
+shape = SubResource("RectangleShape2D_5l61v")
+
+[node name="Sprite2D" type="Sprite2D" parent="world-bg/world/fx/Scrolls01" unique_id=1683861416]
+position = Vector2(1, 1)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("31_r1h5w")
+
+[node name="PointLight2D" type="PointLight2D" parent="world-bg/world/fx/Scrolls01/Sprite2D" unique_id=806908798]
+energy = 2.56
+texture = SubResource("GradientTexture2D_5l61v")
+texture_scale = 6.0
+
+[node name="text" type="Node2D" parent="world-bg/world/fx/Scrolls01" unique_id=211111235]
+visible = false
+z_index = 128
+position = Vector2(53, 14)
+scale = Vector2(0.25, 0.25)
+script = ExtResource("14_4mfvi")
+scroll_scale = Vector2(1.2, 1.2)
+
+[node name="TextEdit" type="TextEdit" parent="world-bg/world/fx/Scrolls01/text" unique_id=2020207937]
+light_mask = 12
+visibility_layer = 12
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = -340.0
+offset_top = -588.0
+offset_right = 412.0
+offset_bottom = 348.0
+grow_vertical = 2
+theme = ExtResource("57_5l61v")
+theme_override_colors/background_color = Color(0.2, 0.1376, 0.044000007, 0.49019608)
+theme_override_colors/current_line_color = Color(0.25, 0.25, 0.26, 0.8)
+text = "This dev is lowkey lazy so here are some random quotes. The text may be improved in a future update. David Gilmour is a very fine man. Did you see that LUDICROUS display last night? What was Wenger thinking sending Walcott on that early? The thing about Arsenal is, they always try to walk it in! They're avin a laugh, eh?
+
+A long time ago in a galaxy far, far away... His head's like Sputnik, basically spherical, but quite pointy in places. Like an orange on a toothpick! Alright let him cry himself to sleep on his enormous pillow. One in three Americans dies of cancer. You gonna be one of those! Popsicles, ya sicko! Get your mind outta the gutter.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur in consequat nisl. Donec sed libero commodo, pretium odio nec, fringilla nisl. Morbi sed sapien consectetur, vehicula metus nec, bibendum lorem. Phasellus ut bibendum dolor. Suspendisse in lectus eu augue rhoncus venenatis. Pellentesque semper enim ac libero tincidunt interdum. Nulla facilisi. Cras sodales magna et leo gravida gravida. Vivamus laoreet velit tellus, id hendrerit sapien porttitor non. Fusce tempor sagittis dolor non blandit. Morbi imperdiet mattis tortor, nec sollicitudin magna interdum nec. Nullam volutpat bibendum odio, efficitur ultrices eros facilisis ut. Vivamus fringilla ex vel dui feugiat pellentesque. Donec dignissim sed felis ut tincidunt. Nulla eget rutrum velit, non rutrum erat. Sed a felis sed magna tempor interdum.
+
+Pellentesque gravida placerat erat, eget dignissim leo aliquet eu. In ac vehicula magna, eget varius neque. Morbi non cursus augue. Vestibulum aliquam nulla arcu, nec consectetur magna fringilla convallis. Etiam at ex rutrum, rhoncus turpis congue, pharetra ligula. Proin est erat, ornare sit amet lacus vitae, convallis tristique orci. In in vehicula neque. Nullam posuere nulla vitae nibh tempor hendrerit. Maecenas efficitur lectus quis blandit posuere. Etiam laoreet mauris turpis, mollis sollicitudin risus elementum et. In odio risus, hendrerit a posuere vitae, venenatis sit amet lorem. Morbi euismod lacus id nulla auctor sodales. Fusce faucibus in elit sed finibus. Morbi vestibulum turpis quis quam placerat, volutpat sodales ante interdum. Curabitur eleifend vehicula facilisis.
+
+Aliquam in leo posuere, sodales neque ut, mollis orci. Interdum et malesuada fames ac ante ipsum primis in faucibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Nunc eget orci eu odio efficitur dictum ut id lorem. Suspendisse erat ex, aliquam eu leo nec, congue congue orci. Suspendisse non venenatis orci. Interdum et malesuada fames ac ante ipsum primis in faucibus. Sed dapibus nisi quis lacus venenatis dictum.
+
+Morbi vestibulum velit tortor, eget varius lorem vehicula vel. Proin congue sapien sit amet vehicula consequat. Nunc blandit leo mi. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet sem eget nisi dictum imperdiet. Praesent tempus fermentum euismod. Vivamus ut leo non quam convallis ullamcorper sed nec erat. Quisque quis ornare metus, id posuere eros. Integer quam sapien, ullamcorper sed pellentesque nec, rhoncus quis arcu. Aliquam dignissim scelerisque semper. Nullam ornare ornare lectus, nec sodales ligula tincidunt id. Phasellus nibh enim, ornare nec ante molestie, faucibus eleifend neque. Nulla blandit libero augue, vitae lacinia elit porta vitae. Etiam sollicitudin posuere dui, ac molestie sapien hendrerit vitae. Aliquam eu turpis convallis, finibus nisi sit amet, feugiat nunc.
+
+Sed egestas posuere felis. Aenean accumsan id ex ut vestibulum. Sed malesuada velit sem, scelerisque ornare eros faucibus sed. Quisque dictum nulla eu elit dapibus maximus. Maecenas bibendum ex a nulla maximus, tempor porttitor ex congue. Donec fermentum enim at venenatis vulputate. Mauris dictum libero in urna dapibus vulputate.
+
+Nunc in nulla id sapien facilisis bibendum. Quisque pharetra arcu eu ultrices ultrices. Maecenas tincidunt sem ultrices nisi interdum fermentum. Aliquam erat volutpat. Cras quis vehicula nisl, non varius ipsum. Sed felis orci, vestibulum sit amet nisl vitae, lobortis tristique arcu. Vestibulum tempus vulputate nibh ut luctus. Nunc pellentesque, ex lobortis bibendum pellentesque, nibh felis condimentum tortor, vel aliquet eros mauris vitae mi. Nam vulputate sollicitudin enim ac laoreet. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Sed ac mauris justo. Sed ultrices lacus ac malesuada euismod. Nunc sed euismod elit.
+
+Pellentesque lacinia diam a lectus rhoncus tempus. Nullam elementum leo erat, sed rhoncus lectus placerat ac. Aliquam a imperdiet erat. Nunc et dignissim ipsum. In hac habitasse platea dictumst. Integer nec lectus at nunc sollicitudin porttitor. Morbi fermentum scelerisque elit, eu dignissim orci vestibulum feugiat. "
+editable = false
+context_menu_enabled = false
+emoji_menu_enabled = false
+shortcut_keys_enabled = false
+selecting_enabled = false
+deselect_on_focus_loss_enabled = false
+drag_and_drop_selection_enabled = false
+middle_mouse_paste_enabled = false
+empty_selection_clipboard_enabled = false
+wrap_mode = 1
+tab_input_mode = false
+virtual_keyboard_enabled = false
+minimap_draw = true
+
+[node name="UnrolledScroll01" type="Sprite2D" parent="world-bg/world/fx/Scrolls01/text" unique_id=198748742]
+light_mask = 5
+position = Vector2(-388, 16)
+scale = Vector2(3, 3)
+texture = ExtResource("58_r1h5w")
+
+[node name="UnrolledScroll01" type="Sprite2D" parent="world-bg/world/fx/Scrolls01/text/UnrolledScroll01" unique_id=2030564310]
+light_mask = 5
+position = Vector2(276, 0)
+texture = ExtResource("58_r1h5w")
+
+[node name="ColorRect" type="ColorRect" parent="world-bg/world/fx/Scrolls01/text/UnrolledScroll01/UnrolledScroll01" unique_id=944291490]
+offset_left = -14.666668
+offset_top = -201.33333
+offset_right = 14.666706
+offset_bottom = -116.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect" type="ColorRect" parent="world-bg/world/fx/Scrolls01/text/UnrolledScroll01" unique_id=846086148]
+offset_left = -14.666668
+offset_top = -201.33333
+offset_right = 14.666706
+offset_bottom = -116.0
+color = Color(0, 0, 0, 1)
+
+[node name="uilight" type="PointLight2D" parent="world-bg/world/fx/Scrolls01/text" unique_id=515265103]
+position = Vector2(20, -212)
+scale = Vector2(1, 1.36)
+energy = 16.0
+range_item_cull_mask = 8
+texture = ExtResource("4_cunt0")
+texture_scale = 1.2
+metadata/_edit_lock_ = true
+
+[node name="dustlight" type="PointLight2D" parent="world-bg/world/fx/Scrolls01/text" unique_id=1010078707]
+position = Vector2(0, -191.99998)
+scale = Vector2(1, 1.36)
+color = Color(0.91987723, 0.87726736, 0.85410076, 1)
+range_item_cull_mask = 4
+texture = ExtResource("4_cunt0")
+texture_scale = 1.3
+metadata/_edit_lock_ = true
+
+[node name="Label" type="Node2D" parent="world-bg/world/fx/Scrolls01" unique_id=1739079655]
+visible = false
+script = ExtResource("14_4mfvi")
+scroll_scale = Vector2(1.05, 1.04)
+
+[node name="Label" type="Label" parent="world-bg/world/fx/Scrolls01/Label" unique_id=1879898591]
+z_index = 127
+offset_left = -20.0
+offset_top = -48.999996
+offset_right = 53.0
+offset_bottom = -24.999996
+scale = Vector2(0.5, 0.5)
+theme = ExtResource("57_5l61v")
+theme_override_font_sizes/font_size = 24
+text = "READ"
+horizontal_alignment = 1
 
 [node name="entities" type="Node2D" parent="." unique_id=88675439]
 

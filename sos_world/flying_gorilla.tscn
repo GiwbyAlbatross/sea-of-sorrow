@@ -208,6 +208,7 @@ offset = Vector2(0, 300)
 script = ExtResource("6_13mug")
 
 [node name="TextureRect" type="TextureRect" parent="hornet/Camera2D" unique_id=123529524]
+modulate = Color(0.87, 0.87, 0.87, 1)
 z_index = -200
 z_as_relative = false
 material = SubResource("CanvasItemMaterial_hmw46")

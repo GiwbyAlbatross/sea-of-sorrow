@@ -9,5 +9,5 @@ func _ready() -> void:
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	global_position = original_position + (get_viewport().get_camera_2d().global_position - original_position) * (Vector2(1.0, 1.0) - scroll_scale)

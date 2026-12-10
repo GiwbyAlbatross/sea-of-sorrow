@@ -3,7 +3,12 @@ extends CharacterBody2D
 
 @export var DOWN_SPEED := 450.54
 
+@onready var bg: CanvasItem = $Camera2D/TextureRect
+
 var __magic_is_hornet__ = true
+
+func _process(_delta: float) -> void:
+	bg.modulate = lerp(Color(0.51, 0.9, 1.1), Color(0.9, 0.9, 0.9), position.y / (100000))
 
 func _physics_process(_delta: float) -> void:
 	# Get the input direction and handle the movement/deceleration.
